@@ -1,0 +1,1899 @@
+{
+  "format": "nightclaw-audition-patches",
+  "schemaVersion": 1,
+  "dspRevision": 3,
+  "batch": 3,
+  "license": "CC0-1.0",
+  "title": "Expressive leads",
+  "patches": [
+    {
+      "id": "b03-moonlit-ribbon",
+      "name": "Moonlit Ribbon",
+      "role": "lead",
+      "family": "ribbon",
+      "familyLabel": "Ribbon and singing leads",
+      "engine": "theremin",
+      "attack": 0.18,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.7,
+      "cutoff": 4200,
+      "detune": 3,
+      "space": 0.28,
+      "vibrato": 18,
+      "vibratoDelay": 0.75,
+      "vibratoRate": 4.7,
+      "harmonic2": 0.035,
+      "glide": 0.1,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "theremin",
+        "relationship": "Designed patch within Ribbon and singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-bone-lantern",
+      "name": "Bone Lantern",
+      "role": "lead",
+      "family": "ribbon",
+      "familyLabel": "Ribbon and singing leads",
+      "engine": "theremin",
+      "attack": 0.4,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 1,
+      "cutoff": 2400,
+      "detune": 3,
+      "space": 0.38,
+      "vibrato": 10,
+      "vibratoDelay": 1.1,
+      "harmonic2": 0.2,
+      "harmonic3": 0.035,
+      "glide": 0.15,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "theremin",
+        "relationship": "Designed patch within Ribbon and singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-cold-signal",
+      "name": "Cold Signal",
+      "role": "lead",
+      "family": "ribbon",
+      "familyLabel": "Ribbon and singing leads",
+      "engine": "theremin",
+      "attack": 0.025,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.35,
+      "cutoff": 6500,
+      "detune": 3,
+      "space": 0.15,
+      "vibrato": 4,
+      "vibratoDelay": 1.3,
+      "harmonic2": 0,
+      "harmonic3": 0.11,
+      "glide": 0.018,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "theremin",
+        "relationship": "Designed patch within Ribbon and singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-breathing-halo",
+      "name": "Breathing Halo",
+      "role": "lead",
+      "family": "ribbon",
+      "familyLabel": "Ribbon and singing leads",
+      "engine": "theremin",
+      "attack": 0.32,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.9,
+      "cutoff": 3100,
+      "detune": 3,
+      "space": 0.32,
+      "vibrato": 25,
+      "vibratoRate": 5.8,
+      "vibratoFade": 1.1,
+      "harmonic2": 0.06,
+      "breath": 0.17,
+      "glide": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "theremin",
+        "relationship": "Designed patch within Ribbon and singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-lonesome-voltage",
+      "name": "Lonesome Voltage",
+      "role": "lead",
+      "family": "ribbon",
+      "familyLabel": "Ribbon and singing leads",
+      "engine": "theremin",
+      "attack": 0.1,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.6,
+      "cutoff": 4800,
+      "detune": 3,
+      "space": 0.25,
+      "vibrato": 32,
+      "vibratoDelay": 0.35,
+      "vibratoRate": 4.2,
+      "harmonic2": 0.13,
+      "harmonic3": 0.07,
+      "glide": 0.22,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "theremin",
+        "relationship": "Designed patch within Ribbon and singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-far-beacon",
+      "name": "Far Beacon",
+      "role": "lead",
+      "family": "ribbon",
+      "familyLabel": "Ribbon and singing leads",
+      "engine": "theremin",
+      "attack": 0.65,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 1.2,
+      "cutoff": 1800,
+      "detune": 3,
+      "space": 0.48,
+      "vibrato": 12,
+      "vibratoDelay": 1.4,
+      "harmonic2": 0.015,
+      "harmonic3": 0.025,
+      "glide": 0.13,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "theremin",
+        "relationship": "Designed patch within Ribbon and singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-copper-fang",
+      "name": "Copper Fang",
+      "role": "lead",
+      "family": "analog",
+      "familyLabel": "Analog solo voices",
+      "engine": "analog",
+      "attack": 0.025,
+      "decay": 0.35,
+      "sustain": 0.55,
+      "release": 0.3,
+      "cutoff": 1600,
+      "detune": 5,
+      "space": 0.22,
+      "wave": "saw",
+      "sweep": 2700,
+      "res": 0.38,
+      "drive": 0.15,
+      "glide": 0.025,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Analog solo voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-velvet-circuit",
+      "name": "Velvet Circuit",
+      "role": "lead",
+      "family": "analog",
+      "familyLabel": "Analog solo voices",
+      "engine": "analog",
+      "attack": 0.15,
+      "decay": 0.65,
+      "sustain": 0.82,
+      "release": 0.65,
+      "cutoff": 1100,
+      "detune": 2,
+      "space": 0.22,
+      "wave": "pulse",
+      "sweep": 700,
+      "res": 0.1,
+      "vibrato": 12,
+      "glide": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Analog solo voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-desert-relay",
+      "name": "Desert Relay",
+      "role": "lead",
+      "family": "analog",
+      "familyLabel": "Analog solo voices",
+      "engine": "analog",
+      "attack": 0.008,
+      "decay": 0.18,
+      "sustain": 0.28,
+      "release": 0.16,
+      "cutoff": 950,
+      "detune": 0,
+      "space": 0.22,
+      "wave": "saw",
+      "sweep": 4200,
+      "res": 0.6,
+      "glide": 0,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "short articulated gesture",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": false,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Analog solo voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-amber-portamento",
+      "name": "Amber Portamento",
+      "role": "lead",
+      "family": "analog",
+      "familyLabel": "Analog solo voices",
+      "engine": "analog",
+      "attack": 0.1,
+      "decay": 0.7,
+      "sustain": 0.78,
+      "release": 0.55,
+      "cutoff": 2600,
+      "detune": 11,
+      "space": 0.22,
+      "wave": "saw",
+      "sweep": 1400,
+      "res": 0.23,
+      "glide": 0.19,
+      "vibrato": 14,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Analog solo voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-thin-wire",
+      "name": "Thin Wire",
+      "role": "lead",
+      "family": "analog",
+      "familyLabel": "Analog solo voices",
+      "engine": "analog",
+      "attack": 0.018,
+      "decay": 0.22,
+      "sustain": 0.48,
+      "release": 0.28,
+      "cutoff": 5400,
+      "detune": 0,
+      "space": 0.22,
+      "wave": "pulse",
+      "sweep": 1100,
+      "res": 0.28,
+      "vibrato": 8,
+      "glide": 0.04,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Analog solo voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-black-copper",
+      "name": "Black Copper",
+      "role": "lead",
+      "family": "analog",
+      "familyLabel": "Analog solo voices",
+      "engine": "analog",
+      "attack": 0.06,
+      "decay": 0.5,
+      "sustain": 0.72,
+      "release": 0.45,
+      "cutoff": 1350,
+      "detune": 8,
+      "space": 0.22,
+      "wave": "saw",
+      "sweep": 1800,
+      "res": 0.42,
+      "drive": 0.48,
+      "glide": 0.07,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Analog solo voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-canyon-horn",
+      "name": "Canyon Horn",
+      "role": "lead",
+      "family": "brass-reed",
+      "familyLabel": "Synthetic brass and reeds",
+      "engine": "analog",
+      "attack": 0.19,
+      "decay": 0.38,
+      "sustain": 0.67,
+      "release": 0.35,
+      "cutoff": 1500,
+      "detune": 7,
+      "space": 0.22,
+      "wave": "saw",
+      "sweep": 2800,
+      "res": 0.26,
+      "vibrato": 12,
+      "vibratoDelay": 0.7,
+      "glide": 0.015,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          79
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 6,
+        "minimumRestSeconds": 0.3,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Synthetic brass and reeds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-hushed-bugle",
+      "name": "Hushed Bugle",
+      "role": "lead",
+      "family": "brass-reed",
+      "familyLabel": "Synthetic brass and reeds",
+      "engine": "analog",
+      "attack": 0.25,
+      "decay": 0.5,
+      "sustain": 0.6,
+      "release": 0.4,
+      "cutoff": 1000,
+      "detune": 0,
+      "space": 0.22,
+      "wave": "pulse",
+      "sweep": 600,
+      "res": 0.15,
+      "breath": 0.12,
+      "vibrato": 16,
+      "glide": 0.025,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          79
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 6,
+        "minimumRestSeconds": 0.3,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Synthetic brass and reeds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-reed-of-smoke",
+      "name": "Reed of Smoke",
+      "role": "lead",
+      "family": "brass-reed",
+      "familyLabel": "Synthetic brass and reeds",
+      "engine": "analog",
+      "attack": 0.08,
+      "decay": 0.4,
+      "sustain": 0.8,
+      "release": 0.3,
+      "cutoff": 2300,
+      "detune": 0,
+      "space": 0.22,
+      "wave": "pulse",
+      "sweep": 500,
+      "res": 0.42,
+      "breath": 0.2,
+      "vibrato": 19,
+      "vibratoRate": 5.6,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          79
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 6,
+        "minimumRestSeconds": 0.3,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Synthetic brass and reeds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-iron-fanfare",
+      "name": "Iron Fanfare",
+      "role": "lead",
+      "family": "brass-reed",
+      "familyLabel": "Synthetic brass and reeds",
+      "engine": "analog",
+      "attack": 0.08,
+      "decay": 0.28,
+      "sustain": 0.58,
+      "release": 0.22,
+      "cutoff": 2600,
+      "detune": 14,
+      "space": 0.22,
+      "wave": "saw",
+      "sweep": 3300,
+      "res": 0.32,
+      "drive": 0.25,
+      "glide": 0,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          79
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 6,
+        "minimumRestSeconds": 0.3,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Synthetic brass and reeds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-dune-oboe",
+      "name": "Dune Oboe",
+      "role": "lead",
+      "family": "brass-reed",
+      "familyLabel": "Synthetic brass and reeds",
+      "engine": "analog",
+      "attack": 0.13,
+      "decay": 0.35,
+      "sustain": 0.75,
+      "release": 0.34,
+      "cutoff": 1600,
+      "detune": 1,
+      "space": 0.22,
+      "wave": "pulse",
+      "sweep": 900,
+      "res": 0.65,
+      "breath": 0.12,
+      "vibrato": 13,
+      "vibratoRate": 4.5,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          79
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 6,
+        "minimumRestSeconds": 0.3,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Synthetic brass and reeds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-brass-shadow",
+      "name": "Brass Shadow",
+      "role": "lead",
+      "family": "brass-reed",
+      "familyLabel": "Synthetic brass and reeds",
+      "engine": "analog",
+      "attack": 0.42,
+      "decay": 0.8,
+      "sustain": 0.9,
+      "release": 0.9,
+      "cutoff": 850,
+      "detune": 18,
+      "space": 0.22,
+      "wave": "saw",
+      "sweep": 1300,
+      "res": 0.23,
+      "subOctave": 0.12,
+      "glide": 0.09,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          79
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 6,
+        "minimumRestSeconds": 0.3,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed patch within Synthetic brass and reeds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-open-bone",
+      "name": "Open Bone",
+      "role": "lead",
+      "family": "vowel",
+      "familyLabel": "Formant and wordless synthetic voices",
+      "engine": "formant",
+      "attack": 0.18,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.65,
+      "cutoff": 4400,
+      "detune": 3,
+      "space": 0.22,
+      "formants": [
+        720,
+        1240,
+        2520
+      ],
+      "wave": "saw",
+      "vibrato": 16,
+      "glide": 0.09,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed patch within Formant and wordless synthetic voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-hollow-oath",
+      "name": "Hollow Oath",
+      "role": "lead",
+      "family": "vowel",
+      "familyLabel": "Formant and wordless synthetic voices",
+      "engine": "formant",
+      "attack": 0.33,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.85,
+      "cutoff": 2900,
+      "detune": 3,
+      "space": 0.22,
+      "formants": [
+        360,
+        820,
+        2180
+      ],
+      "wave": "pulse",
+      "vibrato": 11,
+      "breath": 0.12,
+      "glide": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed patch within Formant and wordless synthetic voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-glass-vowel",
+      "name": "Glass Vowel",
+      "role": "lead",
+      "family": "vowel",
+      "familyLabel": "Formant and wordless synthetic voices",
+      "engine": "formant",
+      "attack": 0.08,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.45,
+      "cutoff": 6500,
+      "detune": 3,
+      "space": 0.22,
+      "formants": [
+        280,
+        2190,
+        3010
+      ],
+      "wave": "saw",
+      "vibrato": 5,
+      "glide": 0.025,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed patch within Formant and wordless synthetic voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-whispered-circuit",
+      "name": "Whispered Circuit",
+      "role": "lead",
+      "family": "vowel",
+      "familyLabel": "Formant and wordless synthetic voices",
+      "engine": "formant",
+      "attack": 0.5,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 1,
+      "cutoff": 3600,
+      "detune": 3,
+      "space": 0.22,
+      "formants": [
+        430,
+        1400,
+        2650
+      ],
+      "wave": "pulse",
+      "breath": 0.55,
+      "vibrato": 9,
+      "glide": 0.1,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed patch within Formant and wordless synthetic voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-low-witness",
+      "name": "Low Witness",
+      "role": "lead",
+      "family": "vowel",
+      "familyLabel": "Formant and wordless synthetic voices",
+      "engine": "formant",
+      "attack": 0.22,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.75,
+      "cutoff": 2500,
+      "detune": 3,
+      "space": 0.22,
+      "formants": [
+        510,
+        950,
+        2070
+      ],
+      "wave": "saw",
+      "subOctave": 0.15,
+      "vibrato": 23,
+      "glide": 0.16,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed patch within Formant and wordless synthetic voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-ceramic-call",
+      "name": "Ceramic Call",
+      "role": "lead",
+      "family": "vowel",
+      "familyLabel": "Formant and wordless synthetic voices",
+      "engine": "formant",
+      "attack": 0.035,
+      "decay": 0.25,
+      "sustain": 0.5,
+      "release": 0.3,
+      "cutoff": 4800,
+      "detune": 3,
+      "space": 0.22,
+      "formants": [
+        640,
+        1760,
+        2940
+      ],
+      "wave": "pulse",
+      "vibrato": 10,
+      "glide": 0.035,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed patch within Formant and wordless synthetic voices; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-silver-current",
+      "name": "Silver Current",
+      "role": "lead",
+      "family": "fm",
+      "familyLabel": "FM and metallic singing leads",
+      "engine": "fm",
+      "attack": 0.08,
+      "decay": 0.8,
+      "sustain": 0.72,
+      "release": 0.7,
+      "cutoff": 6000,
+      "detune": 3,
+      "space": 0.22,
+      "ratio": 2,
+      "index": 1.15,
+      "indexDecay": 1.5,
+      "vibrato": 12,
+      "glide": 0.07,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed patch within FM and metallic singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-bronze-tongue",
+      "name": "Bronze Tongue",
+      "role": "lead",
+      "family": "fm",
+      "familyLabel": "FM and metallic singing leads",
+      "engine": "fm",
+      "attack": 0.03,
+      "decay": 0.45,
+      "sustain": 0.6,
+      "release": 0.45,
+      "cutoff": 4300,
+      "detune": 3,
+      "space": 0.22,
+      "ratio": 1,
+      "index": 4.3,
+      "indexDecay": 0.5,
+      "vibrato": 9,
+      "glide": 0.025,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed patch within FM and metallic singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-cracked-crystal",
+      "name": "Cracked Crystal",
+      "role": "lead",
+      "family": "fm",
+      "familyLabel": "FM and metallic singing leads",
+      "engine": "fm",
+      "attack": 0.012,
+      "decay": 0.6,
+      "sustain": 0.4,
+      "release": 0.8,
+      "cutoff": 7500,
+      "detune": 3,
+      "space": 0.22,
+      "ratio": 2.76,
+      "index": 2.6,
+      "indexDecay": 0.75,
+      "glide": 0,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed patch within FM and metallic singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-soft-operator",
+      "name": "Soft Operator",
+      "role": "lead",
+      "family": "fm",
+      "familyLabel": "FM and metallic singing leads",
+      "engine": "fm",
+      "attack": 0.28,
+      "decay": 1,
+      "sustain": 0.85,
+      "release": 0.9,
+      "cutoff": 3200,
+      "detune": 3,
+      "space": 0.22,
+      "ratio": 0.5,
+      "index": 1.6,
+      "indexDecay": 2,
+      "vibrato": 15,
+      "glide": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed patch within FM and metallic singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-electric-shard",
+      "name": "Electric Shard",
+      "role": "lead",
+      "family": "fm",
+      "familyLabel": "FM and metallic singing leads",
+      "engine": "fm",
+      "attack": 0.005,
+      "decay": 0.18,
+      "sustain": 0.25,
+      "release": 0.25,
+      "cutoff": 8000,
+      "detune": 3,
+      "space": 0.22,
+      "ratio": 3,
+      "index": 3.4,
+      "indexDecay": 0.22,
+      "glide": 0.012,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "short articulated gesture",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": false,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed patch within FM and metallic singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-distant-alloy",
+      "name": "Distant Alloy",
+      "role": "lead",
+      "family": "fm",
+      "familyLabel": "FM and metallic singing leads",
+      "engine": "fm",
+      "attack": 0.5,
+      "decay": 1.2,
+      "sustain": 0.8,
+      "release": 1.1,
+      "cutoff": 2800,
+      "detune": 3,
+      "space": 0.22,
+      "ratio": 1.005,
+      "index": 2.2,
+      "indexDecay": 1.4,
+      "vibrato": 8,
+      "glide": 0.14,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed patch within FM and metallic singing leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-bent-horizon",
+      "name": "Bent Horizon",
+      "role": "lead",
+      "family": "phase",
+      "familyLabel": "Phase-distorted expressive leads",
+      "engine": "phase-distortion",
+      "attack": 0.13,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.6,
+      "cutoff": 3100,
+      "detune": 3,
+      "space": 0.22,
+      "bend": 0.18,
+      "motion": 0.07,
+      "motionRate": 0.3,
+      "sub": 0.12,
+      "vibrato": 11,
+      "glide": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "phase-distortion",
+        "relationship": "Designed patch within Phase-distorted expressive leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-hollow-prism",
+      "name": "Hollow Prism",
+      "role": "lead",
+      "family": "phase",
+      "familyLabel": "Phase-distorted expressive leads",
+      "engine": "phase-distortion",
+      "attack": 0.05,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.35,
+      "cutoff": 5400,
+      "detune": 3,
+      "space": 0.22,
+      "bend": 0.34,
+      "motion": 0.03,
+      "motionRate": 0.5,
+      "sub": 0.05,
+      "vibrato": 6,
+      "glide": 0.025,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "phase-distortion",
+        "relationship": "Designed patch within Phase-distorted expressive leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-changing-mask",
+      "name": "Changing Mask",
+      "role": "lead",
+      "family": "phase",
+      "familyLabel": "Phase-distorted expressive leads",
+      "engine": "phase-distortion",
+      "attack": 0.22,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.75,
+      "cutoff": 2300,
+      "detune": 3,
+      "space": 0.22,
+      "bend": 0.16,
+      "motion": 0.12,
+      "motionRate": 0.7,
+      "sub": 0.2,
+      "vibrato": 18,
+      "glide": 0.13,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "phase-distortion",
+        "relationship": "Designed patch within Phase-distorted expressive leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-needle-arc",
+      "name": "Needle Arc",
+      "role": "lead",
+      "family": "phase",
+      "familyLabel": "Phase-distorted expressive leads",
+      "engine": "phase-distortion",
+      "attack": 0.008,
+      "decay": 0.2,
+      "sustain": 0.35,
+      "release": 0.2,
+      "cutoff": 6900,
+      "detune": 3,
+      "space": 0.22,
+      "bend": 0.08,
+      "motion": 0.01,
+      "motionRate": 0.9,
+      "sub": 0,
+      "glide": 0,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "short articulated gesture",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": false,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "phase-distortion",
+        "relationship": "Designed patch within Phase-distorted expressive leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-velvet-angle",
+      "name": "Velvet Angle",
+      "role": "lead",
+      "family": "phase",
+      "familyLabel": "Phase-distorted expressive leads",
+      "engine": "phase-distortion",
+      "attack": 0.4,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 1,
+      "cutoff": 1400,
+      "detune": 3,
+      "space": 0.22,
+      "bend": 0.43,
+      "motion": 0.08,
+      "motionRate": 0.18,
+      "sub": 0.2,
+      "vibrato": 13,
+      "glide": 0.17,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "phase-distortion",
+        "relationship": "Designed patch within Phase-distorted expressive leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-molten-edge",
+      "name": "Molten Edge",
+      "role": "lead",
+      "family": "phase",
+      "familyLabel": "Phase-distorted expressive leads",
+      "engine": "phase-distortion",
+      "attack": 0.035,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.4,
+      "cutoff": 3800,
+      "detune": 3,
+      "space": 0.22,
+      "bend": 0.22,
+      "motion": 0.13,
+      "motionRate": 1.2,
+      "sub": 0.08,
+      "drive": 0.22,
+      "glide": 0.04,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "phase-distortion",
+        "relationship": "Designed patch within Phase-distorted expressive leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-folded-copper",
+      "name": "Folded Copper",
+      "role": "lead",
+      "family": "fold",
+      "familyLabel": "Folded and roughened leads",
+      "engine": "wavefold",
+      "attack": 0.04,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.45,
+      "cutoff": 4300,
+      "detune": 3,
+      "space": 0.22,
+      "fold": 1.7,
+      "foldEnv": 2.2,
+      "foldDecay": 0.65,
+      "sub": 0.12,
+      "glide": 0.04,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "wavefold",
+        "relationship": "Designed patch within Folded and roughened leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-bone-coil",
+      "name": "Bone Coil",
+      "role": "lead",
+      "family": "fold",
+      "familyLabel": "Folded and roughened leads",
+      "engine": "wavefold",
+      "attack": 0.24,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.7,
+      "cutoff": 2100,
+      "detune": 3,
+      "space": 0.22,
+      "fold": 3.2,
+      "foldEnv": 0.7,
+      "foldDecay": 1,
+      "sub": 0.2,
+      "vibrato": 15,
+      "glide": 0.1,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "wavefold",
+        "relationship": "Designed patch within Folded and roughened leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-crimson-filament",
+      "name": "Crimson Filament",
+      "role": "lead",
+      "family": "fold",
+      "familyLabel": "Folded and roughened leads",
+      "engine": "wavefold",
+      "attack": 0.008,
+      "decay": 0.22,
+      "sustain": 0.4,
+      "release": 0.25,
+      "cutoff": 6500,
+      "detune": 3,
+      "space": 0.22,
+      "fold": 4.6,
+      "foldEnv": 2,
+      "foldDecay": 0.25,
+      "sub": 0.04,
+      "glide": 0,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "wavefold",
+        "relationship": "Designed patch within Folded and roughened leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-hushed-fold",
+      "name": "Hushed Fold",
+      "role": "lead",
+      "family": "fold",
+      "familyLabel": "Folded and roughened leads",
+      "engine": "wavefold",
+      "attack": 0.4,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.9,
+      "cutoff": 1200,
+      "detune": 3,
+      "space": 0.22,
+      "fold": 1.1,
+      "foldEnv": 0.3,
+      "foldDecay": 1.5,
+      "sub": 0.25,
+      "vibrato": 10,
+      "glide": 0.14,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "wavefold",
+        "relationship": "Designed patch within Folded and roughened leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-serrated-ribbon",
+      "name": "Serrated Ribbon",
+      "role": "lead",
+      "family": "fold",
+      "familyLabel": "Folded and roughened leads",
+      "engine": "wavefold",
+      "attack": 0.08,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 0.55,
+      "cutoff": 3500,
+      "detune": 3,
+      "space": 0.22,
+      "fold": 2.5,
+      "foldEnv": 3.7,
+      "foldDecay": 0.9,
+      "sub": 0.08,
+      "vibrato": 21,
+      "glide": 0.09,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "wavefold",
+        "relationship": "Designed patch within Folded and roughened leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-last-ember",
+      "name": "Last Ember",
+      "role": "lead",
+      "family": "fold",
+      "familyLabel": "Folded and roughened leads",
+      "engine": "wavefold",
+      "attack": 0.6,
+      "decay": 0.6,
+      "sustain": 0.8,
+      "release": 1.1,
+      "cutoff": 1800,
+      "detune": 3,
+      "space": 0.22,
+      "fold": 3.8,
+      "foldEnv": 1.2,
+      "foldDecay": 2,
+      "sub": 0.15,
+      "vibrato": 9,
+      "glide": 0.19,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          84
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "wavefold",
+        "relationship": "Designed patch within Folded and roughened leads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-ghost-bow",
+      "name": "Ghost Bow",
+      "role": "lead",
+      "family": "hybrid",
+      "familyLabel": "Resonant and layered solo colors",
+      "engine": "bow",
+      "attack": 0.24,
+      "decay": 0.8,
+      "sustain": 0.86,
+      "release": 0.8,
+      "cutoff": 3300,
+      "detune": 3,
+      "space": 0.22,
+      "vibrato": 14,
+      "glide": 0.08,
+      "breath": 0.06,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          81
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "bow",
+        "relationship": "Designed patch within Resonant and layered solo colors; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-strange-chapel",
+      "name": "Strange Chapel",
+      "role": "lead",
+      "family": "hybrid",
+      "familyLabel": "Resonant and layered solo colors",
+      "engine": "organ",
+      "attack": 0.09,
+      "decay": 0.45,
+      "sustain": 0.8,
+      "release": 0.55,
+      "cutoff": 4200,
+      "detune": 3,
+      "space": 0.22,
+      "tremolo": 0.12,
+      "tremoloRate": 4,
+      "glide": 0,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          81
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "organ",
+        "relationship": "Designed patch within Resonant and layered solo colors; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-ring-messenger",
+      "name": "Ring Messenger",
+      "role": "lead",
+      "family": "hybrid",
+      "familyLabel": "Resonant and layered solo colors",
+      "engine": "ring",
+      "attack": 0.08,
+      "decay": 0.55,
+      "sustain": 0.75,
+      "release": 0.6,
+      "cutoff": 3900,
+      "detune": 3,
+      "space": 0.22,
+      "ratio": 0.5,
+      "vibrato": 13,
+      "glide": 0.07,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          81
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "ring",
+        "relationship": "Designed patch within Resonant and layered solo colors; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-liquid-witness",
+      "name": "Liquid Witness",
+      "role": "lead",
+      "family": "hybrid",
+      "familyLabel": "Resonant and layered solo colors",
+      "engine": "current",
+      "attack": 0.3,
+      "decay": 0.9,
+      "sustain": 0.85,
+      "release": 0.95,
+      "cutoff": 2500,
+      "detune": 3,
+      "space": 0.35,
+      "vibrato": 11,
+      "glide": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          81
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "current",
+        "relationship": "Designed patch within Resonant and layered solo colors; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-solo-string-circuit",
+      "name": "Solo String Circuit",
+      "role": "lead",
+      "family": "hybrid",
+      "familyLabel": "Resonant and layered solo colors",
+      "engine": "ensemble",
+      "attack": 0.15,
+      "decay": 0.6,
+      "sustain": 0.7,
+      "release": 0.65,
+      "cutoff": 2800,
+      "detune": 7,
+      "space": 0.22,
+      "vibrato": 8,
+      "glide": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          81
+        ],
+        "polyphony": 1,
+        "phraseStyle": "sustained call and answer",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": true,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "ensemble",
+        "relationship": "Designed patch within Resonant and layered solo colors; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    },
+    {
+      "id": "b03-stone-messenger",
+      "name": "Stone Messenger",
+      "role": "lead",
+      "family": "hybrid",
+      "familyLabel": "Resonant and layered solo colors",
+      "engine": "modal",
+      "attack": 0.003,
+      "decay": 1.3,
+      "sustain": 0,
+      "release": 0.6,
+      "cutoff": 6500,
+      "detune": 3,
+      "space": 0.32,
+      "glide": 0,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          81
+        ],
+        "polyphony": 1,
+        "phraseStyle": "short articulated gesture",
+        "maximumPhraseSeconds": 12,
+        "minimumRestSeconds": 0.12,
+        "foregroundPriority": "one foreground voice at a time",
+        "legatoPreference": false,
+        "requiredArticulation": "synthetic voice; no recorded interval transitions"
+      },
+      "derivation": {
+        "baseArchitecture": "modal",
+        "relationship": "Designed patch within Resonant and layered solo colors; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition; not yet in PC app"
+    }
+  ]
+}

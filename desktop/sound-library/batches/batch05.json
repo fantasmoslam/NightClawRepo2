@@ -1,0 +1,1997 @@
+{
+  "format": "nightclaw-audition-patches",
+  "schemaVersion": 1,
+  "dspRevision": 5,
+  "batch": 5,
+  "license": "CC0-1.0",
+  "title": "Keys, bells and plucks",
+  "patches": [
+    {
+      "id": "b05-dust-tines",
+      "name": "Dust Tines",
+      "role": "keys",
+      "family": "electric",
+      "familyLabel": "Electric keys",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 1.1,
+      "sustain": 0.02,
+      "release": 0.8,
+      "cutoff": 6500,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 3,
+      "index": 2.1,
+      "indexDecay": 0.2,
+      "tremolo": 0.18,
+      "tremoloRate": 4.1,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Electric keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-velvet-hammers",
+      "name": "Velvet Hammers",
+      "role": "keys",
+      "family": "electric",
+      "familyLabel": "Electric keys",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 1.8,
+      "sustain": 0.02,
+      "release": 1.1,
+      "cutoff": 3000,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 1,
+      "index": 0.9,
+      "indexDecay": 0.45,
+      "tremolo": 0.1,
+      "tremoloRate": 3.3,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Electric keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-copper-suitcase",
+      "name": "Copper Suitcase",
+      "role": "keys",
+      "family": "electric",
+      "familyLabel": "Electric keys",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 0.8,
+      "sustain": 0.02,
+      "release": 0.6,
+      "cutoff": 5400,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 2,
+      "index": 3.1,
+      "indexDecay": 0.16,
+      "drive": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Electric keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-night-piano-circuit",
+      "name": "Night Piano Circuit",
+      "role": "keys",
+      "family": "electric",
+      "familyLabel": "Electric keys",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 2,
+      "sustain": 0.02,
+      "release": 1.3,
+      "cutoff": 2400,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 0.5,
+      "index": 1.8,
+      "indexDecay": 0.65,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Electric keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-glass-hammer",
+      "name": "Glass Hammer",
+      "role": "keys",
+      "family": "electric",
+      "familyLabel": "Electric keys",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 0.65,
+      "sustain": 0.02,
+      "release": 0.5,
+      "cutoff": 8200,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 4,
+      "index": 2.7,
+      "indexDecay": 0.11,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Electric keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-old-voltage-keys",
+      "name": "Old Voltage Keys",
+      "role": "keys",
+      "family": "electric",
+      "familyLabel": "Electric keys",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 1.4,
+      "sustain": 0.02,
+      "release": 0.9,
+      "cutoff": 4300,
+      "detune": 8,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 1.005,
+      "index": 2.3,
+      "indexDecay": 0.3,
+      "tremolo": 0.15,
+      "tremoloRate": 5.2,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Electric keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-cactus-clav",
+      "name": "Cactus Clav",
+      "role": "keys",
+      "family": "clav",
+      "familyLabel": "Dry clav and pulse keys",
+      "engine": "analog",
+      "attack": 0.003,
+      "decay": 0.16,
+      "sustain": 0.02,
+      "release": 0.13,
+      "cutoff": 900,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "wave": "pulse",
+      "sweep": 4200,
+      "res": 0.45,
+      "pulseWidth": 0.22,
+      "drive": 0.2,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed factory patch within Dry clav and pulse keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-muted-switch",
+      "name": "Muted Switch",
+      "role": "keys",
+      "family": "clav",
+      "familyLabel": "Dry clav and pulse keys",
+      "engine": "analog",
+      "attack": 0.003,
+      "decay": 0.11,
+      "sustain": 0.02,
+      "release": 0.1,
+      "cutoff": 650,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "wave": "saw",
+      "sweep": 1800,
+      "res": 0.2,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed factory patch within Dry clav and pulse keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-copper-contact",
+      "name": "Copper Contact",
+      "role": "keys",
+      "family": "clav",
+      "familyLabel": "Dry clav and pulse keys",
+      "engine": "analog",
+      "attack": 0.003,
+      "decay": 0.27,
+      "sustain": 0.02,
+      "release": 0.2,
+      "cutoff": 1900,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "wave": "pulse",
+      "sweep": 3100,
+      "res": 0.6,
+      "pulseWidth": 0.35,
+      "drive": 0.35,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed factory patch within Dry clav and pulse keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-rubber-jack",
+      "name": "Rubber Jack",
+      "role": "keys",
+      "family": "clav",
+      "familyLabel": "Dry clav and pulse keys",
+      "engine": "analog",
+      "attack": 0.003,
+      "decay": 0.2,
+      "sustain": 0.02,
+      "release": 0.16,
+      "cutoff": 420,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "wave": "pulse",
+      "sweep": 2500,
+      "res": 0.72,
+      "pulseWidth": 0.6,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed factory patch within Dry clav and pulse keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-brittle-keys",
+      "name": "Brittle Keys",
+      "role": "keys",
+      "family": "clav",
+      "familyLabel": "Dry clav and pulse keys",
+      "engine": "analog",
+      "attack": 0.003,
+      "decay": 0.14,
+      "sustain": 0.02,
+      "release": 0.12,
+      "cutoff": 3200,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "wave": "saw",
+      "sweep": 2300,
+      "res": 0.1,
+      "drive": 0.45,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed factory patch within Dry clav and pulse keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-low-relay",
+      "name": "Low Relay",
+      "role": "keys",
+      "family": "clav",
+      "familyLabel": "Dry clav and pulse keys",
+      "engine": "analog",
+      "attack": 0.003,
+      "decay": 0.38,
+      "sustain": 0.02,
+      "release": 0.28,
+      "cutoff": 1100,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "wave": "pulse",
+      "sweep": 1000,
+      "res": 0.3,
+      "pulseWidth": 0.45,
+      "subOctave": 0.1,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed factory patch within Dry clav and pulse keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-dry-wire",
+      "name": "Dry Wire",
+      "role": "keys",
+      "family": "strings",
+      "familyLabel": "Synthetic picked strings",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.65,
+      "cutoff": 5200,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.19,
+      "stringDecay": 1.1,
+      "harmonicDamping": 0.2,
+      "stiffness": 0,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Synthetic picked strings; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-twang-circuit",
+      "name": "Twang Circuit",
+      "role": "keys",
+      "family": "strings",
+      "familyLabel": "Synthetic picked strings",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1,
+      "cutoff": 7200,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.12,
+      "stringDecay": 1.8,
+      "harmonicDamping": 0.12,
+      "stiffness": 0.00003,
+      "strikeNoise": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Synthetic picked strings; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-muted-nylon-voltage",
+      "name": "Muted Nylon Voltage",
+      "role": "keys",
+      "family": "strings",
+      "familyLabel": "Synthetic picked strings",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.4,
+      "cutoff": 2400,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.32,
+      "stringDecay": 0.65,
+      "harmonicDamping": 0.4,
+      "stiffness": 0,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Synthetic picked strings; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-rust-strings",
+      "name": "Rust Strings",
+      "role": "keys",
+      "family": "strings",
+      "familyLabel": "Synthetic picked strings",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.8,
+      "cutoff": 4300,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.23,
+      "stringDecay": 1.5,
+      "harmonicDamping": 0.24,
+      "stiffness": 0.0004,
+      "drive": 0.22,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Synthetic picked strings; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-hollow-plank",
+      "name": "Hollow Plank",
+      "role": "keys",
+      "family": "strings",
+      "familyLabel": "Synthetic picked strings",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.7,
+      "cutoff": 3400,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.42,
+      "stringDecay": 1.2,
+      "harmonicDamping": 0.15,
+      "stiffness": 0.0001,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Synthetic picked strings; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-long-cable",
+      "name": "Long Cable",
+      "role": "keys",
+      "family": "strings",
+      "familyLabel": "Synthetic picked strings",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.5,
+      "cutoff": 6200,
+      "detune": 0,
+      "space": 0.3,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.08,
+      "stringDecay": 2.7,
+      "harmonicDamping": 0.1,
+      "stiffness": 0.00002,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Synthetic picked strings; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-moon-harp",
+      "name": "Moon Harp",
+      "role": "keys",
+      "family": "harps",
+      "familyLabel": "Harp and luminous plucks",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.5,
+      "cutoff": 4700,
+      "detune": 0,
+      "space": 0.4,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.27,
+      "stringDecay": 2.3,
+      "harmonicDamping": 0.28,
+      "stiffness": 0,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Harp and luminous plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-silver-fingers",
+      "name": "Silver Fingers",
+      "role": "keys",
+      "family": "harps",
+      "familyLabel": "Harp and luminous plucks",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1,
+      "cutoff": 7800,
+      "detune": 0,
+      "space": 0.25,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.14,
+      "stringDecay": 1.6,
+      "harmonicDamping": 0.15,
+      "stiffness": 0.00006,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Harp and luminous plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-dark-zither",
+      "name": "Dark Zither",
+      "role": "keys",
+      "family": "harps",
+      "familyLabel": "Harp and luminous plucks",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.2,
+      "cutoff": 2700,
+      "detune": 0,
+      "space": 0.32,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.37,
+      "stringDecay": 1.9,
+      "harmonicDamping": 0.3,
+      "stiffness": 0.0002,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Harp and luminous plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-glass-thread",
+      "name": "Glass Thread",
+      "role": "keys",
+      "family": "harps",
+      "familyLabel": "Harp and luminous plucks",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.6,
+      "cutoff": 8500,
+      "detune": 0,
+      "space": 0.42,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.09,
+      "stringDecay": 2.5,
+      "harmonicDamping": 0.08,
+      "stiffness": 0.0006,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Harp and luminous plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-wooden-stars",
+      "name": "Wooden Stars",
+      "role": "keys",
+      "family": "harps",
+      "familyLabel": "Harp and luminous plucks",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.65,
+      "cutoff": 3800,
+      "detune": 0,
+      "space": 0.28,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.45,
+      "stringDecay": 0.95,
+      "harmonicDamping": 0.32,
+      "stiffness": 0.00008,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Harp and luminous plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-distant-lyre",
+      "name": "Distant Lyre",
+      "role": "keys",
+      "family": "harps",
+      "familyLabel": "Harp and luminous plucks",
+      "engine": "string",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.8,
+      "cutoff": 2100,
+      "detune": 0,
+      "space": 0.48,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "pickPosition": 0.21,
+      "stringDecay": 3,
+      "harmonicDamping": 0.35,
+      "stiffness": 0.00002,
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "string",
+        "relationship": "Designed factory patch within Harp and luminous plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-bronze-spur",
+      "name": "Bronze Spur",
+      "role": "keys",
+      "family": "bells",
+      "familyLabel": "Bells and metal chimes",
+      "engine": "bell",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.6,
+      "cutoff": 6500,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "bellRatios": [
+        1,
+        2.4,
+        5.1,
+        8.6
+      ],
+      "bellLevels": [
+        0.7,
+        0.3,
+        0.14,
+        0.06
+      ],
+      "bellDamping": [
+        0.5,
+        1.2,
+        2.3,
+        3.1
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": true,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "bell",
+        "relationship": "Designed factory patch within Bells and metal chimes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-glass-bell",
+      "name": "Glass Bell",
+      "role": "keys",
+      "family": "bells",
+      "familyLabel": "Bells and metal chimes",
+      "engine": "bell",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.9,
+      "cutoff": 8500,
+      "detune": 0,
+      "space": 0.4,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "bellRatios": [
+        1,
+        2.76,
+        5.4,
+        8.93
+      ],
+      "bellLevels": [
+        0.6,
+        0.28,
+        0.18,
+        0.1
+      ],
+      "bellDamping": [
+        0.35,
+        0.8,
+        1.5,
+        2.3
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": true,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "bell",
+        "relationship": "Designed factory patch within Bells and metal chimes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-iron-chapel",
+      "name": "Iron Chapel",
+      "role": "keys",
+      "family": "bells",
+      "familyLabel": "Bells and metal chimes",
+      "engine": "bell",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.5,
+      "cutoff": 3900,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "bellRatios": [
+        1,
+        1.48,
+        2.09,
+        4.19
+      ],
+      "bellLevels": [
+        0.65,
+        0.4,
+        0.22,
+        0.1
+      ],
+      "bellDamping": [
+        0.6,
+        0.7,
+        1.4,
+        2.4
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": true,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "bell",
+        "relationship": "Designed factory patch within Bells and metal chimes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-muted-brass-bell",
+      "name": "Muted Brass Bell",
+      "role": "keys",
+      "family": "bells",
+      "familyLabel": "Bells and metal chimes",
+      "engine": "bell",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.6,
+      "cutoff": 3000,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "bellRatios": [
+        1,
+        2.02,
+        3.98,
+        6.1
+      ],
+      "bellLevels": [
+        0.8,
+        0.2,
+        0.1,
+        0.04
+      ],
+      "bellDamping": [
+        1.5,
+        2.7,
+        4,
+        6
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": true,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "bell",
+        "relationship": "Designed factory patch within Bells and metal chimes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-ceramic-chime",
+      "name": "Ceramic Chime",
+      "role": "keys",
+      "family": "bells",
+      "familyLabel": "Bells and metal chimes",
+      "engine": "bell",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.1,
+      "cutoff": 5600,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "bellRatios": [
+        1,
+        2.71,
+        5.22,
+        9.1
+      ],
+      "bellLevels": [
+        0.75,
+        0.22,
+        0.11,
+        0.06
+      ],
+      "bellDamping": [
+        0.8,
+        1.8,
+        2.8,
+        4
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": true,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "bell",
+        "relationship": "Designed factory patch within Bells and metal chimes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-alien-campanile",
+      "name": "Alien Campanile",
+      "role": "keys",
+      "family": "bells",
+      "familyLabel": "Bells and metal chimes",
+      "engine": "bell",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.8,
+      "cutoff": 7200,
+      "detune": 0,
+      "space": 0.45,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "bellRatios": [
+        1,
+        1.414,
+        3.14,
+        7.13
+      ],
+      "bellLevels": [
+        0.6,
+        0.24,
+        0.14,
+        0.09
+      ],
+      "bellDamping": [
+        0.4,
+        0.7,
+        1.1,
+        1.9
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          55,
+          88
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": true,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "bell",
+        "relationship": "Designed factory patch within Bells and metal chimes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-bone-marimba",
+      "name": "Bone Marimba",
+      "role": "keys",
+      "family": "mallets",
+      "familyLabel": "Wood, stone and resonant mallets",
+      "engine": "modal",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.6,
+      "cutoff": 4500,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "modalRatios": [
+        1,
+        4,
+        10,
+        16
+      ],
+      "modalLevels": [
+        0.8,
+        0.24,
+        0.09,
+        0.03
+      ],
+      "modalDamping": [
+        1.6,
+        5,
+        9,
+        15
+      ],
+      "strikeNoise": 0.1,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "modal",
+        "relationship": "Designed factory patch within Wood, stone and resonant mallets; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-stone-keys",
+      "name": "Stone Keys",
+      "role": "keys",
+      "family": "mallets",
+      "familyLabel": "Wood, stone and resonant mallets",
+      "engine": "modal",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.9,
+      "cutoff": 6100,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "modalRatios": [
+        1,
+        2.15,
+        4.8,
+        7.5
+      ],
+      "modalLevels": [
+        0.75,
+        0.28,
+        0.14,
+        0.06
+      ],
+      "modalDamping": [
+        1.2,
+        2.3,
+        4.6,
+        8
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "modal",
+        "relationship": "Designed factory patch within Wood, stone and resonant mallets; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-hollow-log",
+      "name": "Hollow Log",
+      "role": "keys",
+      "family": "mallets",
+      "familyLabel": "Wood, stone and resonant mallets",
+      "engine": "modal",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.35,
+      "cutoff": 2200,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "modalRatios": [
+        1,
+        2.76,
+        5.4,
+        8.9
+      ],
+      "modalLevels": [
+        0.8,
+        0.2,
+        0.07,
+        0.02
+      ],
+      "modalDamping": [
+        3,
+        6,
+        11,
+        17
+      ],
+      "strikeNoise": 0.18,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "modal",
+        "relationship": "Designed factory patch within Wood, stone and resonant mallets; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-cold-vibraphone",
+      "name": "Cold Vibraphone",
+      "role": "keys",
+      "family": "mallets",
+      "familyLabel": "Wood, stone and resonant mallets",
+      "engine": "modal",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.4,
+      "cutoff": 7400,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "modalRatios": [
+        1,
+        4,
+        10,
+        16
+      ],
+      "modalLevels": [
+        0.7,
+        0.15,
+        0.08,
+        0.03
+      ],
+      "modalDamping": [
+        0.7,
+        1.8,
+        4.5,
+        8
+      ],
+      "tremolo": 0.2,
+      "tremoloRate": 5.5,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "modal",
+        "relationship": "Designed factory patch within Wood, stone and resonant mallets; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-clay-drops",
+      "name": "Clay Drops",
+      "role": "keys",
+      "family": "mallets",
+      "familyLabel": "Wood, stone and resonant mallets",
+      "engine": "modal",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 0.6,
+      "cutoff": 3900,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "modalRatios": [
+        1,
+        1.51,
+        2.08,
+        3.73
+      ],
+      "modalLevels": [
+        0.8,
+        0.3,
+        0.1,
+        0.04
+      ],
+      "modalDamping": [
+        2,
+        3.7,
+        6,
+        10
+      ],
+      "strikeNoise": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "modal",
+        "relationship": "Designed factory patch within Wood, stone and resonant mallets; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-lithic-resonator",
+      "name": "Lithic Resonator",
+      "role": "keys",
+      "family": "mallets",
+      "familyLabel": "Wood, stone and resonant mallets",
+      "engine": "modal",
+      "attack": 0.003,
+      "decay": 1.2,
+      "sustain": 0.02,
+      "release": 1.2,
+      "cutoff": 5200,
+      "detune": 0,
+      "space": 0.35,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "modalRatios": [
+        1,
+        2.32,
+        4.13,
+        6.91
+      ],
+      "modalLevels": [
+        0.7,
+        0.35,
+        0.18,
+        0.08
+      ],
+      "modalDamping": [
+        0.8,
+        1.7,
+        3.3,
+        5.7
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "modal",
+        "relationship": "Designed factory patch within Wood, stone and resonant mallets; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-neon-thumb",
+      "name": "Neon Thumb",
+      "role": "keys",
+      "family": "digital",
+      "familyLabel": "Digital and percussive plucks",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 0.28,
+      "sustain": 0.02,
+      "release": 0.22,
+      "cutoff": 7100,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 2,
+      "index": 3.8,
+      "indexDecay": 0.09,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Digital and percussive plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-metal-dew",
+      "name": "Metal Dew",
+      "role": "keys",
+      "family": "digital",
+      "familyLabel": "Digital and percussive plucks",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 0.9,
+      "sustain": 0.02,
+      "release": 0.8,
+      "cutoff": 8500,
+      "detune": 0,
+      "space": 0.35,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 2.414,
+      "index": 2.1,
+      "indexDecay": 0.35,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Digital and percussive plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-rubber-prism",
+      "name": "Rubber Prism",
+      "role": "keys",
+      "family": "digital",
+      "familyLabel": "Digital and percussive plucks",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 0.4,
+      "sustain": 0.02,
+      "release": 0.3,
+      "cutoff": 2600,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 0.5,
+      "index": 4.2,
+      "indexDecay": 0.16,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Digital and percussive plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-splinter-fm",
+      "name": "Splinter FM",
+      "role": "keys",
+      "family": "digital",
+      "familyLabel": "Digital and percussive plucks",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 0.2,
+      "sustain": 0.02,
+      "release": 0.18,
+      "cutoff": 9000,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 5,
+      "index": 2.8,
+      "indexDecay": 0.06,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Digital and percussive plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-tuned-sparks",
+      "name": "Tuned Sparks",
+      "role": "keys",
+      "family": "digital",
+      "familyLabel": "Digital and percussive plucks",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 0.75,
+      "sustain": 0.02,
+      "release": 0.6,
+      "cutoff": 5200,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 3,
+      "index": 1.5,
+      "indexDecay": 0.24,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Digital and percussive plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-frozen-pixel",
+      "name": "Frozen Pixel",
+      "role": "keys",
+      "family": "digital",
+      "familyLabel": "Digital and percussive plucks",
+      "engine": "fm",
+      "attack": 0.003,
+      "decay": 1.3,
+      "sustain": 0.02,
+      "release": 1,
+      "cutoff": 4000,
+      "detune": 0,
+      "space": 0.32,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "ratio": 1.005,
+      "index": 4.7,
+      "indexDecay": 0.45,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed factory patch within Digital and percussive plucks; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-velvet-organ-keys",
+      "name": "Velvet Organ Keys",
+      "role": "keys",
+      "family": "hybrid",
+      "familyLabel": "Hybrid and unusual keys",
+      "engine": "organ",
+      "attack": 0.012,
+      "decay": 0.6,
+      "sustain": 0.15,
+      "release": 0.45,
+      "cutoff": 2400,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "tremolo": 0.1,
+      "tremoloRate": 4,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "organ",
+        "relationship": "Designed factory patch within Hybrid and unusual keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-folded-hammer",
+      "name": "Folded Hammer",
+      "role": "keys",
+      "family": "hybrid",
+      "familyLabel": "Hybrid and unusual keys",
+      "engine": "wavefold",
+      "attack": 0.003,
+      "decay": 0.5,
+      "sustain": 0.02,
+      "release": 0.4,
+      "cutoff": 4600,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "fold": 2.4,
+      "foldEnv": 3,
+      "foldDecay": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "wavefold",
+        "relationship": "Designed factory patch within Hybrid and unusual keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-phase-clav",
+      "name": "Phase Clav",
+      "role": "keys",
+      "family": "hybrid",
+      "familyLabel": "Hybrid and unusual keys",
+      "engine": "phase-distortion",
+      "attack": 0.003,
+      "decay": 0.25,
+      "sustain": 0.02,
+      "release": 0.2,
+      "cutoff": 3600,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "bend": 0.17,
+      "motion": 0.04,
+      "motionRate": 0.3,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "phase-distortion",
+        "relationship": "Designed factory patch within Hybrid and unusual keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-ghost-bow-keys",
+      "name": "Ghost Bow Keys",
+      "role": "keys",
+      "family": "hybrid",
+      "familyLabel": "Hybrid and unusual keys",
+      "engine": "bow",
+      "attack": 0.055,
+      "decay": 0.65,
+      "sustain": 0.06,
+      "release": 0.5,
+      "cutoff": 3100,
+      "detune": 0,
+      "space": 0.22,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "drive": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "bow",
+        "relationship": "Designed factory patch within Hybrid and unusual keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-water-keyboard",
+      "name": "Water Keyboard",
+      "role": "keys",
+      "family": "hybrid",
+      "familyLabel": "Hybrid and unusual keys",
+      "engine": "current",
+      "attack": 0.009,
+      "decay": 1.1,
+      "sustain": 0.05,
+      "release": 0.85,
+      "cutoff": 6000,
+      "detune": 0,
+      "space": 0.35,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "current",
+        "relationship": "Designed factory patch within Hybrid and unusual keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b05-vowel-pluck",
+      "name": "Vowel Pluck",
+      "role": "keys",
+      "family": "hybrid",
+      "familyLabel": "Hybrid and unusual keys",
+      "engine": "formant",
+      "attack": 0.005,
+      "decay": 0.3,
+      "sustain": 0.03,
+      "release": 0.25,
+      "cutoff": 4100,
+      "detune": 0,
+      "space": 0.2,
+      "velocityToIndex": 0.8,
+      "velocityToCutoff": 0.5,
+      "wave": "pulse",
+      "formants": [
+        610,
+        1350,
+        2600
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          48,
+          84
+        ],
+        "maximumChordNotes": 4,
+        "phraseStyle": "articulated notes with audible rests",
+        "avoidRapidRetriggering": false,
+        "foreground": "support or short answering gesture",
+        "profileStatus": "metadata; not enforced by current app"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed factory patch within Hybrid and unusual keys; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    }
+  ]
+}

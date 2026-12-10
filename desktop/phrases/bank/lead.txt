@@ -1,0 +1,991 @@
+# The Lead's phrase families (the format: ../FORMAT.md). Original, written for NightClaw.
+
+# ---------------------------------------------------------------- statements: the idea said plainly
+family lead.statement.ridge-01
+  part     lead
+  job      statement
+  mood     grand searching
+  answers  opening statement
+  idea        0/8 2/4 4/4 5/8. 4/8
+  answer      4/4 2/4 1/8 0/16
+  restrained  0/8 2/8^ 4/16
+  intense     0/4 2/2 4/2 7/8> 5/4~ 4/4 2/8
+
+family lead.statement.horizon-01
+  part     lead
+  job      statement
+  mood     grand
+  tempo    slow mid
+  answers  opening
+  idea        0/12 4/4~ 3/4~ 4/4 7/16, 6/4 4/12
+  answer      7/8 6/4 4/4 2/4~ 1/4 0/8
+  restrained  0/12 4/4~ 3/4 4/12^
+  intense     0/8 4/4~ 3/2~ 4/2 7/8>, 6/4~ 7/4 9/8^ 7/4 4/12
+
+family lead.statement.dust-step-01
+  part     lead
+  scales   7
+  job      statement
+  mood     dark tense
+  tempo    slow mid
+  idea        0/6 0/2~ -1/4~ 0/4 2/10^ r/2 1/4 2/8
+  answer      2/6 2/2~ 1/4~ 0/4~ -1/4 0/12^
+  restrained  0/8 -1/4~ 0/4 2/16^
+  intense     0/4. 0/2~ -1/2~ 0/2 2/2 4/4> 2/2~ 1/2~ 2/4 4/8^, 2/8
+
+family lead.statement.lantern-01
+  part     lead
+  job      statement
+  mood     still searching
+  tempo    slow
+  idea        4/16 5/4~ 4/4 2/8
+  answer      2/16 1/4~ 2/4 0/8
+  restrained  4/12 2/20
+  intense     4/8 5/4 7/4~ 6/4 4/4, 5/4~ 4/4 2/8
+
+family lead.statement.canyon-call-01
+  part     lead
+  job      statement
+  mood     grand wild
+  tempo    mid fast
+  answers  statement
+  idea        0/2. 0/2. 7/8 6/2 4/2~ 5/4 4/12
+  answer      4/2. 4/2 2/8 1/4~ 2/4 0/12
+  restrained  0/4 7/8 4/20
+  intense     0/2. 0/2. 7/6>~ 6/2~ 7/2 9/6 7/2~ 6/2 4/8
+
+family lead.statement.mesa-run-01
+  part     lead
+  job      statement
+  mood     tense wild
+  tempo    fast
+  idea        4/2 2/2~ 1/2~ 2/2 4/2~ 5/2~ 4/4 2/8 r/8
+  answer      4/2 2/2~ 1/2~ 2/2 0/4~ -1/4 0/16
+  restrained  4/4 2/4 4/8 2/16
+  intense     4/2 2/2~ 1/2~ 2/2 4/2~ 5/2 7/2 5/2~ 4/2 2/2 4/2~ 5/2 7/8>, 4/8
+
+family lead.statement.tar-lurch-01
+  part     lead
+  job      statement
+  mood     dark
+  tempo    slow
+  idea        -3/6~ -2/2 0/8^ 1/6~ 0/2 -3/8
+  answer      -3/6~ -2/2 0/8^ -1/4~ -2/4 -3/8
+  restrained  -3/10 0/6 -3/16
+  intense     -3/4~ -2/2 0/2 2/4~ 1/4~ 0/4 2/4 4/8^
+
+family lead.statement.bonefire-01
+  part     lead
+  scales   7
+  job      statement
+  mood     wild grand
+  tempo    fast
+  idea        0/3> 2/3> 4/2. r/2 4/3~ 5/3~ 4/2 2/8 r/6
+  answer      4/3> 2/3> 0/2. r/2 2/3~ 1/3 0/16
+  restrained  0/3 2/3 4/10 2/16
+  intense     0/3> 2/3> 4/2. 7/2~ 6/3> 4/3~ 5/2~ 4/2 2/2 4/4 7/6
+
+family lead.statement.trail-sigh-01
+  part     lead
+  scales   7
+  job      statement
+  mood     still dark
+  tempo    slow mid
+  idea        4/8 3/8 2/8 1/4~ 2/4
+  answer      2/8 1/4 0/20
+  restrained  4/6~ 3/2 2/24
+  intense     7/4~ 6/4~ 5/4~ 4/4 3/8 2/4 4/4
+
+family lead.statement.far-ridge-01
+  part     lead
+  job      statement
+  mood     searching grand
+  tempo    mid
+  answers  opening
+  idea        r/4 0/2 2/2 4/8^ 5/4 7/4~ 6/4 4/4
+  answer      r/4 7/2~ 6/2 4/8 2/4~ 1/4 0/8
+  restrained  r/4 0/4 4/8 2/16
+  intense     r/2 0/2 2/2 4/2 7/8> 6/4~ 7/4 9/4 7/4
+
+family lead.statement.storm-warning-01
+  part     lead
+  scales   7
+  job      statement
+  mood     tense
+  idea        2/2. 2/2. 2/4~ 3/4 2/4. 2/2. 2/2 4/12
+  answer      4/2. 4/2. 4/4~ 3/4~ 2/4~ 1/4 0/12
+  restrained  2/4. 2/4 3/8 2/16
+  intense     2/2. 2/2. 2/2~ 3/2 4/2. 4/2. 4/2~ 5/2 7/8> 6/4 4/4
+
+family lead.statement.lone-rider-01
+  part     lead
+  job      statement
+  mood     searching still
+  tempo    slow mid
+  idea        0/8 4/8 2/4 4/4 2/8
+  answer      4/8 2/8 1/4 0/12
+  restrained  0/2 4/14 2/16
+  intense     0/4 4/4 2/4 4/4 7/4~ 6/4 4/8
+
+# ---------------------------------------------------------------- openings: the first words of a section
+family lead.opening.first-light-01
+  part     lead
+  job      opening
+  mood     still searching
+  tempo    slow mid
+  idea        0/16 2/8^ 4/8
+  answer      4/16 2/8 0/8
+  restrained  0/20 4/12
+  intense     0/8 2/4 4/4 7/8 4/8
+
+family lead.opening.dawn-horn-01
+  part     lead
+  job      opening
+  mood     grand
+  tempo    mid
+  idea        0/4 -3/4~ -2/4 0/8^ 4/8 2/4
+  answer      4/4 2/4 4/12^ 0/12
+  restrained  0/10 -3/2 0/20
+  intense     0/4 -3/4 -1/2~ 0/2 2/2 4/2 7/8> 6/4 4/4
+
+family lead.opening.cave-mouth-01
+  part     lead
+  job      opening
+  mood     dark
+  tempo    slow
+  idea        r/8 0/8 -1/4 -3/12
+  answer      r/8 -3/8 -2/4~ -3/4 0/8
+  restrained  r/8 0/8 -3/16
+  intense     r/4 0/4 2/4 0/4~ -1/4 -3/4~ -2/4 0/4
+
+family lead.opening.open-plain-01
+  part     lead
+  job      opening
+  mood     searching still
+  idea        4/4 2/4 4/8^ 9/16
+  answer      9/4 7/4 5/8 4/4 0/12
+  restrained  4/6 2/6 4/20^
+  intense     4/4 2/4 4/4~ 5/4 7/4 9/8^ 7/4
+
+family lead.opening.thunder-gate-01
+  part     lead
+  job      opening
+  mood     tense grand
+  tempo    mid fast
+  idea        0/2.> 0/2. 0/4 r/4 4/2.> 4/2. 4/4 r/4 5/2~ 4/2 2/4
+  answer      4/2.> 4/2. 4/4 r/4 2/2. 2/2 0/16
+  restrained  0/4 r/4 4/8 r/8 2/8
+  intense     0/2.> 0/2. 0/2 2/2 4/2.> 4/2. 4/2~ 5/2 7/4.> 7/4~ 6/4 4/4
+
+family lead.opening.seeker-01
+  part     lead
+  job      opening
+  mood     searching
+  tempo    mid
+  answers  statement
+  idea        r/2 4/2~ 5/2 7/2 9/8^ 7/4 4/12
+  answer      r/2 9/2 7/2 5/2 4/8 2/4 0/12
+  restrained  r/4 4/4 7/8 4/16
+  intense     r/2 4/2~ 5/2 7/2 9/4 11/4 9/4 7/4 9/8^
+
+family lead.opening.night-wind-01
+  part     lead
+  job      opening
+  mood     dark still
+  tempo    slow
+  idea        2/12 1/4 0/12, -1/4 2/16
+  answer      2/12 1/4 0/12, -1/4 0/16^
+  restrained  2/6 0/26
+  intense     2/8 1/4~ 2/4 4/8^ 3/4~ 2/4, 1/4~ 2/4 4/8
+
+family lead.opening.herd-rise-01
+  part     lead
+  job      opening
+  mood     grand wild
+  tempo    fast
+  idea        0/2 2/2 4/2. 7/2. r/8 6/2 4/2 2/4 4/8
+  answer      0/2 2/2 4/2. 7/2. r/8 6/2 4/2 2/4 0/8
+  restrained  0/4 4/4 r/8 2/16
+  intense     0/2 2/2 4/2. 7/2~ 6/2~ 7/2 9/4 7/2 9/2~ 10/4> 9/8
+
+family lead.opening.smoke-signal-01
+  part     lead
+  scales   7
+  job      opening
+  mood     tense searching
+  idea        4/1. 4/7 r/8 2/1. 2/7 r/8
+  answer      4/1. 4/7 r/8 0/1. 0/15
+  restrained  4/8 r/8 2/16
+  intense     4/1. 4/7 r/4 5/1. 5/3 4/1. 4/7 r/4 2/1. 2/3
+
+family lead.opening.high-pass-01
+  part     lead
+  job      opening
+  mood     grand searching
+  tempo    mid fast
+  idea        2/4 4/4~ 5/4 7/2 9/2 11/12^ 9/4
+  answer      9/4 7/4 5/4~ 4/4 2/12 0/4
+  restrained  2/2 4/2. 7/28
+  intense     2/2 4/2~ 5/2 7/2 9/2 7/2 9/2 11/2 12/8>^ 11/4 9/4
+
+family lead.opening.slow-tide-01
+  part     lead
+  scales   7
+  job      opening
+  mood     still
+  tempo    slow
+  idea        0/24 2/8^ r/8 4/24
+  answer      4/24 2/8 r/8 0/24
+  restrained  0/32, 4/16
+  intense     0/16 2/8^ 4/8 r/8 4/8 5/8 4/8
+
+family lead.opening.sentinel-eye-01
+  part     lead
+  job      opening
+  mood     dark tense
+  tempo    slow mid
+  idea        -3/4 0/4~ -1/4~ -2/4 -3/16
+  answer      -3/4 0/4~ -1/4~ -2/4~ -3/4 0/12
+  restrained  -3/12 0/4 -3/16
+  intense     -3/4 0/4~ -1/2~ 0/2 2/4>~ 1/4~ 0/4~ -1/4 -3/4
+
+# ---------------------------------------------------------------- answers: a reply to what was just said
+family lead.answer.echo-back-01
+  part     lead
+  job      answer
+  mood     still
+  answers  statement opening
+  idea        r/8 4/4 2/4 0/16
+  answer      r/8 4/8 0/16
+  restrained  r/8 2/8 0/16
+  intense     r/4 4/2~ 5/2~ 4/4 2/4~ 1/4 0/12
+
+family lead.answer.nod-01
+  part     lead
+  job      answer
+  mood     dark
+  tempo    slow mid
+  answers  statement suspension
+  idea        -3/8 -1/4 0/20^
+  answer      0/8 -1/4 -3/20
+  restrained  -3/12 0/20
+  intense     -3/4~ -2/4~ -1/4~ 0/4 2/8^ 0/8
+
+family lead.answer.reply-high-01
+  part     lead
+  job      answer
+  mood     grand searching
+  tempo    mid
+  answers  statement opening
+  idea        7/4~ 6/4 4/8 5/4~ 4/4 2/8
+  answer      7/4~ 6/4 4/8 2/4~ 1/4 0/8
+  restrained  7/8 4/24
+  intense     9/4> 7/4~ 6/4 4/4~ 5/4~ 4/4 2/4 4/4
+
+family lead.answer.under-breath-01
+  part     lead
+  job      answer
+  mood     still dark
+  tempo    slow
+  answers  statement continuation
+  idea        r/16 2/8 0/8
+  answer      r/16 0/16
+  restrained  r/24 0/8
+  intense     r/8 2/4 4/4 2/4~ 1/4 0/8
+
+family lead.answer.gallop-reply-01
+  part     lead
+  job      answer
+  mood     wild
+  tempo    fast
+  answers  statement
+  idea        4/2. 4/1. 4/1 2/2. 2/1. 2/1 0/4 r/4 4/2 2/2 0/12
+  answer      4/2. 4/1. 4/1 2/2. 2/1. 2/1 0/4 r/4 2/2~ 1/2 0/12
+  restrained  4/4 2/4 0/8 r/16
+  intense     4/2. 4/1. 4/1 5/2. 5/1. 5/1 7/4> r/4 5/2~ 4/2 2/4 0/8
+
+family lead.answer.distant-yes-01
+  part     lead
+  job      answer
+  mood     searching
+  tempo    mid
+  answers  opening statement
+  idea        0/4 2/4 4/16^ 2/8
+  answer      4/4 2/4 0/24
+  restrained  0/8 4/24
+  intense     0/4 2/4 4/4~ 5/4 7/8^ 4/8
+
+family lead.answer.iron-reply-01
+  part     lead
+  job      answer
+  mood     tense wild
+  tempo    mid fast
+  answers  statement
+  idea        0/2.> r/2 0/2.> r/2 -1/2~ 0/2 2/4 r/4 1/4 0/8
+  answer      0/2.> r/2 0/2.> r/2 2/2~ 1/2~ 0/4 r/4 -1/4 0/8
+  restrained  0/4 r/4 0/4 r/4 0/16
+  intense     0/2> 2/2 0/2> 2/2 4/2 2/2 4/4~ 5/4~ 4/4 2/8
+
+family lead.answer.low-agree-01
+  part     lead
+  job      answer
+  mood     dark still
+  tempo    slow
+  answers  statement suspension
+  idea        -5/12 -3/4 -2/8^ -3/8
+  answer      -3/12 -2/4 -3/8 -7/8
+  restrained  -5/10 -3/22^
+  intense     -5/4 -3/4~ -2/4~ -3/4 0/8 -1/4 -3/4
+
+family lead.answer.brightening-01
+  part     lead
+  job      answer
+  mood     grand
+  tempo    mid
+  answers  statement opening
+  idea        4/8 5/4 7/4 9/16^
+  answer      9/8 7/8 4/16
+  restrained  4/8 7/24
+  intense     4/4~ 5/4 7/4 9/4 11/8>^ 9/8
+
+family lead.answer.shrug-01
+  part     lead
+  scales   7
+  job      answer
+  mood     tense searching
+  answers  statement
+  idea        2/4~ 3/4 2/8 r/16
+  answer      2/4~ 1/4 0/8 r/16
+  restrained  2/8 r/24
+  intense     2/2~ 3/2~ 4/2~ 3/2~ 2/4 r/4 4/2~ 5/2~ 4/4> 2/8
+
+family lead.answer.call-and-wait-01
+  part     lead
+  job      answer
+  mood     searching still
+  tempo    slow
+  answers  opening statement
+  idea        r/16 4/4~ 5/4 4/8
+  answer      r/16 4/4 2/4 0/8
+  restrained  r/16 4/16
+  intense     r/8 4/4~ 5/4 7/8^ 6/4 4/4
+
+family lead.answer.ember-01
+  part     lead
+  job      answer
+  mood     dark wild
+  tempo    fast
+  answers  statement
+  idea        0/1 2/1 0/2~ -1/4 0/8 r/16
+  answer      0/1 2/1 0/2~ -1/4 -3/8 r/16
+  restrained  0/4~ -1/4 0/8 r/16
+  intense     0/1 2/1 4/2 2/4 0/1 2/1 4/2~ 5/4> 4/8 2/8
+
+# ---------------------------------------------------------------- suspensions: a line left hanging
+family lead.suspension.hang-glide-01
+  part     lead
+  job      suspension
+  mood     still
+  tempo    slow
+  idea        2/8, 3/24^ 2/16
+  answer      3/24 2/8, 0/16
+  restrained  2/16 3/16^, 2/16
+  intense     2/8 4/8^ 5/24, 4/8 2/16
+
+family lead.suspension.held-breath-01
+  part     lead
+  job      suspension
+  mood     tense
+  idea        4/4. 4/4 5/16 4/8
+  answer      4/4. 4/4 5/16 4/4 0/4
+  restrained  4/8 5/16 4/8
+  intense     4/2. 4/2~ 5/2 7/2 8/16> 7/8
+
+family lead.suspension.mesa-shadow-01
+  part     lead
+  job      suspension
+  mood     dark
+  tempo    slow
+  idea        -3/8 -2/16^ -3/8
+  answer      -3/8 -2/8^ -3/8 -7/8
+  restrained  -3/16 -2/8^ -3/8
+  intense     -3/4 -1/4~ 0/4 1/12^ 0/4 -3/4
+
+family lead.suspension.suspended-sky-01
+  part     lead
+  job      suspension
+  mood     grand searching
+  tempo    mid
+  idea        7/8 8/16^ 7/4 4/4
+  answer      7/8 8/16^ 7/8
+  restrained  7/8 8/8^ 7/16
+  intense     4/4~ 5/4 7/4 9/12>^ 8/4~ 7/4
+
+family lead.suspension.questioning-01
+  part     lead
+  job      suspension
+  mood     searching
+  idea        0/8 2/8^ 3/8 2/8
+  answer      0/8 2/8^ 1/8 0/8
+  restrained  0/12 3/2 2/18
+  intense     0/4 2/4 4/4~ 5/4 7/8^ 6/4 4/4
+
+family lead.suspension.dust-haze-01
+  part     lead
+  scales   7
+  job      suspension
+  mood     still dark
+  tempo    slow
+  idea        2/32, 3/16^ 2/16
+  answer      2/32, 1/16 0/16
+  restrained  2/32 r/16
+  intense     2/16 4/16^, 5/16 4/8 2/8
+
+family lead.suspension.tension-wire-01
+  part     lead
+  job      suspension
+  mood     tense wild
+  tempo    fast
+  idea        4/2~ 5/2~ 4/2~ 5/2~ 4/2~ 5/2~ 4/2~ 5/2 4/16
+  answer      4/2~ 5/2~ 4/2~ 5/2~ 4/2~ 3/2~ 2/2~ 1/2 0/16
+  restrained  4/4~ 5/4 4/8 4/16
+  intense     4/2~ 5/2~ 4/2~ 5/2 7/2~ 8/2~ 7/2~ 8/2 9/16>
+
+family lead.suspension.long-look-01
+  part     lead
+  job      suspension
+  mood     searching grand
+  tempo    slow mid
+  idea        0/16 4/16, 3/16 2/16
+  answer      0/16 4/16, 2/16 0/16
+  restrained  0/16 4/16, 2/32
+  intense     0/8 4/8 3/4~ 2/4 4/8^, 7/16> 6/4 4/12
+
+family lead.suspension.crater-01
+  part     lead
+  scales   7
+  job      suspension
+  mood     dark tense
+  tempo    mid
+  idea        2/4 3/12^ 2/16
+  answer      2/4 1/12 0/16
+  restrained  2/14 3/2 2/16
+  intense     2/4~ 3/4~ 4/4 5/12>^ 4/8
+
+family lead.suspension.eagle-hover-01
+  part     lead
+  job      suspension
+  mood     grand
+  tempo    fast
+  idea        7/2 9/2 7/2 9/2 11/24
+  answer      11/2 9/2 7/2 9/2 7/24
+  restrained  7/8 11/24
+  intense     7/2 9/2 11/2 9/2 11/2~ 12/2~ 11/4 14/16>
+
+family lead.suspension.waiting-room-01
+  part     lead
+  job      suspension
+  mood     still
+  idea        r/8 4/8 r/8 4/8
+  answer      r/8 4/8 r/8 0/8
+  restrained  r/8 4/8 r/16
+  intense     r/8 4/4~ 5/4 r/8 4/4 2/4
+
+family lead.suspension.fault-line-01
+  part     lead
+  job      suspension
+  mood     tense dark
+  tempo    slow
+  idea        -1/4~ 0/4~ -1/4~ 0/4 2/16^
+  answer      -1/4~ 0/4~ -1/4~ -2/4 -3/16
+  restrained  -1/4 0/12^ 2/16
+  intense     -1/2~ 0/2~ -1/2~ 0/2 2/4 4/4 5/8>^ 4/8
+
+# ---------------------------------------------------------------- continuations: the line going on
+family lead.continuation.river-run-01
+  part     lead
+  scales   7
+  job      continuation
+  mood     still searching
+  tempo    mid
+  idea        0/6~ 1/2~ 2/4 4/6 2/2~ 1/4 2/8^
+  answer      0/6~ 1/2~ 2/4 4/6 2/2~ 1/4 0/8
+  restrained  0/8 2/8^ 4/8 2/8
+  intense     0/2~ 1/2~ 2/2 4/2~ 5/2~ 4/2 2/2 4/2~ 5/2 7/2 5/2~ 4/2 2/8
+
+family lead.continuation.stepping-stones-01
+  part     lead
+  job      continuation
+  mood     searching
+  idea        0/4 2/4~ 1/4 4/4 2/4 5/4 4/8
+  answer      4/4 2/4 5/4~ 4/4 1/4~ 2/4 0/8
+  restrained  0/8 2/4 4/20^
+  intense     0/2 2/2~ 1/2 4/2 2/2 5/2~ 4/2 7/2~ 6/4 4/4 2/8
+
+family lead.continuation.trail-on-01
+  part     lead
+  job      continuation
+  mood     dark
+  tempo    slow mid
+  idea        -3/8 -2/4~ -1/4 0/8^ -1/4 -3/4
+  answer      -3/8 -2/4~ -1/4 0/16^
+  restrained  -3/8 -2/4~ -3/4 0/16
+  intense     -3/4~ -2/4~ -1/4~ 0/4 2/4~ 1/4~ 0/4~ -1/2 -3/2
+
+family lead.continuation.wanderer-01
+  part     lead
+  scales   7
+  job      continuation
+  mood     searching still
+  tempo    slow
+  idea        2/12 4/4 5/8^ 4/4 2/4
+  answer      2/12 1/4 0/16
+  restrained  r/2 2/14 4/16^
+  intense     2/8 4/4~ 5/4 7/8^ 6/4 4/4
+
+family lead.continuation.hoofbeats-01
+  part     lead
+  job      continuation
+  mood     wild tense
+  tempo    fast
+  idea        0/2. 0/1. 0/1 2/2. 2/1. 2/1 4/2. 4/1. 4/1~ 5/2~ 4/2 2/4 4/12
+  answer      0/2. 0/1. 0/1 2/2. 2/1. 2/1 4/2. 4/1. 4/1~ 5/2~ 4/2 2/4 0/12
+  restrained  0/4 2/4 4/8 2/16
+  intense     0/2. 0/1. 0/1 2/2. 2/1. 2/1 4/2. 4/1. 4/1. 7/2~ 6/2~ 7/4 9/12>
+
+family lead.continuation.thread-01
+  part     lead
+  job      continuation
+  mood     still
+  idea        4/6~ 5/2 4/8 2/6~ 1/2 2/8^
+  answer      4/6~ 5/2 4/8 2/6~ 1/2 0/8
+  restrained  4/6 4/10 2/16
+  intense     4/6~ 5/2 7/8^ 9/6 7/2 4/8
+
+family lead.continuation.climb-01
+  part     lead
+  job      continuation
+  mood     grand
+  tempo    mid
+  idea        0/4 2/4 4/8^ 2/4 4/4~ 5/4~ 4/4
+  answer      0/4 2/4 4/8^ 2/4~ 1/4 0/8
+  restrained  0/4 4/12 2/16
+  intense     0/4 2/4 4/4 7/4~ 6/4~ 7/4 9/8>^
+
+family lead.continuation.low-road-01
+  part     lead
+  job      continuation
+  mood     dark tense
+  tempo    mid
+  idea        -5/4 -3/4~ -2/4~ -3/4 -1/4~ 0/4 -3/8
+  answer      -5/4 -3/4~ -2/4~ -3/4 -1/4~ -2/4 -3/8
+  restrained  -5/8 -3/8^ -2/4 -3/12
+  intense     -5/2 -3/2~ -2/2~ -3/2 -1/2~ 0/2 2/4>~ 1/4~ 0/4~ -1/4 -3/4
+
+family lead.continuation.scatter-01
+  part     lead
+  job      continuation
+  mood     wild
+  tempo    fast
+  idea        4/1. r/1 2/1. r/1 4/1. r/1 5/2 4/2. r/2 2/4 r/16
+  answer      4/1. r/1 2/1. r/1 4/1. r/1 5/2 4/2. r/2 0/4 r/16
+  restrained  4/2. r/2 2/2. r/2 4/8 r/16
+  intense     4/1. r/1 2/1. r/1 4/1. r/1 5/2 7/2. r/2 6/2~ 7/2 9/2 7/14
+
+family lead.continuation.shoreline-01
+  part     lead
+  job      continuation
+  mood     still searching
+  tempo    slow
+  idea        4/8 2/8 4/8^ 5/4~ 4/4
+  answer      4/8 2/8 1/8 0/8
+  restrained  4/12 2/4 4/16^
+  intense     4/4 2/4 4/4~ 5/4 7/8^ 9/4 7/4
+
+family lead.continuation.night-march-01
+  part     lead
+  job      continuation
+  mood     tense dark
+  tempo    mid
+  idea        0/4. 0/4~ -1/4 -3/4 0/4. 0/4 2/8^
+  answer      0/4. 0/4~ -1/4 -3/4 0/4~ -1/4 -3/8
+  restrained  0/4 -3/12 0/16
+  intense     0/4. 0/2~ 1/2~ 0/4~ -1/4~ 0/4 2/4 4/4> 2/4
+
+family lead.continuation.sky-thread-01
+  part     lead
+  job      continuation
+  mood     grand searching
+  tempo    mid fast
+  idea        7/3 9/3 7/2. 4/8 5/4 7/4 9/8^
+  answer      7/3 9/3 7/2. 4/8 5/4~ 4/4 0/8
+  restrained  7/8 4/8 5/4 7/12^
+  intense     7/2 9/2 11/2 9/2 7/2. 4/2~ 5/2 7/2 9/4 11/4> 9/8
+
+# ---------------------------------------------------------------- arrivals: landing, closed
+family lead.arrival.homecoming-01
+  part     lead
+  job      arrival
+  mood     grand
+  tempo    mid
+  idea        4/4~ 5/4 7/8^ 6/2 4/2 2/4~ 1/4~ 0/4
+  answer      7/8 6/4 4/4 2/8 1/4~ 0/4
+  restrained  4/8 5/8^ 4/16
+  intense     4/2~ 5/2 7/2 9/2 11/8>^ 9/4~ 8/4 7/8
+
+family lead.arrival.landfall-01
+  part     lead
+  scales   7
+  job      arrival
+  mood     still
+  tempo    slow
+  idea        2/8 1/8 0/16
+  answer      4/8 2/8 0/16
+  restrained  2/24 0/8
+  intense     4/4~ 5/4~ 4/4 2/4 1/8 0/8
+
+family lead.arrival.final-word-01
+  part     lead
+  job      arrival
+  mood     dark
+  tempo    slow mid
+  idea        -1/4~ -2/4 -3/8 -2/8^ -3/8
+  answer      -1/4~ -2/4 -3/8 -5/8 -7/8
+  restrained  -2/8 -3/24
+  intense     0/6~ -1/2~ -2/4 -3/8 -1/2~ 0/2 -2/4~ -3/4
+
+family lead.arrival.summit-01
+  part     lead
+  job      arrival
+  mood     grand wild
+  tempo    fast
+  idea        0/2 2/2 4/2~ 5/2 7/8 9/4~ 8/4 7/8
+  answer      7/2~ 6/2 4/2 2/2 4/8 2/4~ 1/4 0/8
+  restrained  4/4 7/28
+  intense     2/2 4/2~ 5/2 7/2 9/4 11/4~ 12/4>~ 11/4 9/2 11/2 9/4
+
+family lead.arrival.camp-at-dusk-01
+  part     lead
+  job      arrival
+  mood     still dark
+  tempo    slow
+  idea        4/12 2/4 0/16
+  answer      4/12 5/4 4/16
+  restrained  4/16 0/16
+  intense     4/8 5/4~ 4/4 2/8 1/4~ 0/4
+
+family lead.arrival.thunder-close-01
+  part     lead
+  job      arrival
+  mood     tense grand
+  tempo    mid
+  idea        0/2.> 0/2. 0/4 2/4~ 1/4 0/16
+  answer      4/2.> 4/2. 4/4 2/4~ 1/4 0/16
+  restrained  0/8 1/8^ 0/16
+  intense     0/2.> 0/2. 0/2 2/2 4/2.> 4/2. 4/2~ 5/2 7/8>^ 4/8
+
+family lead.arrival.riverbank-01
+  part     lead
+  job      arrival
+  mood     searching still
+  tempo    mid
+  idea        2/4 4/4~ 5/4~ 4/4 2/8 0/8
+  answer      5/6~ 4/2 2/6~ 1/2 0/16
+  restrained  2/2 4/6 0/24
+  intense     2/4 4/4~ 5/4 7/4 9/4 7/4 5/4~ 4/4
+
+family lead.arrival.stampede-end-01
+  part     lead
+  job      arrival
+  mood     wild
+  tempo    fast
+  idea        4/1. 4/1. 4/2 5/1. 5/1. 5/2 7/4 r/4 4/16
+  answer      4/1. 4/1. 4/2 2/1. 2/1. 2/2 0/4 r/4 0/16
+  restrained  4/4~ 5/4 7/4 r/4 4/16
+  intense     4/1. 4/1. 4/2 5/1. 5/1. 5/2 7/1. 7/1. 7/2 9/4> 7/2~ 6/2 7/8 r/4
+
+family lead.arrival.vespers-01
+  part     lead
+  job      arrival
+  mood     still grand
+  tempo    slow
+  idea        0/8 2/8^ 4/16, 2/8 1/8 0/16
+  answer      4/8 2/8 0/16, 2/8^ 1/8 0/16
+  restrained  0/16 4/16, 0/16
+  intense     0/8 2/8^ 4/8 7/8>, 6/4 4/4 5/8 4/16
+
+family lead.arrival.iron-gate-01
+  part     lead
+  job      arrival
+  mood     dark tense
+  tempo    mid
+  idea        -3/4. -3/4~ -2/4~ -1/4 0/16^
+  answer      0/4. 0/4~ -1/4~ -2/4 -3/16
+  restrained  -3/12 -2/4~ -1/4 0/12^
+  intense     -3/2. -3/2~ -2/2~ -1/2~ 0/4 2/4>~ 1/4~ 0/4~ -1/4~ 0/4
+
+family lead.arrival.open-arms-01
+  part     lead
+  job      arrival
+  mood     grand searching
+  tempo    mid fast
+  idea        0/8 4/4 2/4 4/4 7/12
+  answer      7/4 4/4~ 5/4~ 4/4 0/16
+  restrained  4/20 7/12
+  intense     2/2 4/2 2/4 4/6~ 5/2 7/4 9/4 11/8>^
+
+family lead.arrival.last-light-01
+  part     lead
+  scales   7
+  job      arrival
+  mood     still dark
+  tempo    slow
+  idea        2/16, 1/8 0/24
+  answer      4/16, 2/8 0/24
+  restrained  2/16, 0/32
+  intense     4/8 2/8, 3/8^ 2/8 1/8 0/24
+
+# ---------------------------------------------------------------- transitions: from one place to the next
+family lead.transition.pickup-run-01
+  part     lead
+  scales   7
+  job      transition
+  mood     searching
+  tempo    mid
+  idea        r/8 0/2~ 1/2~ 2/2~ 3/2 4/16^
+  answer      r/8 4/2~ 3/2~ 2/2~ 1/2 0/16
+  restrained  r/8 2/4~ 3/4 4/16^
+  intense     r/4 0/2~ 1/2~ 2/2~ 3/2~ 4/2~ 5/2~ 6/2~ 7/2 9/8^ 7/4
+
+family lead.transition.descent-01
+  part     lead
+  job      transition
+  mood     dark
+  tempo    slow mid
+  idea        4/2~ 3/2~ 2/4~ 1/2~ 0/6~ -1/4 -3/12
+  answer      4/2~ 3/2~ 2/4~ 1/2 0/22
+  restrained  4/8 2/8 0/8 -3/8
+  intense     7/2~ 6/2~ 5/2~ 4/2~ 3/2~ 2/2~ 1/2~ 0/2~ -1/4 -3/4 -1/4~ 0/4
+
+family lead.transition.gathering-storm-01
+  part     lead
+  scales   7
+  job      transition
+  mood     tense
+  idea        0/4. 0/4 1/4. 1/4 2/4. 2/4~ 3/4~ 4/4
+  answer      4/4. 4/4 3/4. 3/4 2/4. 2/4~ 1/4~ 0/4
+  restrained  0/8 1/4~ 2/4 4/16
+  intense     0/2. 0/2 1/2. 1/2 2/2. 2/2 3/2. 3/2 4/2. 4/2 5/2. 5/2 7/8>
+
+family lead.transition.bridge-plank-01
+  part     lead
+  job      transition
+  mood     still
+  tempo    mid
+  idea        2/8 4/8^ r/8 2/8
+  answer      2/8 4/8^ r/8 0/8
+  restrained  2/8 r/16 2/8
+  intense     2/4 4/4~ 5/4~ 4/4 r/8 2/4 4/4
+
+family lead.transition.turnstile-01
+  part     lead
+  job      transition
+  mood     wild tense
+  tempo    fast
+  idea        0/1~ 1/1~ 0/1~ -1/1~ 0/4 2/1~ 3/1~ 2/1~ 1/1~ 2/4 4/1~ 5/1~ 4/1~ 3/1 4/8 r/4
+  answer      0/1~ 1/1~ 0/1~ -1/1~ 0/4 2/1~ 3/1~ 2/1~ 1/1 0/8 r/12
+  restrained  0/4 2/4 4/8 r/16
+  intense     0/1~ 1/1~ 0/1~ -1/1~ 0/2 2/2 4/1~ 5/1~ 4/1~ 3/1~ 4/2~ 5/2 7/4 9/4> 7/4 r/4
+
+family lead.transition.high-road-01
+  part     lead
+  job      transition
+  mood     grand searching
+  tempo    mid fast
+  idea        4/4 7/6~ 6/2~ 7/4 9/16^
+  answer      9/2 7/6~ 6/2~ 7/6 4/16
+  restrained  7/24 9/8^
+  intense     4/2. 7/2~ 6/2~ 7/2 9/2 11/2 9/2 11/2 12/8>^ 11/8
+
+family lead.transition.thinning-01
+  part     lead
+  job      transition
+  mood     still dark
+  tempo    slow
+  idea        4/4 r/4 2/4 r/4 1/4 r/4 2/8
+  answer      4/4 r/4 2/4 r/4 1/4 r/4 0/8
+  restrained  4/4 r/12 2/16
+  intense     4/2~ 5/2~ 4/4 r/4 2/2 4/2 2/4 r/4 1/2~ 2/2 4/4
+
+family lead.transition.cliff-edge-01
+  part     lead
+  job      transition
+  mood     tense grand
+  tempo    mid
+  idea        0/4 4/4~ 3/4~ 2/4 4/16^
+  answer      0/4 4/4~ 3/4~ 2/4 0/16
+  restrained  0/4 4/4 2/24
+  intense     0/4 4/4~ 3/4~ 4/4 7/8> 6/4 4/4
+
+family lead.transition.drumroll-lead-01
+  part     lead
+  job      transition
+  mood     wild
+  tempo    fast
+  idea        0/1. 0/1. 0/1. 0/1. 0/1. 0/1. 0/1. 0/1 2/1. 2/1. 2/1. 2/1 4/4
+  answer      4/1. 4/1. 4/1. 4/1. 4/1. 4/1. 4/1. 4/1 2/1. 2/1. 2/1. 2/1 0/4
+  restrained  0/2. 0/2. 0/2. 0/2 2/4 4/4
+  intense     0/1. 0/1. 0/1. 0/1 2/1. 2/1. 2/1. 2/1 4/1. 4/1. 4/1. 4/1. 7/4>
+
+family lead.transition.fog-bank-01
+  part     lead
+  scales   7
+  job      transition
+  mood     searching still
+  tempo    slow
+  idea        r/16 2/8 3/8^ 2/16 4/16
+  answer      r/16 2/8 1/8 0/32
+  restrained  r/16 2/16 3/8^ 2/8
+  intense     r/8 2/8 4/8^ 5/8 4/8 2/8 4/16
+
+family lead.transition.crossroads-01
+  part     lead
+  job      transition
+  mood     tense searching
+  tempo    mid
+  idea        2/8 1/2~ 2/2 4/4~ 3/2~ 4/6 2/8
+  answer      2/8 1/2~ 2/2 4/4~ 3/2~ 2/6 0/8
+  restrained  2/8 4/8^ 2/16
+  intense     2/2~ 1/2~ 2/2 4/2~ 3/2~ 4/2~ 5/2 4/2. 7/8> 6/4 4/4
+
+family lead.transition.sundown-slide-01
+  part     lead
+  job      transition
+  mood     dark still
+  tempo    slow mid
+  idea        7/12 6/4 4/8 2/8
+  answer      7/12 6/4 4/8 0/8
+  restrained  7/2 4/30
+  intense     9/4 7/4~ 6/4 4/4~ 5/2~ 4/2 2/4~ 1/4~ 2/4
+
+# ---------------------------------------------------------------- withdrawals: letting go, closed
+family lead.withdrawal.fade-out-01
+  part     lead
+  scales   7
+  job      withdrawal
+  mood     still
+  tempo    slow
+  idea        4/8 r/8 2/8 r/8 0/16 r/16
+  answer      2/8 r/8 1/8 r/8 0/16 r/16
+  restrained  4/8 r/24 0/16 r/16
+  intense     4/4~ 5/4 4/8 r/8 2/4 4/4 2/8 r/8 1/4 0/12
+
+family lead.withdrawal.retreat-01
+  part     lead
+  job      withdrawal
+  mood     dark
+  tempo    slow mid
+  idea        0/4~ -1/4 -3/8 -5/8 -7/8
+  answer      0/4~ -1/4 -3/8 -2/8^ -3/8
+  restrained  0/16 -3/16
+  intense     2/4 0/4~ -1/4 -3/4~ -2/4~ -3/4 -5/4 -7/4
+
+family lead.withdrawal.last-ember-01
+  part     lead
+  job      withdrawal
+  mood     tense dark
+  idea        2/2~ 1/2~ 2/4 r/8 1/2 0/14
+  answer      2/2~ 1/2~ 2/4 r/8 1/2. -3/14
+  restrained  2/4 r/12 0/16
+  intense     2/2~ 1/2~ 2/2 4/2 2/4> r/4 1/2~ 0/2~ -1/2~ 0/2 2/8^
+
+family lead.withdrawal.sleeping-giant-01
+  part     lead
+  job      withdrawal
+  mood     still grand
+  tempo    slow
+  idea        7/16 5/8 4/8, 2/16 0/16
+  answer      7/16 5/8 4/8, 2/16 4/16^
+  restrained  7/32, 4/32
+  intense     7/8 9/8>^ 7/8 5/8, 4/8 2/8 1/8 0/8
+
+family lead.withdrawal.dust-settles-01
+  part     lead
+  job      withdrawal
+  mood     still
+  tempo    mid
+  idea        4/4 2/4 r/8 2/4 0/12
+  answer      4/4 2/4 r/8 4/4 0/12
+  restrained  4/8 r/8 0/16
+  intense     4/2~ 5/2~ 4/2 2/2 r/8 2/2 4/2 2/2~ 1/2 0/8
+
+family lead.withdrawal.trail-ends-01
+  part     lead
+  scales   7
+  job      withdrawal
+  mood     searching
+  tempo    mid
+  idea        2/8 4/4 2/4~ 1/4 0/12
+  answer      2/8 4/4~ 5/4 4/16
+  restrained  2/4 1/8 0/20
+  intense     2/4 4/4~ 5/4~ 4/4 2/4~ 1/4~ 0/4~ -1/2~ 0/2
+
+family lead.withdrawal.receding-herd-01
+  part     lead
+  job      withdrawal
+  mood     wild grand
+  tempo    fast
+  idea        4/2. 4/2 2/2. 2/2 0/2. 0/2~ -1/2 -3/2. 0/16
+  answer      4/2. 4/2 2/2. 2/2 0/2. 0/2~ -1/2~ -2/2 -3/16
+  restrained  4/4 2/4 0/4 r/20
+  intense     7/2. 7/2. 4/2. 4/2 2/2. 2/2 0/2. 0/2~ -1/2~ 0/2 2/4> 0/8
+
+family lead.withdrawal.dim-lantern-01
+  part     lead
+  job      withdrawal
+  mood     dark still
+  tempo    slow
+  idea        -3/16 -2/8^ -3/8, r/32
+  answer      -3/16 -2/8^ -3/4 -7/4, r/32
+  restrained  -3/32, r/32
+  intense     -3/8 -2/4~ -1/4 0/8^ -2/8, -3/24
+
+family lead.withdrawal.echo-gone-01
+  part     lead
+  job      withdrawal
+  mood     searching still
+  idea        4/4 r/4 4/2 r/6 4/1 r/7 0/8
+  answer      4/4 r/4 2/2 r/6 1/1 r/7 0/8
+  restrained  4/4 r/12 0/16
+  intense     4/4 r/4 5/2~ 4/2 r/4 2/1 r/3 4/4 2/8
+
+family lead.withdrawal.cold-wind-01
+  part     lead
+  scales   7
+  job      withdrawal
+  mood     tense
+  tempo    slow mid
+  idea        4/8 3/8 2/4~ 1/4 0/8
+  answer      4/8 3/8 2/4~ 3/4 4/8
+  restrained  4/12 3/4 2/16
+  intense     7/2~ 6/2~ 5/4>~ 4/2~ 3/2 2/8 1/4 0/8
+
+family lead.withdrawal.night-falls-01
+  part     lead
+  job      withdrawal
+  mood     dark grand
+  tempo    slow
+  idea        0/8 -2/8 -3/16, -5/16 -7/16
+  answer      0/8 -2/8 -3/16, -2/16^ -3/16
+  restrained  0/32, -3/32
+  intense     2/8> 0/8 -1/4~ -2/4 -3/8, -2/8^ -3/8 -5/8 -7/8
+
+family lead.withdrawal.over-the-hill-01
+  part     lead
+  job      withdrawal
+  mood     grand searching
+  tempo    mid
+  idea        7/4 9/4 7/4~ 6/4 4/8 2/4 4/4
+  answer      7/4 9/4 7/4~ 6/4 4/8 2/4 0/4
+  restrained  7/12 6/4 4/16
+  intense     7/2 9/2 11/2 9/2 7/4>~ 6/4 4/4~ 5/4~ 4/4 2/4

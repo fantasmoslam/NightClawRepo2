@@ -1,0 +1,210 @@
+# The accompaniment's (Sequence) western families (19 November 2026): for the twelve western scenes only (mood
+# western: no other scene draws them). Written for NightClaw after what Dylan's spaghetti western recordings measure
+# (/mnt/project-files/nightclaw/western-scenes/analysis.md), the idioms, never the tunes: the watch's chime, the
+# strum, the mandolin's tremolo, the trumpets' thirds, the guitar's galloping arpeggio. The format: ../FORMAT.md.
+
+# ---------------------------------------------------------------- opening
+
+family accomp.opening.chime-unfold-01
+  scales   7
+  part     accomp
+  job      opening
+  mood     western still searching
+  tempo    any
+  idea        0/2 4/2 7/2 9/2 11/4 9/2 7/2 4/4 7/4 9/8
+  answer      0/2 4/2 7/2 9/2 11/4 9/2 7/2 4/4 4/4 7/8
+  restrained  0/4 7/4 11/8 7/16
+  intense     0/2 4/2 7/2 9/2 11/2 9/2 7/2 4/2 7/2 9/2 11/4 9/2 7/2 4/4
+
+family accomp.opening.strum-in-01
+  scales   7
+  part     accomp
+  job      opening
+  mood     western wild
+  tempo    mid fast
+  idea        0/2 0/2 2/2 4/2 0/2 0/2 2/2 4/2 0/2 0/2 2/2 4/2 2/4 4/4
+  answer      0/2 0/2 2/2 4/2 0/2 0/2 2/2 4/2 0/2 0/2 2/2 4/2 2/4 0/4
+  restrained  0/4 2/4 4/8 0/4 2/4 4/8
+  intense     0/2 0/2 2/2 4/2 0/2 0/2 2/2 4/2 7/2 7/2 4/2 4/2 2/4 4/4
+
+# ---------------------------------------------------------------- statement
+
+family accomp.statement.thirds-rock-01
+  scales   7
+  part     accomp
+  job      statement
+  mood     western tense grand
+  tempo    mid fast
+  answers  opening
+  idea        0/2 2/2 0/2 2/2 2/2 4/2 2/2 4/2 4/2 6/2 4/2 6/2 4/8
+  answer      0/2 2/2 0/2 2/2 2/2 4/2 2/2 4/2 4/2 2/2 1/2 0/2 0/8
+  restrained  0/4 2/4 2/4 4/4 4/16
+  intense     0/2 2/2 0/2 2/2 2/2 4/2 2/2 4/2 4/2 6/2 4/2 6/2 7/2 9/2 7/4
+
+family accomp.statement.pizz-walk-01
+  scales   7
+  part     accomp
+  job      statement
+  mood     western still dark
+  tempo    slow mid
+  answers  opening
+  idea        0/4 2/4 4/4 2/4 0/4 -1/4 0/4 2/4
+  answer      0/4 2/4 4/4 2/4 0/4 -1/4 0/8
+  restrained  0/8 4/8 0/8 2/8
+  intense     0/2 2/2 4/2 7/2 4/2 2/2 0/2 -1/2 0/2 2/2 4/2 7/2 9/4 7/4
+
+# ---------------------------------------------------------------- continuation
+
+family accomp.continuation.mandolin-01
+  scales   7
+  part     accomp
+  job      continuation
+  mood     western still grand
+  tempo    slow mid
+  answers  statement
+  idea        4/2 4/2 4/2 4/2 5/2 5/2 4/4 2/2 2/2 2/2 2/2 2/8
+  answer      4/2 4/2 4/2 4/2 5/2 5/2 4/4 2/2 2/2 2/2 2/2 0/8
+  restrained  4/8 5/4 4/4 2/16
+  intense     4/2 4/2 4/2 4/2 5/2 5/2 4/4 7/2 7/2 7/2 7/2 9/2 9/2 7/4
+
+family accomp.continuation.arpeggio-gallop-01
+  scales   7
+  part     accomp
+  job      continuation
+  mood     western wild searching
+  tempo    mid fast
+  answers  statement
+  idea        0/4 4/2 7/2 4/4 0/2 4/2 2/4 4/2 7/2 4/4 2/2 4/2
+  answer      0/4 4/2 7/2 4/4 0/2 4/2 2/4 4/2 7/2 4/2 2/2 0/4
+  restrained  0/4 7/4 4/8 2/8 4/8
+  intense     0/4 4/2 7/2 9/4 7/2 4/2 2/4 4/2 7/2 9/2 11/2 9/2 7/2
+
+# ---------------------------------------------------------------- suspension
+
+family accomp.suspension.held-sixth-01
+  scales   7
+  part     accomp
+  job      suspension
+  mood     western still
+  tempo    slow mid
+  answers  statement
+  idea        7/8 4/4 5/4 4/16
+  answer      7/8 4/4 5/4 0/16
+  restrained  7/12 5/4 4/16
+  intense     7/4 9/4 7/4 4/4 5/4 4/4 2/8
+
+family accomp.suspension.tremolo-pair-01
+  scales   7
+  part     accomp
+  job      suspension
+  mood     western tense
+  tempo    mid fast
+  answers  statement
+  idea        2/2 4/2 2/2 4/2 2/2 4/2 2/2 4/2 4/16
+  answer      2/2 4/2 2/2 4/2 2/2 4/2 2/2 4/2 0/16
+  restrained  2/4 4/4 2/8 4/16
+  intense     2/2 4/2 2/2 4/2 2/2 4/2 2/2 4/2 4/2 4/2 7/2 7/2 7/8
+
+# ---------------------------------------------------------------- transition
+
+family accomp.transition.falling-steps-01
+  scales   7
+  part     accomp
+  job      transition
+  mood     western dark searching
+  tempo    any
+  answers  continuation
+  idea        7/4 4/4 4/4 6/4 5/4 2/4 4/8
+  answer      7/4 4/4 4/4 6/4 5/4 2/4 0/8
+  restrained  7/8 4/8 5/4 4/12
+  intense     7/2 4/2 7/2 4/2 4/2 7/2 6/2 4/2 5/2 4/2 2/2 4/2 4/4 7/4
+
+family accomp.transition.rising-strum-01
+  scales   7
+  part     accomp
+  job      transition
+  mood     western grand
+  tempo    mid fast
+  answers  continuation
+  idea        0/2 0/2 0/4 2/2 2/2 2/4 4/2 4/2 4/4 9/8
+  answer      0/2 0/2 0/4 2/2 2/2 2/4 4/2 4/2 4/4 7/8
+  restrained  0/8 2/8 4/16
+  intense     0/2 0/2 0/4 2/2 2/2 2/4 4/2 4/2 4/2 7/2 9/2 11/2 9/2 11/2
+
+# ---------------------------------------------------------------- arrival
+
+family accomp.arrival.chime-home-01
+  scales   7
+  part     accomp
+  job      arrival
+  mood     western still grand
+  tempo    slow mid
+  answers  statement transition
+  idea        11/2 9/2 7/2 4/2 7/8 4/4 0/12
+  answer      11/2 9/2 7/2 4/2 7/8 4/4 7/12
+  restrained  11/4 7/12 0/16
+  intense     11/2 9/2 7/2 4/2 7/2 9/2 11/4 9/2 7/2 4/2 2/2 0/8
+
+family accomp.arrival.strum-cadence-01
+  scales   7
+  part     accomp
+  job      arrival
+  mood     western tense
+  tempo    mid fast
+  answers  transition
+  idea        4/2 4/2 3/4 2/2 2/2 1/4 0/16
+  answer      4/2 4/2 3/4 2/2 2/2 1/4 -3/16
+  restrained  4/4 4/4 2/8 0/16
+  intense     4/2 4/2 3/4 2/2 2/2 1/4 0/2 4/2 7/4 4/2 0/6
+
+# ---------------------------------------------------------------- withdrawal
+
+family accomp.withdrawal.chime-fade-01
+  scales   7
+  part     accomp
+  job      withdrawal
+  mood     western still
+  tempo    slow mid
+  answers  arrival
+  idea        9/2 7/2 4/4 7/2 4/2 2/4 4/2 2/2 0/12
+  answer      9/2 7/2 4/4 7/2 4/2 2/4 4/2 2/2 -3/12
+  restrained  9/4 4/4 7/8 0/16
+  intense     9/2 11/2 9/2 7/2 4/4 7/2 4/2 2/4 4/2 2/2 0/8
+
+family accomp.withdrawal.last-strum-01
+  scales   7
+  part     accomp
+  job      withdrawal
+  mood     western dark
+  tempo    mid fast
+  answers  arrival
+  idea        0/2 0/2 0/4 -3/2 -3/2 -3/4 0/16
+  answer      0/2 0/2 0/4 -3/2 -3/2 -3/4 -3/16
+  restrained  0/4 -3/12 0/16
+  intense     0/2 0/2 0/4 -3/2 -3/2 -3/4 0/2 2/2 4/4 -3/4 0/4
+
+# ---------------------------------------------------------------- answer
+
+family accomp.answer.chord-reply-01
+  scales   7
+  part     accomp
+  job      answer
+  mood     western tense
+  tempo    any
+  answers  statement continuation
+  idea        4/2 2/2 0/4 4/8
+  answer      4/2 2/2 0/4 0/8
+  restrained  4/8 0/8
+  intense     4/2 4/2 2/2 0/2 4/2 7/2 4/4
+
+family accomp.answer.open-reply-01
+  scales   7
+  part     accomp
+  job      answer
+  mood     western grand
+  tempo    any
+  answers  statement transition
+  idea        0/2 4/2 7/4 4/8
+  answer      0/2 4/2 7/4 7/8
+  restrained  0/8 7/8
+  intense     0/2 4/2 7/2 9/2 7/4 4/4

@@ -1,0 +1,433 @@
+# The accompaniment's families (Sequence): eighth-note figures in the Sequence's register, broken chords,
+# rocking thirds, suspensions and off-beat pulses, played in place of the loop for a bar or two, then the loop
+# again. Original, written for NightClaw. The format: ../FORMAT.md.
+
+# ---------------------------------------------------------------- opening
+
+family accomp.opening.unfold-01
+  part     accomp
+  job      opening
+  mood     still searching
+  tempo    any
+  idea        0/4 2/4 4/4 7/4 4/16
+  answer      0/4 2/4 4/4 7/4 0/16
+  restrained  0/8 4/24
+  intense     0/2 2/2 4/2 7/2 9/4 7/4 4/16
+
+family accomp.opening.dawn-chime-01
+  part     accomp
+  job      opening
+  mood     still grand
+  tempo    slow mid
+  idea        7/8 4/8 9/8 4/8
+  answer      7/8 4/8 9/8 7/8
+  restrained  7/16 4/16
+  intense     7/4 4/4 9/4 7/4 11/4 9/4 7/4 4/4
+
+family accomp.opening.shadow-open-01
+  scales   7
+  part     accomp
+  job      opening
+  mood     dark tense
+  tempo    slow mid
+  idea        0/8 1/8 0/8 2/8
+  answer      0/8 1/8 0/16
+  restrained  0/12 2/20
+  intense     0/4 1/4 0/4 1/4 2/4 3/4 2/8
+
+family accomp.opening.wide-open-01
+  part     accomp
+  job      opening
+  mood     grand searching
+  tempo    mid fast
+  idea        0/4 4/4 7/8 11/4 9/12
+  answer      0/4 4/4 7/4 11/4 7/16
+  restrained  0/8 7/8 9/16
+  intense     0/2 4/2 7/2 11/2 12/4 11/4 9/8 7/4 9/4
+
+family accomp.opening.pulse-in-01
+  part     accomp
+  job      opening
+  mood     wild tense
+  tempo    fast
+  idea        r/2 0/2 r/2 0/2 r/2 2/2 r/2 2/2 r/2 4/2 r/2 4/2 r/2 4/6
+  answer      r/2 0/2 r/2 0/2 r/2 2/2 r/2 2/2 r/2 0/2 r/2 0/2 r/2 0/6
+  restrained  r/2 0/2 r/6 2/2 r/6 4/2 r/6 4/6
+  intense     r/2 0/2 r/2 0/2 r/2 2/2 r/2 2/2 r/2 4/2 r/2 4/2 r/2 7/2 r/2 4/2
+
+# ---------------------------------------------------------------- statement
+
+family accomp.statement.rocking-third-01
+  part     accomp
+  job      statement
+  mood     still searching
+  tempo    any
+  idea        0/2 2/2 0/2 2/2 0/2 2/2 0/2 2/2 4/2 2/2 4/2 2/2 4/8
+  answer      0/2 2/2 0/2 2/2 0/2 2/2 0/2 2/2 4/2 2/2 4/2 2/2 0/8
+  restrained  0/4 2/4 0/4 2/4 4/16
+  intense     0/2 2/2 0/2 2/2 4/2 2/2 4/2 7/2 4/2 7/2 4/2 7/2 9/8
+
+family accomp.statement.tolling-01
+  part     accomp
+  job      statement
+  mood     dark still
+  tempo    slow
+  idea        0/8 -3/8 0/8 -1/4 -3/4
+  answer      0/8 -3/8 0/8 -1/4 0/4
+  restrained  0/8 -3/24
+  intense     0/8 -3/4 2/4 0/8 -1/4 -3/4
+
+family accomp.statement.broken-climb-01
+  part     accomp
+  job      statement
+  mood     searching grand
+  tempo    mid fast
+  idea        0/2 4/2 2/2 4/2 2/2 7/2 4/2 7/2 4/4 9/4 7/4 4/4
+  answer      0/2 4/2 2/2 4/2 2/2 7/2 4/2 7/2 4/4 9/4 7/4 0/4
+  restrained  0/4 2/4 4/8 7/8 4/8
+  intense     0/2 4/2 2/2 4/2 2/2 7/2 4/2 7/2 4/2 9/2 7/2 11/2 9/4 7/4
+
+family accomp.statement.offbeat-sway-01
+  part     accomp
+  job      statement
+  mood     still dark
+  tempo    any
+  idea        r/2 2/2 r/2 4/2 r/2 2/2 r/2 4/2 r/2 2/2 r/2 4/2 r/2 2/6
+  answer      r/2 2/2 r/2 4/2 r/2 2/2 r/2 4/2 r/2 2/2 r/2 4/2 r/2 0/6
+  restrained  r/2 2/2 r/6 4/2 r/6 2/2 r/6 2/6
+  intense     r/2 2/2 r/2 4/2 r/2 2/2 r/2 4/2 r/2 2/2 r/2 4/2 r/2 7/2 r/2 4/2
+
+family accomp.statement.low-hymn-01
+  part     accomp
+  job      statement
+  mood     still grand
+  tempo    slow mid
+  idea        0/8 2/8 4/4 3/4 2/8
+  answer      0/8 2/8 4/4 3/4 2/4 0/4
+  restrained  0/16 4/8 2/8
+  intense     0/8 2/4 4/4 7/4 5/4 4/4 2/4
+
+# ---------------------------------------------------------------- suspension
+
+family accomp.suspension.four-three-01
+  part     accomp
+  job      suspension
+  mood     still searching
+  tempo    any
+  idea        0/4 4/4 3/12 2/12
+  answer      0/4 4/4 3/12 2/4 0/8
+  restrained  0/8 3/12 2/12
+  intense     0/2 2/2 4/4 3/8 2/4 4/4 3/4 2/4
+
+family accomp.suspension.nine-eight-01
+  part     accomp
+  job      suspension
+  mood     dark searching
+  tempo    slow mid
+  idea        4/8 8/12 7/4 9/8
+  answer      4/8 8/8 7/16
+  restrained  4/16 8/4 7/12
+  intense     4/4 7/4 8/8 7/4 9/4 11/8
+
+family accomp.suspension.hover-01
+  part     accomp
+  job      suspension
+  mood     still
+  tempo    slow
+  idea        2/4 4/4 2/4 4/4 2/16
+  answer      2/4 4/4 2/4 4/4 0/16
+  restrained  2/8 4/8 2/16
+  intense     2/4 4/4 2/4 4/4 7/4 4/4 2/8
+
+family accomp.suspension.tense-hold-01
+  scales   7
+  part     accomp
+  job      suspension
+  mood     tense dark
+  tempo    mid fast
+  idea        0/2 1/2 0/2 1/2 0/2 1/2 0/2 1/2 2/16
+  answer      0/2 1/2 0/2 1/2 0/2 1/2 0/2 1/2 0/16
+  restrained  0/4 1/4 0/4 1/4 2/16
+  intense     0/2 1/2 0/2 1/2 0/2 1/2 0/2 1/2 2/2 3/2 2/2 3/2 4/8
+
+family accomp.suspension.high-cloud-01
+  part     accomp
+  job      suspension
+  mood     grand still
+  tempo    mid fast
+  idea        7/8 9/8 7/4 6/4 4/8
+  answer      7/8 9/8 7/4 6/4 7/8
+  restrained  7/8 9/8 4/16
+  intense     7/4 9/4 11/8 9/4 7/4 6/4 4/4
+
+# ---------------------------------------------------------------- continuation
+
+family accomp.continuation.running-arp-01
+  part     accomp
+  job      continuation
+  mood     searching
+  tempo    mid fast
+  idea        0/2 2/2 4/2 7/2 4/2 2/2 0/2 2/2 4/2 7/2 9/2 7/2 4/8
+  answer      0/2 2/2 4/2 7/2 4/2 2/2 0/2 2/2 4/2 7/2 9/2 7/2 0/8
+  restrained  0/4 4/4 7/4 4/4 0/4 4/4 9/8
+  intense     0/2 2/2 4/2 7/2 4/2 7/2 9/2 11/2 9/2 7/2 4/2 7/2 9/8
+
+family accomp.continuation.steady-eighths-01
+  part     accomp
+  job      continuation
+  mood     still dark
+  tempo    any
+  idea        0/2 0/2 0/2 0/2 -1/2 -1/2 -1/2 -1/2 -3/2 -3/2 -3/2 -3/2 -2/2 -2/2 2/4
+  answer      0/2 0/2 0/2 0/2 -1/2 -1/2 -1/2 -1/2 -3/2 -3/2 -3/2 -3/2 -2/2 -2/2 -3/4
+  restrained  0/4 0/4 -1/4 -1/4 -3/4 -3/4 -2/4 -3/4
+  intense     0/2 0/2 0/2 0/2 -1/2 -1/2 -1/2 -1/2 -3/2 -3/2 -3/2 -3/2 -2/2 -1/2 0/2 2/2
+
+family accomp.continuation.slow-weave-01
+  part     accomp
+  job      continuation
+  mood     still searching
+  tempo    slow
+  idea        4/6 2/2 0/8 2/8 4/8
+  answer      4/6 2/2 0/8 2/8 0/8
+  restrained  4/8 0/8 4/16
+  intense     4/6 2/2 0/8 2/4 4/4 7/8
+
+family accomp.continuation.dark-sway-01
+  scales   7
+  part     accomp
+  job      continuation
+  mood     dark tense
+  tempo    slow mid
+  idea        0/4 1/4 0/4 -1/4 0/4 1/4 2/8
+  answer      0/4 1/4 0/4 -1/4 0/4 1/4 0/8
+  restrained  0/8 1/4 0/4 2/16
+  intense     0/4 1/4 0/4 -1/4 0/4 1/4 2/4 3/2 2/2
+
+family accomp.continuation.ridge-walk-01
+  part     accomp
+  job      continuation
+  mood     grand wild
+  tempo    fast
+  idea        0/2 4/2 7/2 4/2 2/2 4/2 7/2 4/2 0/2 4/2 7/2 9/2 4/8
+  answer      0/2 4/2 7/2 4/2 2/2 4/2 7/2 4/2 0/2 4/2 7/2 9/2 0/8
+  restrained  0/4 7/4 2/4 7/4 0/4 9/4 4/8
+  intense     0/2 4/2 7/2 4/2 2/2 4/2 7/2 9/2 7/2 9/2 11/2 9/2 7/4 4/4
+
+# ---------------------------------------------------------------- arrival
+
+family accomp.arrival.fifth-home-01
+  part     accomp
+  job      arrival
+  mood     still grand
+  tempo    any
+  idea        4/4 2/4 0/8 -3/16
+  answer      4/4 2/4 0/8 0/16
+  restrained  4/8 0/8 -3/16
+  intense     4/4 7/4 4/4 2/4 0/8 -3/8
+
+family accomp.arrival.cadence-fall-01
+  scales   7
+  part     accomp
+  job      arrival
+  mood     searching
+  tempo    mid
+  idea        7/4 6/4 5/4 4/4 3/4 2/4 1/4 0/4
+  answer      7/4 6/4 5/4 4/4 3/4 2/4 1/4 -3/4
+  restrained  7/8 4/8 2/8 0/8
+  intense     9/2 8/2 7/4 6/4 5/4 4/4 3/4 2/4 1/2 0/2
+
+family accomp.arrival.dark-landing-01
+  scales   7
+  part     accomp
+  job      arrival
+  mood     dark
+  tempo    slow mid
+  idea        1/8 0/8 -2/8 -3/8
+  answer      1/8 0/8 -3/8 0/8
+  restrained  1/8 0/8 -3/16
+  intense     1/4 0/4 1/4 0/4 -1/4 -2/4 -3/8
+
+family accomp.arrival.bright-home-01
+  part     accomp
+  job      arrival
+  mood     grand searching
+  tempo    mid fast
+  idea        4/2 7/2 9/2 7/2 4/2 7/2 4/2 2/2 0/16
+  answer      4/2 7/2 9/2 7/2 4/2 7/2 4/2 2/2 -3/16
+  restrained  4/4 9/4 4/8 0/16
+  intense     4/2 7/2 9/2 11/2 9/2 7/2 4/2 7/2 9/2 7/2 4/2 2/2 0/8
+
+family accomp.arrival.quiet-arrive-01
+  part     accomp
+  job      arrival
+  mood     still
+  tempo    slow
+  idea        2/12 0/20
+  answer      2/12 -3/20
+  restrained  2/4 0/28
+  intense     4/8 2/8 0/16
+
+# ---------------------------------------------------------------- transition
+
+family accomp.transition.lift-01
+  scales   7
+  part     accomp
+  job      transition
+  mood     searching tense
+  tempo    any
+  idea        0/4 2/4 3/4 4/4 5/4 6/4 7/4 9/4
+  answer      0/4 2/4 3/4 4/4 5/4 6/4 7/8
+  restrained  0/8 2/8 4/8 9/8
+  intense     0/2 2/2 3/2 4/2 5/2 6/2 7/2 9/2 7/2 9/2 11/4 9/8
+
+family accomp.transition.fall-away-01
+  part     accomp
+  job      transition
+  mood     dark searching
+  tempo    slow mid
+  idea        7/4 4/4 2/4 0/4 -1/4 -3/4 -2/4 2/4
+  answer      7/4 4/4 2/4 0/4 -1/4 -3/4 -2/4 -3/4
+  restrained  7/8 2/8 0/8 2/8
+  intense     7/2 9/2 7/2 4/2 2/4 0/4 -1/4 -3/4 -2/4 2/4
+
+family accomp.transition.roll-in-01
+  part     accomp
+  job      transition
+  mood     wild tense
+  tempo    fast
+  idea        0/2 0/2 2/2 2/2 4/2 4/2 7/2 7/2 9/2 9/2 11/2 11/2 9/8
+  answer      0/2 0/2 2/2 2/2 4/2 4/2 7/2 7/2 9/2 9/2 11/2 11/2 7/8
+  restrained  0/4 2/4 4/4 7/4 9/4 11/4 9/8
+  intense     0/2 0/2 2/2 2/2 4/2 4/2 7/2 7/2 9/2 9/2 11/2 11/2 12/2 11/2 9/4
+
+family accomp.transition.turn-around-01
+  part     accomp
+  job      transition
+  mood     still searching
+  tempo    mid
+  idea        4/4 2/4 0/4 2/4 4/4 5/4 4/8
+  answer      4/4 2/4 0/4 2/4 4/4 2/4 0/8
+  restrained  4/8 0/8 2/8 4/8
+  intense     4/4 2/4 0/4 2/4 4/4 5/4 7/4 4/4
+
+family accomp.transition.dark-gate-01
+  scales   7
+  part     accomp
+  job      transition
+  mood     dark tense
+  tempo    mid fast
+  idea        0/4 1/4 0/4 1/4 3/4 2/4 1/4 2/4
+  answer      0/4 1/4 0/4 1/4 3/4 2/4 1/4 0/4
+  restrained  0/8 1/4 0/4 3/8 2/8
+  intense     0/2 1/2 0/2 1/2 0/4 1/4 3/4 2/4 3/2 2/2 4/4
+
+# ---------------------------------------------------------------- withdrawal
+
+family accomp.withdrawal.thinning-arp-01
+  part     accomp
+  job      withdrawal
+  mood     still
+  tempo    any
+  idea        0/2 2/2 4/2 7/2 r/8 0/2 4/2 r/4 -3/8
+  answer      0/2 2/2 4/2 7/2 r/8 0/2 4/2 r/4 0/8
+  restrained  0/2 4/2 r/12 0/2 r/6 -3/8
+  intense     0/2 2/2 4/2 7/2 9/2 7/2 4/2 2/2 0/2 4/2 r/4 -3/8
+
+family accomp.withdrawal.night-fall-01
+  part     accomp
+  job      withdrawal
+  mood     dark
+  tempo    slow mid
+  idea        4/8 2/8 1/4 0/12
+  answer      4/8 2/8 0/8 -3/8
+  restrained  4/16 0/16
+  intense     4/4 7/4 4/4 2/4 1/8 0/8
+
+family accomp.withdrawal.last-chime-01
+  part     accomp
+  job      withdrawal
+  mood     still grand
+  tempo    slow mid
+  idea        7/8 4/8 0/16
+  answer      7/8 4/8 -3/16
+  restrained  7/8 0/24
+  intense     9/4 7/4 4/4 7/4 4/8 0/8
+
+family accomp.withdrawal.ebbing-pulse-01
+  part     accomp
+  job      withdrawal
+  mood     tense searching
+  tempo    mid fast
+  idea        r/2 4/2 r/2 4/2 r/2 2/2 r/2 2/2 r/2 0/2 r/4 0/8
+  answer      r/2 4/2 r/2 4/2 r/2 2/2 r/2 2/2 r/2 0/2 r/4 -3/8
+  restrained  r/2 4/2 r/6 2/2 r/6 0/2 r/4 0/8
+  intense     r/2 4/2 r/2 4/2 r/2 7/2 r/2 4/2 r/2 2/2 r/2 2/2 0/8
+
+family accomp.withdrawal.fading-sway-01
+  scales   7
+  part     accomp
+  job      withdrawal
+  mood     dark still
+  tempo    slow
+  idea        0/8 -2/12 -3/12
+  answer      0/8 -2/8 -3/8 0/8
+  restrained  0/12 -3/20
+  intense     0/4 2/4 0/4 -1/4 -2/8 -3/8
+
+# ---------------------------------------------------------------- answer
+
+family accomp.answer.soft-reply-01
+  part     accomp
+  job      answer
+  mood     still searching
+  tempo    any
+  answers  opening statement continuation
+  idea        4/4 2/4 0/8
+  answer      4/4 2/4 -3/8
+  restrained  4/4 0/12
+  intense     4/2 7/2 4/2 2/2 0/8
+
+family accomp.answer.shade-reply-01
+  scales   7
+  part     accomp
+  job      answer
+  mood     dark tense
+  tempo    any
+  answers  statement suspension transition
+  idea        1/2 0/2 -2/4 -3/8
+  answer      1/2 0/2 -2/4 0/8
+  restrained  0/4 -3/12
+  intense     1/2 0/2 1/2 0/2 -1/2 -2/2 -3/4 0/8
+
+family accomp.answer.bright-reply-01
+  part     accomp
+  job      answer
+  mood     grand searching
+  tempo    mid fast
+  answers  opening statement arrival
+  idea        7/2 9/2 7/2 4/2 7/8
+  answer      7/2 9/2 7/2 4/2 4/8
+  restrained  7/4 4/4 7/8
+  intense     7/2 9/2 11/2 9/2 7/2 4/2 7/8
+
+family accomp.answer.still-reply-01
+  part     accomp
+  job      answer
+  mood     still
+  tempo    slow mid
+  answers  suspension continuation transition
+  idea        2/8 4/8 0/16
+  answer      2/8 4/8 4/16
+  restrained  2/16 0/16
+  intense     2/4 4/4 7/4 4/4 0/16
+
+family accomp.answer.quick-reply-01
+  part     accomp
+  job      answer
+  mood     wild grand
+  tempo    fast
+  answers  statement continuation transition
+  idea        0/2 4/2 7/2 4/2 0/8
+  answer      0/2 4/2 7/2 4/2 4/8
+  restrained  0/4 7/4 0/8
+  intense     0/2 4/2 7/2 9/2 7/2 4/2 0/4

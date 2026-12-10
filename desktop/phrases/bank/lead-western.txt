@@ -1,0 +1,407 @@
+# The Lead's western families (19 November 2026): for the twelve western scenes only (mood western: no other
+# scene draws them). Written for NightClaw after what Dylan's spaghetti western recordings measure
+# (/mnt/project-files/nightclaw/western-scenes/analysis.md): the fifths and octave calls with their repeated notes,
+# the leap of a sixth that falls back by step, the singing sixths, the trumpet's thirds, the whistled stepwise
+# lines, harmonic minor's raised seventh turning to the root and Phrygian dominant's flat second falling to it.
+# The idioms, never the tunes: western/prints.py checks no form shares a run of seven notes with a recording's
+# lead line. Seven-note scales only (the western scenes' scales). The format: ../FORMAT.md.
+
+# ---------------------------------------------------------------- opening
+
+family lead.opening.far-call-01
+  scales   7
+  part     lead
+  job      opening
+  mood     western grand tense
+  tempo    slow mid
+  answers  statement
+  idea        0/2 0/2 4/12, 4/2 4/2 7/8 4/16
+  answer      0/2 0/2 4/12, 4/2 4/2 2/8 0/16
+  restrained  0/4 4/12 4/16
+  intense     0/2 0/2 4/12, 4/2 4/2 7/4 7/4 9/4 7/4 4/12
+
+family lead.opening.sixth-rise-01
+  scales   7
+  part     lead
+  job      opening
+  mood     western still dark
+  tempo    slow mid
+  answers  statement continuation
+  idea        -3/4 2/8~ 1/2 0/2 -1/4 0/4 2/8
+  answer      -3/4 2/8~ 1/2 0/2 -1/4 -3/4 0/8
+  restrained  -3/8 2/8 0/16
+  intense     -3/4 2/8~ 1/2 0/2 -1/4 0/4 2/4 4/4
+
+family lead.opening.whistle-step-01
+  scales   7
+  part     lead
+  job      opening
+  mood     western searching still
+  tempo    mid fast
+  answers  statement
+  idea        4/2 5/2 4/2 3/2 2/4 3/2 2/2 1/4 2/12
+  answer      4/2 5/2 4/2 3/2 2/4 3/2 2/2 1/4 0/12
+  restrained  4/4 3/4 2/8 1/4 2/12
+  intense     4/2 5/2 4/2 2/2 3/4 1/2 2/2 4/2 7/2 6/2 4/6
+
+family lead.opening.octave-hail-01
+  scales   7
+  part     lead
+  job      opening
+  mood     western wild grand
+  tempo    fast
+  answers  statement continuation
+  idea        0/3 0/1 7/4 7/2 7/2 6/2 5/2 4/8
+  answer      0/3 0/1 7/4 7/2 7/2 6/2 5/2 4/4 0/8
+  restrained  0/4 7/4 7/8 4/8
+  intense     0/3 0/1 7/4 7/2 7/2 6/2 5/2 4/4, 5/2 6/2 7/4 9/4 7/8
+
+# ---------------------------------------------------------------- statement
+
+family lead.statement.trumpet-thirds-01
+  scales   7
+  part     lead
+  job      statement
+  mood     western tense grand
+  tempo    mid fast
+  answers  opening statement
+  idea        2/4 4/2 2/2 0/4 2/4 4/4 6/2 5/2 4/8
+  answer      2/4 4/2 2/2 0/4 2/4 4/4 3/2 2/2 0/8
+  restrained  2/4 4/4 2/8 4/16
+  intense     2/4 4/2 2/2 0/4 2/4 4/4 6/2 5/2 4/4 7/4
+
+family lead.statement.lament-fall-01
+  scales   7
+  part     lead
+  job      statement
+  mood     western dark still
+  tempo    slow mid
+  answers  opening
+  idea        0/8, 5/8~ 4/4 3/4 2/16
+  answer      0/8, 5/8~ 4/4 3/4 2/4 1/4 0/8
+  restrained  0/8 5/8 4/16
+  intense     0/8, 5/8~ 4/4 3/4 2/4 4/4 7/8
+
+family lead.statement.dust-call-01
+  scales   7
+  part     lead
+  job      statement
+  mood     western tense wild
+  tempo    mid fast
+  answers  opening statement
+  idea        4/2 4/2 4/4 0/4 r/4 4/2 4/2 7/4 6/2 4/6
+  answer      4/2 4/2 4/4 0/4 r/4 4/2 4/2 2/4 1/2 0/6
+  restrained  4/4 4/4 0/8 4/16
+  intense     4/2 4/2 4/4 0/4 r/4 4/2 4/2 7/4 7/2 9/2 7/2 6/2 4/4
+
+family lead.statement.canyon-song-01
+  scales   7
+  part     lead
+  job      statement
+  mood     western still grand
+  tempo    slow
+  answers  opening continuation
+  idea        2/8 -3/4 2/4 2/4 4/4 5/4 4/4
+  answer      2/8 -3/4 2/4 2/4 4/4 2/4 0/4
+  restrained  2/8 -3/8 2/16
+  intense     2/8 -3/4 2/4 2/4 4/4 5/4 7/4, 4/8
+
+# ---------------------------------------------------------------- continuation
+
+family lead.continuation.rider-steps-01
+  scales   7
+  part     lead
+  job      continuation
+  mood     western searching tense
+  tempo    mid fast
+  answers  statement
+  idea        0/2 1/2 2/2 4/2 3/2 2/2 1/4 2/2 3/2 4/8
+  answer      0/2 1/2 2/2 4/2 3/2 2/2 1/4 2/2 1/2 0/8
+  restrained  0/4 2/4 1/4 2/4 4/12
+  intense     0/2 1/2 2/2 4/2 3/2 2/2 1/4 2/2 3/2 4/2 5/2 6/2 7/6
+
+family lead.continuation.leading-turn-01
+  scales   7
+  part     lead
+  job      continuation
+  mood     western dark tense
+  tempo    slow mid
+  answers  statement suspension
+  idea        0/6 -1/2 0/4 2/4 4/8 2/8
+  answer      0/6 -1/2 0/4 2/4 4/8 0/8
+  restrained  0/8 -1/4 0/4 2/16
+  intense     0/6 -1/2 0/4 2/4 4/4 5/2 6/2 7/8
+
+family lead.continuation.plains-sixth-01
+  scales   7
+  part     lead
+  job      continuation
+  mood     western searching still
+  tempo    slow mid
+  answers  statement
+  idea        4/4 2/4 -3/4 2/4 1/4 2/2 3/2 4/8
+  answer      4/4 2/4 -3/4 2/4 1/4 2/2 1/2 0/8
+  restrained  4/8 -3/8 2/16
+  intense     4/4 2/4 -3/4 2/4 1/4 2/2 3/2 4/4 7/4
+
+family lead.continuation.spur-run-01
+  scales   7
+  part     lead
+  job      continuation
+  mood     western wild
+  tempo    fast
+  answers  statement continuation
+  idea        4/1 5/1 4/2 2/2 0/2 2/4 4/4 7/4 4/4
+  answer      4/1 5/1 4/2 2/2 0/2 2/4 4/4 2/4 0/4
+  restrained  4/2 2/2 0/4 2/8 4/8
+  intense     4/1 5/1 4/2 2/2 0/2 2/4 4/4 7/4 6/2 7/2 9/4 7/4
+
+# ---------------------------------------------------------------- suspension
+
+family lead.suspension.high-plain-hold-01
+  scales   7
+  part     lead
+  job      suspension
+  mood     western still grand
+  tempo    slow mid
+  answers  statement
+  idea        7/10^ 6/2 5/4 4/16
+  answer      7/10^ 6/2 5/4 4/8 0/8
+  restrained  7/4 7/8 6/4 4/16
+  intense     7/8^ 9/4 8/2 7/2 6/2 5/2 4/12
+
+family lead.suspension.mesa-wait-01
+  scales   7
+  part     lead
+  job      suspension
+  mood     western tense still
+  tempo    mid fast
+  answers  statement continuation
+  idea        2/4 2/4 2/2 3/2 4/20
+  answer      2/4 2/4 2/2 1/2 0/20
+  restrained  2/8 4/24
+  intense     2/4 2/4 2/2 3/2 4/4 4/4 5/2 6/2 7/8
+
+family lead.suspension.dusk-sixth-01
+  scales   7
+  part     lead
+  job      suspension
+  mood     western dark searching
+  tempo    slow
+  answers  statement
+  idea        -3/8 2/16 1/4 2/4
+  answer      -3/8 2/16 1/4 0/4
+  restrained  -3/12 2/20
+  intense     -3/8 2/8 2/4 4/4 5/4 4/4
+
+family lead.suspension.trail-dust-01
+  scales   7
+  part     lead
+  job      suspension
+  mood     western grand tense
+  tempo    fast
+  answers  statement
+  idea        0/4 4/4 4/4 4/4 3/2 2/2 4/12
+  answer      0/4 4/4 4/4 4/4 3/2 2/2 0/12
+  restrained  0/8 4/8 4/16
+  intense     0/4 4/4 4/4 4/4 5/2 4/2 7/4 6/2 7/2 4/4
+
+# ---------------------------------------------------------------- transition
+
+family lead.transition.falling-sixth-01
+  scales   7
+  part     lead
+  job      transition
+  mood     western dark searching
+  tempo    slow mid
+  answers  continuation suspension
+  idea        5/6 4/2 2/4 3/4 1/2 0/2 -1/4 0/4 2/4
+  answer      5/6 4/2 2/4 3/4 1/2 0/2 -1/4 0/8
+  restrained  5/8 4/8 2/16
+  intense     5/6 4/2 2/4 3/4 1/2 0/2 -1/4 0/4 2/2 4/2
+
+family lead.transition.bridge-call-01
+  scales   7
+  part     lead
+  job      transition
+  mood     western grand
+  tempo    slow mid
+  answers  statement
+  idea        4/4 7/4 7/4 4/4 r/4 4/4 2/8
+  answer      4/4 7/4 7/4 4/4 r/4 4/4 0/8
+  restrained  4/6 7/6 4/20
+  intense     4/4 7/4 7/4 4/4 r/4 4/2 5/2 7/4 9/4
+
+family lead.transition.turn-of-trail-01
+  scales   7
+  part     lead
+  job      transition
+  mood     western tense wild
+  tempo    fast
+  answers  continuation
+  idea        2/2 3/2 4/2 2/2 0/4 -1/2 0/2 2/8
+  answer      2/2 3/2 4/2 2/2 0/4 -1/2 1/2 0/8
+  restrained  2/4 4/4 0/8 2/8
+  intense     2/2 3/2 4/2 2/2 0/4 -1/2 0/2 2/4 4/4 7/4
+
+family lead.transition.phrygian-fall-01
+  scales   7
+  part     lead
+  job      transition
+  mood     western tense dark
+  tempo    mid fast
+  answers  statement continuation
+  idea        4/4 3/2 2/2 1/4 0/4 1/2 2/2 4/12
+  answer      4/4 3/2 2/2 1/4 0/4 1/2 2/2 0/12
+  restrained  4/8 2/8 1/4 0/4 2/8
+  intense     4/4 3/2 2/2 1/4 0/4 1/2 2/2 4/4 5/2 6/2 7/4
+
+# ---------------------------------------------------------------- arrival
+
+family lead.arrival.home-ride-01
+  scales   7
+  part     lead
+  job      arrival
+  mood     western grand still
+  tempo    mid fast
+  answers  statement continuation
+  idea        4/4 4/2 2/2 4/4 7/4 6/2 5/2 4/4 0/8
+  answer      4/4 4/2 2/2 4/4 7/4 6/2 5/2 4/12
+  restrained  4/6 2/6 0/20
+  intense     4/4 4/2 2/2 4/4 7/4 6/2 7/2 9/4 7/4 4/4
+
+family lead.arrival.last-glow-01
+  scales   7
+  part     lead
+  job      arrival
+  mood     western still dark
+  tempo    slow
+  answers  continuation transition
+  idea        2/8 1/4 0/4 -1/4 0/12
+  answer      2/8 1/4 0/4 -3/4 0/12
+  restrained  2/4 1/4 0/24
+  intense     2/8 1/4 0/4 -1/4 0/4, 2/4 4/8
+
+family lead.arrival.dust-settles-01
+  scales   7
+  part     lead
+  job      arrival
+  mood     western grand wild
+  tempo    fast
+  answers  statement transition
+  idea        7/2 7/2 4/4 5/2 4/2 2/4 4/4 0/12
+  answer      7/2 7/2 4/4 5/2 4/2 2/4 1/4 0/12
+  restrained  7/2 7/4 4/2 5/8 4/16
+  intense     7/2 7/2 4/4 5/2 4/2 2/4 4/4 7/4 6/2 7/2 9/4
+
+family lead.arrival.harmonic-home-01
+  scales   7
+  part     lead
+  job      arrival
+  mood     western dark grand
+  tempo    slow mid
+  answers  continuation transition
+  idea        0/4 2/4 4/4 5/2 4/2 3/4 2/2 0/2 -1/4 0/4
+  answer      0/4 2/4 4/4 5/2 4/2 3/4 2/2 1/2 0/8
+  restrained  0/8 4/8 2/4 -1/4 0/8
+  intense     0/4 2/4 4/4 5/2 4/2 7/4 6/2 5/2 4/2 2/2 -1/2 0/2
+
+# ---------------------------------------------------------------- withdrawal
+
+family lead.withdrawal.ride-away-01
+  scales   7
+  part     lead
+  job      withdrawal
+  mood     western still dark
+  tempo    slow mid
+  answers  arrival statement
+  idea        7/6 4/2 4/4 2/4 0/16
+  answer      7/6 4/2 4/4 5/4 4/16
+  restrained  7/8 4/8 4/16
+  intense     7/6 4/2 4/4 2/4 1/2 0/2 -1/2 0/2 -3/8
+
+family lead.withdrawal.fading-call-01
+  scales   7
+  part     lead
+  job      withdrawal
+  mood     western tense searching
+  tempo    mid fast
+  answers  arrival transition
+  idea        0/2 0/2 4/4 r/4 0/2 0/2 -3/4 r/4 -3/8
+  answer      0/2 0/2 4/4 r/4 0/2 0/2 -3/4 r/4 0/8
+  restrained  0/4 4/4 r/8 0/16
+  intense     0/2 0/2 4/4 r/4 0/2 0/2 -3/4 r/4 -3/2 -2/2 -1/2 0/2
+
+family lead.withdrawal.sunset-sixth-01
+  scales   7
+  part     lead
+  job      withdrawal
+  mood     western still searching
+  tempo    slow
+  answers  arrival
+  idea        -3/4 2/8~ 1/4 0/16
+  answer      -3/4 2/8~ 1/4 -3/16
+  restrained  -3/12 2/4 0/16
+  intense     -3/4 2/8~ 1/4 0/4 2/4 4/8
+
+family lead.withdrawal.long-shadow-01
+  scales   7
+  part     lead
+  job      withdrawal
+  mood     western dark searching
+  tempo    mid fast
+  answers  arrival transition
+  idea        4/2 3/2 2/2 1/2 0/4 -1/4 -3/16
+  answer      4/2 3/2 2/2 0/2 1/4 -1/4 0/16
+  restrained  4/4 2/4 0/4 -1/4 -3/16
+  intense     4/2 5/2 4/2 3/2 2/2 1/2 0/4 -1/4 -3/12
+
+# ---------------------------------------------------------------- answer
+
+family lead.answer.echo-call-01
+  scales   7
+  part     lead
+  job      answer
+  mood     western tense
+  tempo    any
+  answers  opening statement continuation
+  idea        4/2 4/2 0/4 4/8
+  answer      4/2 4/2 0/4 0/8
+  restrained  4/4 0/12
+  intense     4/2 4/2 0/4 4/2 4/2 7/4 6/2 4/6
+
+family lead.answer.low-reply-01
+  scales   7
+  part     lead
+  job      answer
+  mood     western dark
+  tempo    any
+  answers  statement suspension transition
+  idea        -3/4 -3/2 0/2 -1/4 0/4
+  answer      -3/4 -3/2 0/2 0/4 -3/4
+  restrained  -3/8 0/8
+  intense     -3/4 -3/2 0/2 -1/2 0/2 2/2 4/2
+
+family lead.answer.whistle-reply-01
+  scales   7
+  part     lead
+  job      answer
+  mood     western searching
+  tempo    mid fast
+  answers  opening statement
+  idea        2/2 1/2 0/2 1/2 2/8
+  answer      2/2 1/2 0/2 -1/2 0/8
+  restrained  2/4 1/4 2/8
+  intense     2/2 1/2 0/2 1/2 2/2 3/2 4/4
+
+family lead.answer.horn-reply-01
+  scales   7
+  part     lead
+  job      answer
+  mood     western grand
+  tempo    slow mid
+  answers  statement arrival
+  idea        4/4 2/2 4/2 7/8
+  answer      4/4 2/2 4/2 0/8
+  restrained  4/8 7/8
+  intense     4/4 2/2 4/2 7/2 6/2 7/2 9/2

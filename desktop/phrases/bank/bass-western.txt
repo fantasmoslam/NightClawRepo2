@@ -1,0 +1,210 @@
+# The bass's (Sequence 2) western families (19 November 2026): for the twelve western scenes only (mood western: no
+# other scene draws them). Written for NightClaw after what Dylan's spaghetti western recordings measure
+# (/mnt/project-files/nightclaw/western-scenes/analysis.md), the idioms, never the tunes: boom and fifth, the gallop,
+# the walking octave, the habanera, the lament's falling steps. The format: ../FORMAT.md.
+
+# ---------------------------------------------------------------- opening
+
+family bass.opening.boom-fifth-01
+  scales   7
+  part     bass
+  job      opening
+  mood     western grand
+  tempo    any
+  idea        0/4 -3/4 0/4 -3/4 0/4 -3/4 -2/4 -3/4
+  answer      0/4 -3/4 0/4 -3/4 0/4 -3/4 -2/4 0/4
+  restrained  0/8 -3/8 0/8 -3/8
+  intense     0/2 0/2 -3/4 0/2 0/2 -3/4 0/2 0/2 -3/4 -2/4 -3/4
+
+family bass.opening.gallop-root-01
+  scales   7
+  part     bass
+  job      opening
+  mood     western wild
+  tempo    mid fast
+  idea        0/4 0/2 0/2 -3/4 -3/2 -3/2 0/4 0/2 0/2 4/8
+  answer      0/4 0/2 0/2 -3/4 -3/2 -3/2 0/4 0/2 0/2 -3/8
+  restrained  0/8 -3/8 0/8 4/8
+  intense     0/4 0/2 0/2 -3/4 -3/2 -3/2 0/4 0/2 0/2 4/2 4/2 2/4
+
+# ---------------------------------------------------------------- statement
+
+family bass.statement.walking-octave-01
+  scales   7
+  part     bass
+  job      statement
+  mood     western grand tense
+  tempo    mid fast
+  answers  opening
+  idea        0/4 7/4 0/4 7/4 4/4 -3/4 4/4 2/4
+  answer      0/4 7/4 0/4 7/4 4/4 -3/4 4/4 0/4
+  restrained  0/4 7/4 0/8 4/16
+  intense     0/2 7/2 0/2 7/2 0/2 7/2 0/2 7/2 4/2 -3/2 4/2 -3/2 4/2 2/2 4/4
+
+family bass.statement.habanera-01
+  scales   7
+  part     bass
+  job      statement
+  mood     western dark still
+  tempo    slow mid
+  answers  opening
+  idea        0/6 0/2 4/4 4/4 0/6 0/2 2/4 4/4
+  answer      0/6 0/2 4/4 4/4 0/6 0/2 -3/4 0/4
+  restrained  0/8 4/8 0/8 4/8
+  intense     0/6 0/2 4/2 4/2 5/2 4/2 0/6 0/2 2/2 4/2 7/4
+
+# ---------------------------------------------------------------- continuation
+
+family bass.continuation.lament-bass-01
+  scales   7
+  part     bass
+  job      continuation
+  mood     western dark
+  tempo    slow mid
+  answers  statement
+  idea        0/4 0/4 -1/4 -1/4 -2/4 -2/4 -3/8
+  answer      0/4 0/4 -1/4 -1/4 -2/4 -2/4 -3/4 0/4
+  restrained  0/8 -1/4 -2/4 -3/16
+  intense     0/2 0/2 0/2 0/2 -1/2 -1/2 -1/2 -1/2 -2/2 -2/2 -2/2 -2/2 -3/2 -3/2 -4/2 -3/2
+
+family bass.continuation.trot-01
+  scales   7
+  part     bass
+  job      continuation
+  mood     western searching
+  tempo    mid fast
+  answers  statement
+  idea        0/2 r/2 -3/2 r/2 0/2 r/2 -3/2 r/2 2/2 r/2 -3/2 r/2 2/2 r/2 4/4
+  answer      0/2 r/2 -3/2 r/2 0/2 r/2 -3/2 r/2 2/2 r/2 -3/2 r/2 -3/2 r/2 0/4
+  restrained  0/4 r/4 -3/4 r/4 2/8 4/8
+  intense     0/2 0/2 -3/2 -3/2 0/2 0/2 -3/2 -3/2 2/2 2/2 -3/2 -3/2 2/2 4/2 7/4
+
+# ---------------------------------------------------------------- suspension
+
+family bass.suspension.pedal-hold-01
+  scales   7
+  part     bass
+  job      suspension
+  mood     western still tense
+  tempo    slow mid
+  answers  statement
+  idea        0/12 -1/4 0/8 4/8
+  answer      0/12 -1/4 0/16
+  restrained  0/12 -1/4 4/16
+  intense     0/6 0/2 0/4 -1/4 0/4 2/4 4/4 7/4
+
+family bass.suspension.fifth-pulse-01
+  scales   7
+  part     bass
+  job      suspension
+  mood     western tense
+  tempo    mid fast
+  answers  statement
+  idea        -3/2 -3/2 -3/4 -3/2 -3/2 -3/4 -3/2 -3/2 -2/4 -3/8
+  answer      -3/2 -3/2 -3/4 -3/2 -3/2 -3/4 -3/2 -3/2 -2/4 0/8
+  restrained  -3/8 -3/8 -3/16
+  intense     -3/2 -3/2 -3/2 -3/2 -3/2 -3/2 -3/4 0/2 -1/2 -2/4 -3/8
+
+# ---------------------------------------------------------------- transition
+
+family bass.transition.climb-fifths-01
+  scales   7
+  part     bass
+  job      transition
+  mood     western searching grand
+  tempo    any
+  answers  continuation
+  idea        0/4 4/2 2/2 5/4 4/2 6/2 4/16
+  answer      0/4 4/2 2/2 5/4 4/2 6/2 7/16
+  restrained  0/8 4/8 2/4 4/12
+  intense     0/2 4/2 2/2 5/2 4/2 6/2 5/2 7/2 6/2 8/2 7/4 9/4
+
+family bass.transition.drop-down-01
+  scales   7
+  part     bass
+  job      transition
+  mood     western dark tense
+  tempo    mid fast
+  answers  continuation
+  idea        4/4 2/4 0/4 -3/4 -5/4 -4/4 -3/8
+  answer      4/4 2/4 0/4 -3/4 -5/4 -4/4 -7/8
+  restrained  4/8 0/8 -3/16
+  intense     4/2 4/2 2/2 2/2 0/2 0/2 -3/2 -3/2 -5/4 -4/2 -3/2 -2/4 -3/4
+
+# ---------------------------------------------------------------- arrival
+
+family bass.arrival.cadence-boom-01
+  scales   7
+  part     bass
+  job      arrival
+  mood     western grand
+  tempo    any
+  answers  statement transition
+  idea        -3/4 -3/4 -2/4 -1/4 0/16
+  answer      -3/4 -3/4 -2/4 -1/4 0/8 -3/8
+  restrained  -3/8 -2/4 -1/4 0/16
+  intense     -3/2 -3/2 -3/2 -3/2 -2/2 -2/2 -1/2 -1/2 0/4 4/4 7/8
+
+family bass.arrival.phrygian-close-01
+  scales   7
+  part     bass
+  job      arrival
+  mood     western dark tense
+  tempo    slow mid
+  answers  transition
+  idea        2/4 2/4 1/8 0/16
+  answer      2/4 2/4 1/8 0/8 -3/8
+  restrained  2/12 0/20
+  intense     2/4 2/4 1/4 1/4 0/4 0/4 -3/4 0/4
+
+# ---------------------------------------------------------------- withdrawal
+
+family bass.withdrawal.root-fade-01
+  scales   7
+  part     bass
+  job      withdrawal
+  mood     western still
+  tempo    slow mid
+  answers  arrival
+  idea        0/4 -3/4 0/8 -3/16
+  answer      0/4 -3/4 0/8 -7/16
+  restrained  0/12 -3/4 -3/16
+  intense     0/4 -3/4 0/4 -1/4 -2/4 -3/4 -5/4 -7/4
+
+family bass.withdrawal.last-gallop-01
+  scales   7
+  part     bass
+  job      withdrawal
+  mood     western wild still
+  tempo    mid fast
+  answers  arrival
+  idea        0/4 0/2 0/2 -3/4 -3/2 -3/2 0/16
+  answer      0/4 0/2 0/2 -3/4 -3/2 -3/2 -3/16
+  restrained  0/4 -3/4 0/24
+  intense     0/4 0/2 0/2 -3/2 -3/2 0/4 2/2 2/2 -3/2 -3/2 0/8
+
+# ---------------------------------------------------------------- answer
+
+family bass.answer.boom-reply-01
+  scales   7
+  part     bass
+  job      answer
+  mood     western grand
+  tempo    any
+  answers  statement continuation
+  idea        0/4 -3/4 0/8
+  answer      0/4 -3/4 -3/8
+  restrained  0/12 -3/4
+  intense     0/2 0/2 -3/2 -3/2 0/2 2/2 4/4
+
+family bass.answer.step-reply-01
+  scales   7
+  part     bass
+  job      answer
+  mood     western dark
+  tempo    any
+  answers  statement transition
+  idea        4/2 4/2 2/4 0/8
+  answer      4/2 4/2 2/4 -3/8
+  restrained  4/12 0/4
+  intense     4/2 4/2 2/2 2/2 0/2 -1/2 0/4

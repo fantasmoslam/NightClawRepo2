@@ -1,0 +1,2659 @@
+{
+  "format": "nightclaw-audition-patches",
+  "schemaVersion": 1,
+  "dspRevision": 4,
+  "batch": 4,
+  "license": "CC0-1.0",
+  "title": "Pads and atmospheric layers",
+  "patches": [
+    {
+      "id": "b04-bone-horizon",
+      "name": "Bone Horizon",
+      "role": "pad",
+      "family": "ensemble",
+      "familyLabel": "Analog string ensembles",
+      "engine": "ensemble",
+      "attack": 1.5,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.2,
+      "cutoff": 1800,
+      "detune": 10,
+      "space": 0.4,
+      "filterDepth": 0.2,
+      "filterRate": 0.07,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "ensemble",
+        "relationship": "Designed pad patch within Analog string ensembles; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-dust-orchestra",
+      "name": "Dust Orchestra",
+      "role": "pad",
+      "family": "ensemble",
+      "familyLabel": "Analog string ensembles",
+      "engine": "ensemble",
+      "attack": 0.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.5,
+      "cutoff": 2900,
+      "detune": 17,
+      "space": 0.32,
+      "filterDepth": 0.32,
+      "filterRate": 0.11,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "ensemble",
+        "relationship": "Designed pad patch within Analog string ensembles; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-moonlit-silk",
+      "name": "Moonlit Silk",
+      "role": "pad",
+      "family": "ensemble",
+      "familyLabel": "Analog string ensembles",
+      "engine": "ensemble",
+      "attack": 2.5,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.2,
+      "cutoff": 1100,
+      "detune": 6,
+      "space": 0.52,
+      "filterDepth": 0.12,
+      "filterRate": 0.045,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "ensemble",
+        "relationship": "Designed pad patch within Analog string ensembles; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-iron-canopy",
+      "name": "Iron Canopy",
+      "role": "pad",
+      "family": "ensemble",
+      "familyLabel": "Analog string ensembles",
+      "engine": "ensemble",
+      "attack": 1,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.8,
+      "cutoff": 2300,
+      "detune": 23,
+      "space": 0.3,
+      "filterDepth": 0.4,
+      "filterRate": 0.16,
+      "drive": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "ensemble",
+        "relationship": "Designed pad patch within Analog string ensembles; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-amber-distance",
+      "name": "Amber Distance",
+      "role": "pad",
+      "family": "ensemble",
+      "familyLabel": "Analog string ensembles",
+      "engine": "ensemble",
+      "attack": 1.9,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.6,
+      "cutoff": 3600,
+      "detune": 8,
+      "space": 0.45,
+      "filterDepth": 0.25,
+      "filterRate": 0.085,
+      "vibrato": 4,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "ensemble",
+        "relationship": "Designed pad patch within Analog string ensembles; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-pale-constellation",
+      "name": "Pale Constellation",
+      "role": "pad",
+      "family": "ensemble",
+      "familyLabel": "Analog string ensembles",
+      "engine": "ensemble",
+      "attack": 2.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4,
+      "cutoff": 1500,
+      "detune": 30,
+      "space": 0.6,
+      "filterDepth": 0.3,
+      "filterRate": 0.052,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "ensemble",
+        "relationship": "Designed pad patch within Analog string ensembles; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-copper-mesa",
+      "name": "Copper Mesa",
+      "role": "pad",
+      "family": "warm",
+      "familyLabel": "Warm analog and brass beds",
+      "engine": "analog",
+      "attack": 0.7,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.3,
+      "cutoff": 1400,
+      "detune": 7,
+      "space": 0.32,
+      "filterDepth": 0.22,
+      "filterRate": 0.09,
+      "wave": "saw",
+      "res": 0.22,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed pad patch within Warm analog and brass beds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-velvet-frontier",
+      "name": "Velvet Frontier",
+      "role": "pad",
+      "family": "warm",
+      "familyLabel": "Warm analog and brass beds",
+      "engine": "analog",
+      "attack": 1.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.4,
+      "cutoff": 950,
+      "detune": 3,
+      "space": 0.42,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "wave": "pulse",
+      "pulseWidth": 0.36,
+      "pwmDepth": 0.18,
+      "pwmRate": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed pad patch within Warm analog and brass beds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-distant-horns",
+      "name": "Distant Horns",
+      "role": "pad",
+      "family": "warm",
+      "familyLabel": "Warm analog and brass beds",
+      "engine": "analog",
+      "attack": 1.2,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.9,
+      "cutoff": 2100,
+      "detune": 12,
+      "space": 0.38,
+      "filterDepth": 0.32,
+      "filterRate": 0.055,
+      "wave": "saw",
+      "res": 0.36,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed pad patch within Warm analog and brass beds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-low-lanterns",
+      "name": "Low Lanterns",
+      "role": "pad",
+      "family": "warm",
+      "familyLabel": "Warm analog and brass beds",
+      "engine": "analog",
+      "attack": 2.1,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.9,
+      "cutoff": 650,
+      "detune": 9,
+      "space": 0.5,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "wave": "pulse",
+      "pulseWidth": 0.55,
+      "pwmDepth": 0.13,
+      "pwmRate": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed pad patch within Warm analog and brass beds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-sunburned-brass",
+      "name": "Sunburned Brass",
+      "role": "pad",
+      "family": "warm",
+      "familyLabel": "Warm analog and brass beds",
+      "engine": "analog",
+      "attack": 0.6,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.1,
+      "cutoff": 3100,
+      "detune": 16,
+      "space": 0.25,
+      "filterDepth": 0.4,
+      "filterRate": 0.15,
+      "wave": "saw",
+      "drive": 0.18,
+      "res": 0.18,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed pad patch within Warm analog and brass beds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-slow-gold",
+      "name": "Slow Gold",
+      "role": "pad",
+      "family": "warm",
+      "familyLabel": "Warm analog and brass beds",
+      "engine": "analog",
+      "attack": 2.6,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.1,
+      "cutoff": 1700,
+      "detune": 5,
+      "space": 0.48,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "wave": "pulse",
+      "pulseWidth": 0.42,
+      "pwmDepth": 0.24,
+      "pwmRate": 0.055,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed pad patch within Warm analog and brass beds; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-open-sky-choir",
+      "name": "Open Sky Choir",
+      "role": "pad",
+      "family": "choir",
+      "familyLabel": "Moving synthetic vowels",
+      "engine": "formant",
+      "attack": 1.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.5,
+      "cutoff": 4200,
+      "detune": 7,
+      "space": 0.55,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "formants": [
+        760,
+        1250,
+        2500
+      ],
+      "formantTarget": [
+        500,
+        900,
+        2400
+      ],
+      "formantRate": 0.07,
+      "wave": "saw",
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed pad patch within Moving synthetic vowels; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-closed-mouth-choir",
+      "name": "Closed Mouth Choir",
+      "role": "pad",
+      "family": "choir",
+      "familyLabel": "Moving synthetic vowels",
+      "engine": "formant",
+      "attack": 2.4,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4,
+      "cutoff": 2800,
+      "detune": 7,
+      "space": 0.45,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "formants": [
+        300,
+        870,
+        2240
+      ],
+      "formantTarget": [
+        420,
+        1100,
+        2350
+      ],
+      "formantRate": 0.055,
+      "wave": "pulse",
+      "breath": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed pad patch within Moving synthetic vowels; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-whispered-monolith",
+      "name": "Whispered Monolith",
+      "role": "pad",
+      "family": "choir",
+      "familyLabel": "Moving synthetic vowels",
+      "engine": "formant",
+      "attack": 1.4,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3,
+      "cutoff": 3300,
+      "detune": 7,
+      "space": 0.6,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "formants": [
+        430,
+        1450,
+        2700
+      ],
+      "formantTarget": [
+        650,
+        1050,
+        2450
+      ],
+      "formantRate": 0.11,
+      "wave": "saw",
+      "breath": 0.4,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed pad patch within Moving synthetic vowels; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-glass-vespers",
+      "name": "Glass Vespers",
+      "role": "pad",
+      "family": "choir",
+      "familyLabel": "Moving synthetic vowels",
+      "engine": "formant",
+      "attack": 0.9,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.8,
+      "cutoff": 5600,
+      "detune": 7,
+      "space": 0.4,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "formants": [
+        280,
+        2200,
+        3000
+      ],
+      "formantTarget": [
+        520,
+        1850,
+        2750
+      ],
+      "formantRate": 0.085,
+      "wave": "pulse",
+      "vibrato": 6,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed pad patch within Moving synthetic vowels; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-deep-witnesses",
+      "name": "Deep Witnesses",
+      "role": "pad",
+      "family": "choir",
+      "familyLabel": "Moving synthetic vowels",
+      "engine": "formant",
+      "attack": 2.7,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.2,
+      "cutoff": 2400,
+      "detune": 7,
+      "space": 0.5,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "formants": [
+        480,
+        780,
+        1900
+      ],
+      "formantTarget": [
+        680,
+        1150,
+        2300
+      ],
+      "formantRate": 0.045,
+      "wave": "saw",
+      "subOctave": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed pad patch within Moving synthetic vowels; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-unseen-chorus",
+      "name": "Unseen Chorus",
+      "role": "pad",
+      "family": "choir",
+      "familyLabel": "Moving synthetic vowels",
+      "engine": "formant",
+      "attack": 1.3,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.2,
+      "cutoff": 3900,
+      "detune": 7,
+      "space": 0.58,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "formants": [
+        650,
+        1750,
+        2900
+      ],
+      "formantTarget": [
+        340,
+        950,
+        2400
+      ],
+      "formantRate": 0.13,
+      "wave": "pulse",
+      "breath": 0.18,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "formant",
+        "relationship": "Designed pad patch within Moving synthetic vowels; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-dusk-cathedral",
+      "name": "Dusk Cathedral",
+      "role": "pad",
+      "family": "fm",
+      "familyLabel": "FM glass and slow metal",
+      "engine": "fm",
+      "attack": 1.9,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.8,
+      "cutoff": 3500,
+      "detune": 7,
+      "space": 0.55,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "ratio": 2.005,
+      "index": 0.6,
+      "indexDecay": 7,
+      "indexMotion": 0.45,
+      "motionRate": 0.06,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed pad patch within FM glass and slow metal; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-bronze-atmosphere",
+      "name": "Bronze Atmosphere",
+      "role": "pad",
+      "family": "fm",
+      "familyLabel": "FM glass and slow metal",
+      "engine": "fm",
+      "attack": 1.3,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.1,
+      "cutoff": 2400,
+      "detune": 7,
+      "space": 0.4,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "ratio": 1,
+      "index": 2.5,
+      "indexDecay": 5,
+      "indexMotion": 0.9,
+      "motionRate": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed pad patch within FM glass and slow metal; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-frozen-orbit",
+      "name": "Frozen Orbit",
+      "role": "pad",
+      "family": "fm",
+      "familyLabel": "FM glass and slow metal",
+      "engine": "fm",
+      "attack": 2.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.2,
+      "cutoff": 6200,
+      "detune": 7,
+      "space": 0.58,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "ratio": 3.01,
+      "index": 1.1,
+      "indexDecay": 8,
+      "indexMotion": 0.6,
+      "motionRate": 0.045,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed pad patch within FM glass and slow metal; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-submerged-alloy",
+      "name": "Submerged Alloy",
+      "role": "pad",
+      "family": "fm",
+      "familyLabel": "FM glass and slow metal",
+      "engine": "fm",
+      "attack": 2.1,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.5,
+      "cutoff": 1200,
+      "detune": 7,
+      "space": 0.45,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "ratio": 0.5,
+      "index": 1.8,
+      "indexDecay": 9,
+      "indexMotion": 0.35,
+      "motionRate": 0.11,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed pad patch within FM glass and slow metal; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-quartz-veil",
+      "name": "Quartz Veil",
+      "role": "pad",
+      "family": "fm",
+      "familyLabel": "FM glass and slow metal",
+      "engine": "fm",
+      "attack": 1.6,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.9,
+      "cutoff": 4800,
+      "detune": 7,
+      "space": 0.5,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "ratio": 2.76,
+      "index": 0.8,
+      "indexDecay": 6,
+      "indexMotion": 1,
+      "motionRate": 0.095,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed pad patch within FM glass and slow metal; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-quiet-machine",
+      "name": "Quiet Machine",
+      "role": "pad",
+      "family": "fm",
+      "familyLabel": "FM glass and slow metal",
+      "engine": "fm",
+      "attack": 0.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.6,
+      "cutoff": 1900,
+      "detune": 7,
+      "space": 0.3,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "ratio": 1.005,
+      "index": 3,
+      "indexDecay": 4,
+      "indexMotion": 0.7,
+      "motionRate": 0.15,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed pad patch within FM glass and slow metal; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-star-architecture",
+      "name": "Star Architecture",
+      "role": "pad",
+      "family": "partials",
+      "familyLabel": "Additive and spectral glass",
+      "engine": "partials",
+      "attack": 2.2,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4,
+      "cutoff": 4900,
+      "detune": 7,
+      "space": 0.5,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "partials": [
+        1,
+        2,
+        4.01,
+        7.02
+      ],
+      "partialLevels": [
+        0.6,
+        0.26,
+        0.15,
+        0.07
+      ],
+      "motionRate": 0.07,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "partials",
+        "relationship": "Designed pad patch within Additive and spectral glass; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-obsidian-prism",
+      "name": "Obsidian Prism",
+      "role": "pad",
+      "family": "partials",
+      "familyLabel": "Additive and spectral glass",
+      "engine": "partials",
+      "attack": 1.6,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.4,
+      "cutoff": 2400,
+      "detune": 7,
+      "space": 0.4,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "partials": [
+        1,
+        1.5,
+        3.01,
+        5.02
+      ],
+      "partialLevels": [
+        0.7,
+        0.19,
+        0.12,
+        0.05
+      ],
+      "motionRate": 0.11,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "partials",
+        "relationship": "Designed pad patch within Additive and spectral glass; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-crystal-dust",
+      "name": "Crystal Dust",
+      "role": "pad",
+      "family": "partials",
+      "familyLabel": "Additive and spectral glass",
+      "engine": "partials",
+      "attack": 2.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.2,
+      "cutoff": 7200,
+      "detune": 7,
+      "space": 0.6,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "partials": [
+        1,
+        2.76,
+        5.4,
+        8.93
+      ],
+      "partialLevels": [
+        0.55,
+        0.22,
+        0.1,
+        0.04
+      ],
+      "motionRate": 0.045,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "partials",
+        "relationship": "Designed pad patch within Additive and spectral glass; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-soft-interference",
+      "name": "Soft Interference",
+      "role": "pad",
+      "family": "partials",
+      "familyLabel": "Additive and spectral glass",
+      "engine": "partials",
+      "attack": 1.1,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.8,
+      "cutoff": 3400,
+      "detune": 7,
+      "space": 0.35,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "partials": [
+        1,
+        2.003,
+        3.997,
+        6.002
+      ],
+      "partialLevels": [
+        0.65,
+        0.3,
+        0.18,
+        0.08
+      ],
+      "motionRate": 0.16,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "partials",
+        "relationship": "Designed pad patch within Additive and spectral glass; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-alien-halo",
+      "name": "Alien Halo",
+      "role": "pad",
+      "family": "partials",
+      "familyLabel": "Additive and spectral glass",
+      "engine": "partials",
+      "attack": 2,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.7,
+      "cutoff": 4200,
+      "detune": 7,
+      "space": 0.55,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "partials": [
+        1,
+        1.414,
+        2.828,
+        5.657
+      ],
+      "partialLevels": [
+        0.6,
+        0.17,
+        0.08,
+        0.035
+      ],
+      "motionRate": 0.085,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "partials",
+        "relationship": "Designed pad patch within Additive and spectral glass; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-harmonic-ruins",
+      "name": "Harmonic Ruins",
+      "role": "pad",
+      "family": "partials",
+      "familyLabel": "Additive and spectral glass",
+      "engine": "partials",
+      "attack": 1.4,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3,
+      "cutoff": 1800,
+      "detune": 7,
+      "space": 0.45,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "partials": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "partialLevels": [
+        0.7,
+        0.2,
+        0.11,
+        0.06
+      ],
+      "motionRate": 0.13,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "partials",
+        "relationship": "Designed pad patch within Additive and spectral glass; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-ancient-rosin",
+      "name": "Ancient Rosin",
+      "role": "pad",
+      "family": "bowed",
+      "familyLabel": "Bowed and organic synth layers",
+      "engine": "bow",
+      "attack": 1.1,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.1,
+      "cutoff": 1900,
+      "detune": 7,
+      "space": 0.4,
+      "filterDepth": 0.18,
+      "filterRate": 0.08,
+      "breath": 0.06,
+      "vibrato": 7,
+      "vibratoRate": 4.4,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "bow",
+        "relationship": "Designed pad patch within Bowed and organic synth layers; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-canyon-strings",
+      "name": "Canyon Strings",
+      "role": "pad",
+      "family": "bowed",
+      "familyLabel": "Bowed and organic synth layers",
+      "engine": "bow",
+      "attack": 0.65,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.4,
+      "cutoff": 3400,
+      "detune": 7,
+      "space": 0.3,
+      "filterDepth": 0.3,
+      "filterRate": 0.1,
+      "drive": 0.1,
+      "vibrato": 5,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "bow",
+        "relationship": "Designed pad patch within Bowed and organic synth layers; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-veiled-bow",
+      "name": "Veiled Bow",
+      "role": "pad",
+      "family": "bowed",
+      "familyLabel": "Bowed and organic synth layers",
+      "engine": "bow",
+      "attack": 2.6,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.1,
+      "cutoff": 850,
+      "detune": 7,
+      "space": 0.55,
+      "filterDepth": 0.12,
+      "filterRate": 0.08,
+      "breath": 0.1,
+      "vibrato": 3,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "bow",
+        "relationship": "Designed pad patch within Bowed and organic synth layers; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-electric-hide",
+      "name": "Electric Hide",
+      "role": "pad",
+      "family": "bowed",
+      "familyLabel": "Bowed and organic synth layers",
+      "engine": "bow",
+      "attack": 0.9,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.8,
+      "cutoff": 2600,
+      "detune": 7,
+      "space": 0.38,
+      "filterDepth": 0.35,
+      "filterRate": 0.08,
+      "drive": 0.25,
+      "breath": 0.08,
+      "vibrato": 10,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "bow",
+        "relationship": "Designed pad patch within Bowed and organic synth layers; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-wooden-apparition",
+      "name": "Wooden Apparition",
+      "role": "pad",
+      "family": "bowed",
+      "familyLabel": "Bowed and organic synth layers",
+      "engine": "bow",
+      "attack": 1.9,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.6,
+      "cutoff": 1300,
+      "detune": 7,
+      "space": 0.5,
+      "filterDepth": 0.22,
+      "filterRate": 0.05,
+      "breath": 0.2,
+      "vibrato": 6,
+      "vibratoRate": 3.8,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "bow",
+        "relationship": "Designed pad patch within Bowed and organic synth layers; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-slow-string-shadow",
+      "name": "Slow String Shadow",
+      "role": "pad",
+      "family": "bowed",
+      "familyLabel": "Bowed and organic synth layers",
+      "engine": "bow",
+      "attack": 2.3,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4,
+      "cutoff": 2300,
+      "detune": 7,
+      "space": 0.47,
+      "filterDepth": 0.24,
+      "filterRate": 0.13,
+      "subOctave": 0.1,
+      "vibrato": 8,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "bow",
+        "relationship": "Designed pad patch within Bowed and organic synth layers; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-deep-reservoir",
+      "name": "Deep Reservoir",
+      "role": "pad",
+      "family": "water",
+      "familyLabel": "Slow currents and liquid tones",
+      "engine": "current",
+      "attack": 2.2,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4,
+      "cutoff": 1300,
+      "detune": 8,
+      "space": 0.6,
+      "filterDepth": 0.35,
+      "filterRate": 0.045,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "current",
+        "relationship": "Designed pad patch within Slow currents and liquid tones; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-black-river",
+      "name": "Black River",
+      "role": "pad",
+      "family": "water",
+      "familyLabel": "Slow currents and liquid tones",
+      "engine": "current",
+      "attack": 1.5,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.5,
+      "cutoff": 750,
+      "detune": 17,
+      "space": 0.5,
+      "filterDepth": 0.2,
+      "filterRate": 0.09,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "current",
+        "relationship": "Designed pad patch within Slow currents and liquid tones; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-silver-ripples",
+      "name": "Silver Ripples",
+      "role": "pad",
+      "family": "water",
+      "familyLabel": "Slow currents and liquid tones",
+      "engine": "current",
+      "attack": 0.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.8,
+      "cutoff": 4200,
+      "detune": 4,
+      "space": 0.35,
+      "filterDepth": 0.5,
+      "filterRate": 0.18,
+      "tremolo": 0.12,
+      "tremoloRate": 0.7,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "current",
+        "relationship": "Designed pad patch within Slow currents and liquid tones; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-tidal-memory",
+      "name": "Tidal Memory",
+      "role": "pad",
+      "family": "water",
+      "familyLabel": "Slow currents and liquid tones",
+      "engine": "current",
+      "attack": 2.6,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.1,
+      "cutoff": 2300,
+      "detune": 23,
+      "space": 0.55,
+      "filterDepth": 0.42,
+      "filterRate": 0.07,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "current",
+        "relationship": "Designed pad patch within Slow currents and liquid tones; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-glass-spring",
+      "name": "Glass Spring",
+      "role": "pad",
+      "family": "water",
+      "familyLabel": "Slow currents and liquid tones",
+      "engine": "current",
+      "attack": 1.2,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.2,
+      "cutoff": 5600,
+      "detune": 11,
+      "space": 0.42,
+      "filterDepth": 0.28,
+      "filterRate": 0.13,
+      "vibrato": 4,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "current",
+        "relationship": "Designed pad patch within Slow currents and liquid tones; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-understone",
+      "name": "Understone",
+      "role": "pad",
+      "family": "water",
+      "familyLabel": "Slow currents and liquid tones",
+      "engine": "current",
+      "attack": 2,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.8,
+      "cutoff": 1100,
+      "detune": 6,
+      "space": 0.58,
+      "filterDepth": 0.15,
+      "filterRate": 0.035,
+      "subOctave": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "current",
+        "relationship": "Designed pad patch within Slow currents and liquid tones; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-dry-wind-veil",
+      "name": "Dry Wind Veil",
+      "role": "pad",
+      "family": "air",
+      "familyLabel": "Synthetic air and distant landscapes",
+      "engine": "air",
+      "attack": 2.1,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.7,
+      "cutoff": 2800,
+      "detune": 7,
+      "space": 0.42,
+      "filterDepth": 0.3,
+      "filterRate": 0.055,
+      "formants": [
+        500,
+        1500,
+        2800
+      ],
+      "airLevel": 1.4,
+      "toneLevel": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "slow textural bed",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "air",
+        "relationship": "Designed pad patch within Synthetic air and distant landscapes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-insect-aurora",
+      "name": "Insect Aurora",
+      "role": "pad",
+      "family": "air",
+      "familyLabel": "Synthetic air and distant landscapes",
+      "engine": "air",
+      "attack": 1.4,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.8,
+      "cutoff": 6200,
+      "detune": 7,
+      "space": 0.4,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "formants": [
+        2100,
+        3200,
+        4700
+      ],
+      "airLevel": 1,
+      "toneLevel": 0.08,
+      "tremolo": 0.22,
+      "tremoloRate": 6,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "slow textural bed",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "air",
+        "relationship": "Designed pad patch within Synthetic air and distant landscapes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-cold-breath",
+      "name": "Cold Breath",
+      "role": "pad",
+      "family": "air",
+      "familyLabel": "Synthetic air and distant landscapes",
+      "engine": "air",
+      "attack": 2.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.2,
+      "cutoff": 4200,
+      "detune": 7,
+      "space": 0.6,
+      "filterDepth": 0.4,
+      "filterRate": 0.08,
+      "formants": [
+        850,
+        1900,
+        3300
+      ],
+      "airLevel": 2.2,
+      "toneLevel": 0.06,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "slow textural bed",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "air",
+        "relationship": "Designed pad patch within Synthetic air and distant landscapes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-distant-ash",
+      "name": "Distant Ash",
+      "role": "pad",
+      "family": "air",
+      "familyLabel": "Synthetic air and distant landscapes",
+      "engine": "air",
+      "attack": 1.9,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.3,
+      "cutoff": 1700,
+      "detune": 7,
+      "space": 0.5,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "formants": [
+        280,
+        900,
+        2200
+      ],
+      "airLevel": 1.8,
+      "toneLevel": 0.18,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "slow textural bed",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "air",
+        "relationship": "Designed pad patch within Synthetic air and distant landscapes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-hollow-weather",
+      "name": "Hollow Weather",
+      "role": "pad",
+      "family": "air",
+      "familyLabel": "Synthetic air and distant landscapes",
+      "engine": "air",
+      "attack": 1,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3,
+      "cutoff": 3600,
+      "detune": 7,
+      "space": 0.45,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "formants": [
+        1300,
+        2400,
+        3800
+      ],
+      "airLevel": 1.1,
+      "toneLevel": 0.22,
+      "tremolo": 0.16,
+      "tremoloRate": 0.4,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "slow textural bed",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "air",
+        "relationship": "Designed pad patch within Synthetic air and distant landscapes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-thin-atmosphere",
+      "name": "Thin Atmosphere",
+      "role": "pad",
+      "family": "air",
+      "familyLabel": "Synthetic air and distant landscapes",
+      "engine": "air",
+      "attack": 2.5,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4,
+      "cutoff": 8000,
+      "detune": 7,
+      "space": 0.55,
+      "filterDepth": 0.33,
+      "filterRate": 0.12,
+      "formants": [
+        3200,
+        4700,
+        6500
+      ],
+      "airLevel": 0.8,
+      "toneLevel": 0.04,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "slow textural bed",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "air",
+        "relationship": "Designed pad patch within Synthetic air and distant landscapes; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-basalt-floor",
+      "name": "Basalt Floor",
+      "role": "pad",
+      "family": "shadow",
+      "familyLabel": "Low foundations and shadow pads",
+      "engine": "sub",
+      "attack": 1,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3,
+      "cutoff": 300,
+      "detune": 7,
+      "space": 0.15,
+      "filterDepth": 0.1,
+      "filterRate": 0.05,
+      "subOctave": 0.1,
+      "performance": {
+        "preferredMidiRange": [
+          36,
+          63
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": false,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "sub",
+        "relationship": "Designed pad patch within Low foundations and shadow pads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-night-columns",
+      "name": "Night Columns",
+      "role": "pad",
+      "family": "shadow",
+      "familyLabel": "Low foundations and shadow pads",
+      "engine": "analog",
+      "attack": 1.9,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.8,
+      "cutoff": 650,
+      "detune": 11,
+      "space": 0.3,
+      "filterDepth": 0.25,
+      "filterRate": 0.08,
+      "wave": "saw",
+      "performance": {
+        "preferredMidiRange": [
+          36,
+          63
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": false,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "analog",
+        "relationship": "Designed pad patch within Low foundations and shadow pads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-hushed-machinery",
+      "name": "Hushed Machinery",
+      "role": "pad",
+      "family": "shadow",
+      "familyLabel": "Low foundations and shadow pads",
+      "engine": "cloud",
+      "attack": 2.4,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.1,
+      "cutoff": 950,
+      "detune": 7,
+      "space": 0.45,
+      "filterDepth": 0.3,
+      "filterRate": 0.045,
+      "formants": [
+        300,
+        900,
+        1800
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          36,
+          63
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": false,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "cloud",
+        "relationship": "Designed pad patch within Low foundations and shadow pads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-low-chapel",
+      "name": "Low Chapel",
+      "role": "pad",
+      "family": "shadow",
+      "familyLabel": "Low foundations and shadow pads",
+      "engine": "organ",
+      "attack": 1.4,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.2,
+      "cutoff": 1600,
+      "detune": 7,
+      "space": 0.5,
+      "filterDepth": 0.18,
+      "filterRate": 0.07,
+      "tremolo": 0.1,
+      "tremoloRate": 0.3,
+      "performance": {
+        "preferredMidiRange": [
+          36,
+          63
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": false,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "organ",
+        "relationship": "Designed pad patch within Low foundations and shadow pads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-buried-bronze",
+      "name": "Buried Bronze",
+      "role": "pad",
+      "family": "shadow",
+      "familyLabel": "Low foundations and shadow pads",
+      "engine": "fm",
+      "attack": 1.7,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.6,
+      "cutoff": 800,
+      "detune": 7,
+      "space": 0.25,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "ratio": 1,
+      "index": 1.8,
+      "indexDecay": 7,
+      "indexMotion": 0.4,
+      "motionRate": 0.065,
+      "performance": {
+        "preferredMidiRange": [
+          36,
+          63
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": false,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "fm",
+        "relationship": "Designed pad patch within Low foundations and shadow pads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-deep-string-bed",
+      "name": "Deep String Bed",
+      "role": "pad",
+      "family": "shadow",
+      "familyLabel": "Low foundations and shadow pads",
+      "engine": "bow",
+      "attack": 2.6,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.2,
+      "cutoff": 1100,
+      "detune": 7,
+      "space": 0.4,
+      "filterDepth": 0.12,
+      "filterRate": 0.08,
+      "subOctave": 0.12,
+      "breath": 0.04,
+      "performance": {
+        "preferredMidiRange": [
+          36,
+          63
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": false,
+        "allowInharmonicColor": false,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "bow",
+        "relationship": "Designed pad patch within Low foundations and shadow pads; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-folded-landscape",
+      "name": "Folded Landscape",
+      "role": "pad",
+      "family": "alien",
+      "familyLabel": "Alien circuits and evolving tension",
+      "engine": "wavefold",
+      "attack": 2,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.8,
+      "cutoff": 2100,
+      "detune": 7,
+      "space": 0.48,
+      "filterDepth": 0.35,
+      "filterRate": 0.08,
+      "fold": 1.8,
+      "foldEnv": 0.7,
+      "foldDecay": 6,
+      "sub": 0.12,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "wavefold",
+        "relationship": "Designed pad patch within Alien circuits and evolving tension; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-shifting-fossil",
+      "name": "Shifting Fossil",
+      "role": "pad",
+      "family": "alien",
+      "familyLabel": "Alien circuits and evolving tension",
+      "engine": "phase-distortion",
+      "attack": 1.3,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 3.2,
+      "cutoff": 2900,
+      "detune": 7,
+      "space": 0.4,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "bend": 0.22,
+      "motion": 0.12,
+      "motionRate": 0.065,
+      "sub": 0.15,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "phase-distortion",
+        "relationship": "Designed pad patch within Alien circuits and evolving tension; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-ring-nebula",
+      "name": "Ring Nebula",
+      "role": "pad",
+      "family": "alien",
+      "familyLabel": "Alien circuits and evolving tension",
+      "engine": "ring",
+      "attack": 2.7,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.1,
+      "cutoff": 3700,
+      "detune": 13,
+      "space": 0.58,
+      "filterDepth": 0.4,
+      "filterRate": 0.045,
+      "ratio": 0.5,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "ring",
+        "relationship": "Designed pad patch within Alien circuits and evolving tension; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-cloud-of-teeth",
+      "name": "Cloud of Teeth",
+      "role": "pad",
+      "family": "alien",
+      "familyLabel": "Alien circuits and evolving tension",
+      "engine": "cloud",
+      "attack": 1,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 2.7,
+      "cutoff": 2400,
+      "detune": 21,
+      "space": 0.43,
+      "filterDepth": 0.5,
+      "filterRate": 0.12,
+      "formants": [
+        800,
+        1500,
+        2700
+      ],
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "cloud",
+        "relationship": "Designed pad patch within Alien circuits and evolving tension; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-silent-geometry",
+      "name": "Silent Geometry",
+      "role": "pad",
+      "family": "alien",
+      "familyLabel": "Alien circuits and evolving tension",
+      "engine": "phase-distortion",
+      "attack": 2.5,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4,
+      "cutoff": 1400,
+      "detune": 7,
+      "space": 0.55,
+      "filterDepth": 0.22,
+      "filterRate": 0.08,
+      "bend": 0.4,
+      "motion": 0.04,
+      "motionRate": 0.13,
+      "sub": 0.08,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "phase-distortion",
+        "relationship": "Designed pad patch within Alien circuits and evolving tension; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    },
+    {
+      "id": "b04-extinction-bloom",
+      "name": "Extinction Bloom",
+      "role": "pad",
+      "family": "alien",
+      "familyLabel": "Alien circuits and evolving tension",
+      "engine": "wavefold",
+      "attack": 2.8,
+      "decay": 1.5,
+      "sustain": 0.82,
+      "release": 4.2,
+      "cutoff": 1700,
+      "detune": 7,
+      "space": 0.6,
+      "filterDepth": 0.28,
+      "filterRate": 0.09,
+      "fold": 3.1,
+      "foldEnv": 1.2,
+      "foldDecay": 8,
+      "sub": 0.2,
+      "performance": {
+        "preferredMidiRange": [
+          43,
+          79
+        ],
+        "maximumChordNotes": 3,
+        "suggestedPolyphony": 6,
+        "foreground": "background or foundation; yield to melodic solo",
+        "phraseStyle": "sustained sparse voicing",
+        "minimumHeldSeconds": 4,
+        "preferredSectionBars": 8,
+        "avoidBusyRetriggering": true,
+        "reserveBassRegister": true,
+        "allowInharmonicColor": true,
+        "profileStatus": "metadata for future composer integration"
+      },
+      "derivation": {
+        "baseArchitecture": "wavefold",
+        "relationship": "Designed pad patch within Alien circuits and evolving tension; not an independent engine"
+      },
+      "listeningStatus": "candidate",
+      "integrationStatus": "offline audition only"
+    }
+  ]
+}

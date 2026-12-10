@@ -1,0 +1,5 @@
+<?xml version = "1.0" encoding = "UTF-8" ?>
+<defaults version="1">
+  <default key="defaultSkin" value="NightClaw.surge-skin\" type="1"/>
+  <default key="defaultSkinRootType" value="1" type="2"/>
+</defaults>

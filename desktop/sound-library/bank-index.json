@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "totalDefined": 232,
+  "target": 384,
+  "remaining": 152,
+  "applicationStatus": "offline audition definitions; not integrated",
+  "batches": [
+    {
+      "batch": 1,
+      "count": 28,
+      "file": "batches/batch01.json",
+      "dspRevision": 2
+    },
+    {
+      "batch": 2,
+      "count": 48,
+      "file": "batches/batch02.json",
+      "dspRevision": 2
+    },
+    {
+      "batch": 3,
+      "count": 48,
+      "file": "batches/batch03.json",
+      "dspRevision": 3
+    },
+    {
+      "batch": 4,
+      "count": 60,
+      "file": "batches/batch04.json",
+      "dspRevision": 4
+    },
+    {
+      "batch": 5,
+      "count": 48,
+      "file": "batches/batch05.json",
+      "dspRevision": 5
+    }
+  ]
+}

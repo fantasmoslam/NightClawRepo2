@@ -1,0 +1,39 @@
+# Fixtures for test_phrasec.py: one family per part that keeps every rule. Not part of the bank.
+family lead.statement.ridge-01
+  part     lead
+  job      statement
+  mood     grand searching
+  tempo    any
+  answers  opening statement
+  idea        0/8 2/4 4/4 5/8. 4/8
+  answer      4/4 2/4 1/8 0/16
+  restrained  0/8 2/8 4/16
+  intense     0/4 2/2 4/2 7/8> 5/4 4/4 2/8
+
+family bass.statement.walk-01
+  part     bass
+  job      statement
+  mood     dark
+  tempo    mid fast
+  idea        0/4 0/2. 4/2 -3/4 -1/2 -3/2
+  answer      0/4 -3/4 -1/4 0/4
+  restrained  0/8 -3/8
+  intense     0/2 0/2 4/2 7/2 4/2 2/2 -1/2 0/2
+
+family accomp.continuation.fan-01
+  part     accomp
+  job      continuation
+  mood     still
+  idea        0/2 4/2 7/2 9/2 7/2 4/2 2/4
+  answer      0/2 4/2 2/2 0/2 4/8
+  restrained  0/4 4/4 2/8
+  intense     0/2 4/2 7/2 9/2 11/2 9/2 7/2 4/2 2/4
+
+family drums.statement.march-01
+  part     drums
+  job      statement
+  mood     tense grand
+  idea        B/4 g/4 g/2 g/2 B/4
+  answer      B/8 g/4 g/4
+  restrained  B/8 g/8
+  intense     B/2> g/2 g/2 g/2 h/2 g/2 B/2 B/2

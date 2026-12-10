@@ -1,0 +1,69 @@
+# the manual's screenshots (BERLIN): Stratosfear playing (straight in: both sequences from the first bar), each page,
+# the Move pages, PERFORM, hold, the effects grid, the launch screen; build/host/amb_host tests/listen/docshots.amb docs/img
+wait 300
+turn PRESET 4
+wait 20000
+shot screen-main.png
+tap HOME
+wait 400
+shot screen-key.png
+tap ENV
+wait 400
+shot screen-drone.png
+tap ARP
+wait 400
+shot screen-sequence.png
+tap ARP
+wait 400
+shot screen-seqsound.png
+tap ARP
+wait 400
+shot screen-repeats.png
+tap ARP
+wait 400
+shot screen-seqmove.png
+tap LFO
+wait 400
+shot screen-lead.png
+tap LFO
+wait 400
+tap LFO
+wait 400
+shot screen-leadmove.png
+tap SEQ
+wait 400
+shot screen-seq2.png
+tap SAVE
+wait 400
+shot screen-atmos.png
+tap FX
+wait 400
+shot screen-space.png
+tap GLO
+wait 400
+tap GLO
+wait 400
+shot screen-arc.png
+tap HOME
+wait 400
+tap SEL
+wait 1500
+shot screen-perform.png
+tap SEL
+wait 400
+tap REC
+wait 3000
+shot screen-hold.png
+tap REC
+wait 400
+press REC
+wait 400
+key w12 down
+wait 300
+shot screen-grid.png
+key w12 up
+release REC
+wait 300
+# the launch screen (its last frame)
+splash 25
+shot screen-launch.png

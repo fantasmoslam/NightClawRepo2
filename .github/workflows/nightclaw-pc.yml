@@ -1,0 +1,276 @@
+name: NightClaw PC
+on:
+  push:
+    branches: [nightclaw-pc]
+  workflow_dispatch:
+    inputs:
+      screenshots_in_log:
+        description: Also print the page screenshots into the job log (base64), for reviewers who cannot download artifacts
+        type: boolean
+        default: false
+      soak:
+        description: Also run the two-hour render (a long stability check, for a big merge)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Windows cross compiler
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends gcc-mingw-w64-x86-64-posix
+      - name: Build native engine
+        run: sh desktop/build-engine.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nightclaw-engine
+          retention-days: 1   # (25 November 2026: the account's artifact storage filled; only this run's windows job needs it)
+          path: |
+            build/nightclaw-pc/nightclaw-engine.dll
+            build/nightclaw-pc/nightclaw-throat.dll
+            build/nightclaw-pc/qa/
+  # the sound and music checks: on every run, beside the Windows build (they don't hold it up)
+  host-tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: The scenes' own phrase families, packed as the engine builds them in (every family checked against the bank's rules; about 90 s)
+        run: |
+          mkdir -p build/host
+          python3 desktop/phrases/phrasec.py pack --out build/phrases.bin
+      - name: Host checks (expression at rest matches the approved Lead; firmware and desktop golden renders)
+        run: |
+          mkdir -p build/host
+          gcc -O2 -ffp-contract=off -std=c99 -w -DEN_HOST -DEN_DESKTOP -c firmware/src/pt/pt.c -o build/host/ptd.o
+          gcc -O2 -std=c99 -w -c desktop/saurus/sd_decode.c -o build/host/sd_decode.o   # (the SAURUS designer's decoders, dr_wav/dr_mp3/dr_flac as released: linked by every test of the PC engine)
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wextra -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_expression desktop/test_expression.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/test_expression
+          gcc -O2 -ffp-contract=off -std=c99 -w -DEN_HOST -c firmware/src/pt/pt.c -o build/host/pt.o
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wextra -Werror -DEN_HOST -Ifirmware/src/dsp -o build/host/golden tests/host/golden_test.c firmware/src/dsp/amb.c build/host/pt.o -lm
+          build/host/golden tests/host/golden.txt
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wextra -Werror -Wno-unused-function -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/golden_desktop tests/host/golden_test.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/golden_desktop tests/host/golden_desktop.txt   # (the desktop's forty-two scenes, the ten with palettes and the twelve western too)
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wno-unused-function -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_midi_out desktop/test_midi_out.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/test_midi_out   # (every scene's notes out on MIDI, each let go; STAMPEDE's held Sequence 2 notes too)
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wextra -Wno-unused-function -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_scales desktop/test_scales.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/test_scales   # (harmonic minor and Phrygian dominant: pools, chords, the walk in every mode, notes in the scale)
+      - name: Modelled instruments (every list, in tune, every control; the whole-instrument levels and let-go)
+        run: |
+          gcc -O2 -ffp-contract=off -std=gnu99 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-format-truncation -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_models desktop/test_models.c desktop/pc_engine.c desktop/pb_data.c desktop/vst_host.c firmware/src/dsp/amb.c build/host/ptd.o desktop/saurus/sd_dsp.c desktop/saurus/sd_throat.c build/host/sd_decode.o -ldl -lm
+          build/host/test_models
+          gcc -DEN_LEGACY_TEST_BANK -O2 -ffp-contract=off -std=c99 -w -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/twr_voice_desktop tests/host/twr_voice_test.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/twr_voice_desktop 3
+      - name: Creature calls and SAURUS controls (all the creatures sound; the cast's answers, the Lead's gaps, distance, stops; the dinosaur voices' controls)
+        run: |
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wno-unused-function -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/wild_desktop tests/host/wild_test.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/wild_desktop
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wextra -Wno-unused-function -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_calls desktop/test_calls.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/test_calls
+          gcc -O2 -ffp-contract=off -std=gnu99 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-format-truncation -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_saurus desktop/test_saurus.c desktop/pc_engine.c desktop/pb_data.c desktop/vst_host.c firmware/src/dsp/amb.c build/host/ptd.o desktop/saurus/sd_dsp.c desktop/saurus/sd_throat.c build/host/sd_decode.o -ldl -lm
+          build/host/test_saurus   # (SAURUS's controls on the dinosaur voices and the creature calls: every control, the LFO's timing, live, others untouched, the cast's slots, scenes, v9)
+      - name: SAURUS creature designer (the importer, layers, call shape and render on generated signals; designed creatures in the scenes; no audio in git)
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg)   # (makes the test's own FLAC and MP3 files)
+          gcc -O2 -ffp-contract=off -std=c99 -w -DEN_HOST -DEN_DESKTOP -shared -fPIC -fvisibility=hidden -o build/host/libthroat.so desktop/saurus/throat_module.c firmware/src/pt/pt.c -lm
+          gcc -O2 -std=c99 -Wall -Wextra -DEN_DESKTOP -o build/host/test_designer desktop/test_designer.c desktop/saurus/sd_dsp.c desktop/saurus/sd_throat.c build/host/sd_decode.o build/host/ptd.o -ldl -lm
+          build/host/test_designer "$RUNNER_TEMP/designer" build/host/libthroat.so
+          gcc -O2 -ffp-contract=off -std=gnu99 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-format-truncation -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_designer_play desktop/test_designer_play.c desktop/pc_engine.c desktop/pb_data.c desktop/vst_host.c firmware/src/dsp/amb.c build/host/ptd.o desktop/saurus/sd_dsp.c desktop/saurus/sd_throat.c build/host/sd_decode.o -ldl -lm
+          build/host/test_designer_play   # (whole takes at their own pitch, never the same twice, the calls' controls, one at a time, saved by name, Audition)
+      - name: VST3 plugins on the melodic tracks (the host with a test instrument; a slot through the whole Lead; every track on its own; projects keep them)
+        run: |
+          mkdir -p "build/host/plug/NightClaw Test Synth.vst3/Contents/x86_64-linux"
+          gcc -std=gnu99 -O2 -Wall -Wextra -shared -fPIC -fvisibility=hidden -Idesktop/vst3 -o "build/host/plug/NightClaw Test Synth.vst3/Contents/x86_64-linux/NightClaw Test Synth.so" desktop/vst3/test_synth.c -lm
+          gcc -O2 -ffp-contract=off -std=gnu99 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-format-truncation -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -Idesktop -o build/host/test_plugins desktop/test_plugins.c desktop/pc_engine.c desktop/pb_data.c desktop/vst_host.c firmware/src/dsp/amb.c build/host/ptd.o desktop/saurus/sd_dsp.c desktop/saurus/sd_throat.c build/host/sd_decode.o -ldl -lm
+          build/host/test_plugins "build/host/plug/NightClaw Test Synth.vst3"
+      - name: The Skins' PC beats (all 24 play, the trip-hop six swung, the rest straight; scenes and projects keep them)
+        run: |
+          gcc -O2 -ffp-contract=off -std=gnu99 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-format-truncation -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -Idesktop -o build/host/test_beats desktop/test_beats.c desktop/pc_engine.c desktop/pb_data.c desktop/vst_host.c firmware/src/dsp/amb.c build/host/ptd.o desktop/saurus/sd_dsp.c desktop/saurus/sd_throat.c build/host/sd_decode.o -ldl -lm
+          build/host/test_beats
+      - name: Phrase bank (the format's checker and compiler; the bank keeps every rule; the instrument profiles current)
+        run: |
+          python3 desktop/phrases/tests/test_phrasec.py
+          python3 desktop/phrases/tests/test_pack.py   # (the packed bank reads back as written; a bad one refused)
+          python3 desktop/phrases/tests/test_pent.py   # (the engine's five-note reading is the checker's, note for note)
+          python3 desktop/phrases/western/prints.py check desktop/phrases/bank desktop/phrases/western/prints.txt   # (the western families: no run of seven notes from the recordings' leads)
+          python3 desktop/phrases/western/prints.py check desktop/phrases/gen desktop/phrases/western/prints.txt   # (and the western scenes' own families)
+          gcc -O2 -std=c99 -Wall -Wno-unused-function -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_profiles desktop/phrases/tests/test_profiles.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/test_profiles
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wno-unused-function -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_bank desktop/phrases/tests/test_bank.c desktop/pb_data.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/test_bank   # (the bank wired into the Lead: its share, its families, its forms as taken)
+          build/host/test_bank pools   # (and with the scenes' own families loaded, as the app has them)
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wno-unused-function -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_parts desktop/phrases/tests/test_parts.c desktop/pb_data.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/test_parts   # (the bass's, accompaniment's and drums' banks, and the answers between parts)
+          build/host/test_parts pools
+          sh desktop/phrases/profiles.sh --out build/profiles
+          cmp build/profiles/phrase_profiles.h firmware/src/dsp/phrase_profiles.h   # (measured again: a voice changed means profiles.sh again)
+          cmp build/profiles/profiles.md desktop/phrases/profiles.md
+          if ls desktop/phrases/bank/*.txt >/dev/null 2>&1; then
+            python3 desktop/phrases/phrasec.py build --out build/phrase_bank.h
+            cmp build/phrase_bank.h firmware/src/dsp/phrase_bank.h   # (the engine's table is the bank as written)
+          fi
+  # Surge XT, NightClaw PC's engine, built for Windows from a pinned commit (kept between runs by that commit) and laid
+  # out as Surge's portable folder beside the app: Surge\Surge XT.vst3, Surge\SurgeXTData (its patches, wavetables,
+  # skins: NightClaw's added, from Surge Dark) and Surge\SurgeXTUserData (NightClaw's skin as its default)
+  surge:
+    runs-on: windows-2022
+    env:
+      SURGE_COMMIT: 78f07b152a9ff55d9357ed0b1f3053bf5c123254
+    steps:
+      - uses: actions/checkout@v4
+      - name: Surge XT built before (by its commit)
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: surge-build
+          key: surge-xt-win-x64-${{ env.SURGE_COMMIT }}-v1
+      - name: Build Surge XT (its VST3, Release)
+        if: steps.cache.outputs.cache-hit != 'true'
+        shell: pwsh
+        run: |
+          git clone https://github.com/surge-synthesizer/surge.git surge-src
+          if ($LASTEXITCODE) { throw "Surge clone failed" }
+          git -C surge-src checkout $env:SURGE_COMMIT
+          git -C surge-src submodule update --init --recursive
+          if ($LASTEXITCODE) { throw "Surge checkout failed" }
+          cmake -S surge-src -B surge-src/build -A x64 -DCMAKE_BUILD_TYPE=Release
+          if ($LASTEXITCODE) { throw "Surge configure failed" }
+          cmake --build surge-src/build --config Release --target surge-xt_VST3 --parallel 4
+          if ($LASTEXITCODE) { throw "Surge build failed" }
+          New-Item -ItemType Directory -Force surge-build | Out-Null
+          Copy-Item -Recurse "surge-src/build/surge_xt_products/Surge XT.vst3" "surge-build/Surge XT.vst3"
+          Copy-Item -Recurse surge-src/resources/data surge-build/SurgeXTData
+      - name: Surge for NightClaw (its data beside it, NightClaw's skin its default)
+        shell: pwsh
+        run: |
+          $o = "build/surge/Surge"
+          New-Item -ItemType Directory -Force $o, "$o/SurgeXTUserData" | Out-Null
+          Copy-Item -Recurse "surge-build/Surge XT.vst3" "$o/Surge XT.vst3"
+          Copy-Item -Recurse surge-build/SurgeXTData "$o/SurgeXTData"
+          python desktop/surge/nightclaw_skin.py "$o/SurgeXTData/skins/dark-mode.surge-skin" "$o/SurgeXTData/skins"
+          if ($LASTEXITCODE) { throw "NightClaw skin failed" }
+          Copy-Item desktop/surge/SurgeXTUserDefaults.xml "$o/SurgeXTUserData/"
+          New-Item -ItemType Directory -Force "$o/SurgeXTUserData/Patches" | Out-Null
+          Copy-Item -Recurse desktop/surge/Dylan "$o/SurgeXTUserData/Patches/Dylan"   # (Dylan's 15 presets, all CC0: the User category)
+          if (-not (Test-Path "$o/Surge XT.vst3/Contents/x86_64-win/Surge XT.vst3")) { throw "No Surge XT module" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: surge-xt-windows
+          retention-days: 1   # (25 November 2026: the account's artifact storage filled; only this run's windows job needs it; Surge's build is cached by commit)
+          path: build/surge/
+  # Surge XT Effects (step 3, 21 November 2026): Surge's effects as a plugin of their own, from the same commit, the
+  # shared space's four buses (desktop/pc_space.c); a job of its own beside Surge's, cached the same way, laid in the
+  # same Surge folder (it finds SurgeXTData there)
+  surge-fx:
+    runs-on: windows-2022
+    env:
+      SURGE_COMMIT: 78f07b152a9ff55d9357ed0b1f3053bf5c123254
+    steps:
+      - name: Surge XT Effects built before (by its commit)
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: surge-fx-build
+          key: surge-xt-effects-win-x64-${{ env.SURGE_COMMIT }}-v1
+      - name: Build Surge XT Effects (its VST3, Release)
+        if: steps.cache.outputs.cache-hit != 'true'
+        shell: pwsh
+        run: |
+          git clone https://github.com/surge-synthesizer/surge.git surge-src
+          if ($LASTEXITCODE) { throw "Surge clone failed" }
+          git -C surge-src checkout $env:SURGE_COMMIT
+          git -C surge-src submodule update --init --recursive
+          if ($LASTEXITCODE) { throw "Surge checkout failed" }
+          cmake -S surge-src -B surge-src/build -A x64 -DCMAKE_BUILD_TYPE=Release
+          if ($LASTEXITCODE) { throw "Surge configure failed" }
+          cmake --build surge-src/build --config Release --target surge-fx_VST3 --parallel 4
+          if ($LASTEXITCODE) { throw "Surge XT Effects build failed" }
+          New-Item -ItemType Directory -Force surge-fx-build | Out-Null
+          Copy-Item -Recurse "surge-src/build/surge_xt_products/Surge XT Effects.vst3" "surge-fx-build/Surge XT Effects.vst3"
+      - name: Surge XT Effects for NightClaw (beside Surge XT)
+        shell: pwsh
+        run: |
+          $o = "build/surge-fx/Surge"
+          New-Item -ItemType Directory -Force $o | Out-Null
+          Copy-Item -Recurse "surge-fx-build/Surge XT Effects.vst3" "$o/Surge XT Effects.vst3"
+          if (-not (Test-Path "$o/Surge XT Effects.vst3/Contents/x86_64-win/Surge XT Effects.vst3")) { throw "No Surge XT Effects module" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: surge-xt-effects-windows
+          retention-days: 1   # (25 November 2026: the account's artifact storage filled; only this run's windows job needs it)
+          path: build/surge-fx/
+  windows:
+    needs: [engine, surge, surge-fx]
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: nightclaw-engine
+          path: build/nightclaw-pc
+      - uses: actions/download-artifact@v4
+        with:
+          name: surge-xt-windows
+          path: build/nightclaw-pc
+      - uses: actions/download-artifact@v4
+        with:
+          name: surge-xt-effects-windows
+          path: build/nightclaw-pc
+      - name: Build Windows interface
+        shell: pwsh
+        run: |
+          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /codepage:65001 /target:winexe /platform:x64 /optimize+ /out:build\nightclaw-pc\NightClaw.exe /win32manifest:desktop\app.manifest /reference:System.Windows.Forms.dll /reference:System.Drawing.dll desktop\Native.cs desktop\NightClaw.cs desktop\Tools.cs desktop\MidiInput.cs desktop\MidiRouter.cs desktop\MidiPanel.cs desktop\MidiCatalog.cs desktop\MidiDestinations.cs desktop\MidimixSurface.cs desktop\MidiMapper.cs desktop\MappingTests.cs desktop\MidiTests.cs desktop\Tests.cs desktop\Theme.cs desktop\Help.cs desktop\UiTests.cs desktop\Saurus.cs desktop\Designs.cs desktop\Designer.cs desktop\Plugins.cs desktop\Surge.cs /resource:assets\fonts\Clayborn.ttf,NightClaw.Clayborn.ttf
+          if ($LASTEXITCODE) { throw "C# build failed" }
+          Copy-Item desktop/NightClaw.exe.config build/nightclaw-pc/
+          (Get-FileHash build/nightclaw-pc/nightclaw-engine.dll -Algorithm SHA256).Hash | Set-Content build/nightclaw-pc/ENGINE-SHA256.txt
+      - name: Native Windows tests
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath build/nightclaw-pc/NightClaw.exe -ArgumentList @("--self-test", "$env:RUNNER_TEMP\nightclaw-qa") -WindowStyle Hidden -Wait -PassThru
+          Get-Content "$env:RUNNER_TEMP\nightclaw-qa\self-test.log"
+          if ($p.ExitCode) { throw "Native tests failed" }
+      - name: UI layout, help and control behavior
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath build/nightclaw-pc/NightClaw.exe -ArgumentList @("--ui-test", "$env:RUNNER_TEMP/nightclaw-ui") -WindowStyle Hidden -Wait -PassThru
+          Get-Content "$env:RUNNER_TEMP/nightclaw-ui/ui-checks.log"
+          if ($p.ExitCode) { throw "UI checks failed" }
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -STA -File desktop/test_ui.ps1 -BuildDirectory build/nightclaw-pc -OfflineAudio
+          if ($LASTEXITCODE) { throw "Live UI regression checks failed" }
+      - name: Capture every page at minimum size
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force build/nightclaw-pc/interface-preview | Out-Null
+          $p = Start-Process -FilePath build/nightclaw-pc/NightClaw.exe -ArgumentList @("--smoke", "build/nightclaw-pc/interface-preview/instrument.png", "1008", "729") -WindowStyle Hidden -Wait -PassThru
+          if ($p.ExitCode) { throw "UI screenshots failed" }
+      - name: Screenshots in the log
+        if: ${{ inputs.screenshots_in_log }}
+        shell: pwsh
+        run: |
+          foreach ($f in Get-ChildItem build/nightclaw-pc/interface-preview/*.png) {
+            $b = [Convert]::ToBase64String([IO.File]::ReadAllBytes($f.FullName))
+            'SHOT-BEGIN ' + $f.Name
+            for ($i = 0; $i -lt $b.Length; $i += 4000) { 'SHOT-DATA ' + $b.Substring($i, [Math]::Min(4000, $b.Length - $i)) }
+            'SHOT-END ' + $f.Name
+          }
+      - name: Long render (two hours of audio through the app's engine calls)
+        if: ${{ inputs.soak }}
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath build/nightclaw-pc/NightClaw.exe -ArgumentList @("--soak", "$env:RUNNER_TEMP\nightclaw-soak", "120") -WindowStyle Hidden -Wait -PassThru
+          Get-Content "$env:RUNNER_TEMP\nightclaw-soak\soak.log"
+          if ($p.ExitCode) { throw "Long render failed" }
+      - name: Package development build
+        shell: pwsh
+        run: |
+          Copy-Item assets/fonts/Clayborn-LICENSE.txt build/nightclaw-pc/Clayborn-LICENSE.txt
+          Copy-Item desktop/README.md build/nightclaw-pc/README.md
+          Copy-Item LICENSE build/nightclaw-pc/LICENSE.txt
+          Copy-Item tools/research/taiko-bank-05/ATTRIBUTION.md build/nightclaw-pc/TAIKO-ATTRIBUTION.md
+          "Source: https://github.com/$env:GITHUB_REPOSITORY/tree/$env:GITHUB_SHA" | Set-Content build/nightclaw-pc/SOURCE.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NightClaw-PC-Windows-x64
+          retention-days: 14   # (25 November 2026: the account's artifact storage filled; the build to try: two weeks)
+          path: build/nightclaw-pc/

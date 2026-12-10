@@ -1,0 +1,185 @@
+# The Lead's slow Phrygian families: dark and tense, the half-step over the root leaned on and let go. Seven-note
+# scenes only. Original, written for NightClaw. The format: ../FORMAT.md. Articulation first written by
+# ../articulate.py, then checked.
+
+# ---------------------------------------------------------------- opening
+
+family lead.opening.crypt-light-01
+  scales   7
+  part     lead
+  job      opening
+  mood     dark
+  tempo    slow
+  answers  statement
+  idea        0/12 -1/4 0/12^ 2/4
+  answer      0/12 -1/4 0/8^ -3/8
+  restrained  0/12 -1/4 2/16
+  intense     0/12 -1/4 0/8^ 2/8, 4/8 5/8 4/16
+
+family lead.opening.ash-moon-01
+  scales   7
+  part     lead
+  job      opening
+  mood     tense dark
+  tempo    slow mid
+  answers  statement continuation
+  idea        4/8 5/4~ 4/4~ 3/4~ 2/4~ 1/4~ 2/4
+  answer      4/8 5/4~ 4/4~ 3/4~ 2/4~ 1/4~ 0/4
+  restrained  4/8 5/4~ 4/4 2/16
+  intense     4/8 5/4~ 4/4~ 3/4~ 2/4~ 1/4~ 2/4, 4/4~ 5/4 7/8>^
+
+# ---------------------------------------------------------------- statement
+
+family lead.statement.funeral-step-01
+  scales   7
+  part     lead
+  job      statement
+  mood     dark
+  tempo    slow
+  answers  opening
+  idea        0/8 0/4~ 1/4 0/8 4/8
+  answer      0/8 0/4~ 1/4 0/8 -3/8
+  restrained  0/12 1/4 0/8 4/8
+  intense     0/8 0/4~ 1/4 0/8 4/4~ 3/4, 4/8^ 7/8
+
+family lead.statement.serpent-coil-01
+  scales   7
+  part     lead
+  job      statement
+  mood     tense
+  tempo    slow
+  answers  opening
+  idea        2/6~ 1/2 2/8 3/4~ 2/4 4/8
+  answer      2/6~ 1/2 2/8 1/4 0/12
+  restrained  2/8 3/8 2/16
+  intense     2/6~ 1/2 2/8 3/4~ 4/4~ 5/4~ 4/4, 7/8> 6/4 4/4
+
+# ---------------------------------------------------------------- suspension
+
+family lead.suspension.tomb-air-01
+  scales   7
+  part     lead
+  job      suspension
+  mood     dark
+  tempo    slow
+  answers  statement
+  idea        4/24 3/4~ 2/4
+  answer      4/24 3/4~ 2/4, 0/16
+  restrained  4/28 2/4
+  intense     4/16 5/8^ 4/8, 3/8 2/8 4/16
+
+family lead.suspension.dread-hold-01
+  scales   7
+  part     lead
+  job      suspension
+  mood     tense dark
+  tempo    slow mid
+  answers  statement
+  idea        -3/12 -2/4 -3/8 -2/4~ -3/4
+  answer      -3/12 -2/4 -3/8 -1/4~ 0/4
+  restrained  -3/16 -2/4 -3/12
+  intense     -3/12 -2/4 -3/8 -2/4~ -3/4, 2/8> 1/8 0/16
+
+# ---------------------------------------------------------------- continuation
+
+family lead.continuation.dirge-walk-01
+  scales   7
+  part     lead
+  job      continuation
+  mood     dark
+  tempo    slow
+  answers  statement
+  idea        0/4~ 1/4~ 0/4~ -1/4 0/8^ 2/8
+  answer      0/4~ 1/4~ 0/4~ -1/4~ 0/4 -3/12
+  restrained  0/4~ 1/4 0/8 2/16^
+  intense     0/4~ 1/4~ 0/4~ -1/4 0/8^ 2/4 4/4, 5/8 4/8
+
+family lead.continuation.blood-moon-01
+  scales   7
+  part     lead
+  job      continuation
+  mood     tense dark
+  tempo    slow mid
+  answers  statement suspension
+  idea        4/6~ 5/2 7/8^ 5/4~ 4/2 2/6
+  answer      4/6~ 5/2 7/8^ 5/4~ 4/4 0/8
+  restrained  4/8 7/8 5/4 4/12
+  intense     4/6~ 5/2 7/8^ 8/4>~ 7/4 5/4~ 4/4, 2/8 4/8
+
+# ---------------------------------------------------------------- transition
+
+family lead.transition.sunken-stair-01
+  scales   7
+  part     lead
+  job      transition
+  mood     dark
+  tempo    slow
+  answers  continuation
+  idea        7/8 6/4~ 5/4 4/12 2/4
+  answer      7/8 6/4~ 5/4 4/8 0/8
+  restrained  7/12 5/4 4/16
+  intense     7/8 6/4~ 5/4 4/8 2/8, 4/8^ 5/8 4/16
+
+family lead.transition.cave-mouth-01
+  scales   7
+  part     lead
+  job      transition
+  mood     tense
+  tempo    slow mid
+  answers  continuation
+  idea        -1/4 0/12 1/4~ 0/4 2/8
+  answer      -1/4 0/12 1/4 0/12
+  restrained  -1/4 0/12 2/16
+  intense     -1/4 0/12 1/4~ 0/4 2/8, 4/8> 3/4 4/12
+
+# ---------------------------------------------------------------- arrival
+
+family lead.arrival.stone-throne-01
+  scales   7
+  part     lead
+  job      arrival
+  mood     dark
+  tempo    slow
+  answers  continuation
+  idea        2/8 4/8^ 3/4~ 2/2 0/10
+  answer      2/8 4/8^ 3/4~ 2/4 -3/8
+  restrained  2/8 4/4 0/20
+  intense     2/8 4/8^ 5/4~ 4/4 7/8, 6/4 4/4 0/16
+
+family lead.arrival.dark-landing-01
+  scales   7
+  part     lead
+  job      arrival
+  mood     tense dark
+  tempo    slow mid
+  answers  continuation
+  idea        1/6~ 0/2 2/4~ 1/4 0/16
+  answer      1/6~ 0/2 2/4~ 1/4~ 0/4 -3/12
+  restrained  1/6 0/10 2/16^
+  intense     1/6~ 0/2 2/4~ 1/4~ 2/4 4/4, 5/4>~ 4/4 0/16
+
+# ---------------------------------------------------------------- withdrawal
+
+family lead.withdrawal.long-grave-01
+  scales   7
+  part     lead
+  job      withdrawal
+  mood     dark
+  tempo    slow
+  answers  arrival
+  idea        4/12 3/4 2/8 1/4~ 0/4
+  answer      4/12 3/4 2/8 1/4 -3/4
+  restrained  4/12 3/4 0/16
+  intense     4/12 5/4 4/8 3/4~ 2/4, 1/8 0/8
+
+family lead.withdrawal.cold-ashes-01
+  scales   7
+  part     lead
+  job      withdrawal
+  mood     tense dark
+  tempo    slow mid
+  answers  arrival
+  idea        0/4~ -1/4~ -2/4~ -3/4~ -2/4 -3/12
+  answer      0/4~ -1/4~ -2/4~ -3/4 -1/4 0/12^
+  restrained  0/8 -2/8 -3/16
+  intense     0/4~ 1/4>~ 0/4~ -1/4~ -2/4~ -3/4, -2/4 -3/12

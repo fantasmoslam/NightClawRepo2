@@ -1,0 +1,12 @@
+{
+  "patches": 48,
+  "cumulative": 232,
+  "target": 384,
+  "remaining": 152,
+  "previewSeconds": 288,
+  "sourcePcmFiniteUnclipped": true,
+  "registerEdgeRenders": 96,
+  "independentDecoder": "minimp3",
+  "humanListening": "pending",
+  "applicationIntegration": "not included"
+}

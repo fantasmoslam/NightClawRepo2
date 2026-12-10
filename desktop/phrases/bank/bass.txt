@@ -1,0 +1,517 @@
+# The bass's families (Sequence 2): eighth-note phrases in the bass register, played in place of the loop for
+# a bar or two, then the loop again. Original, written for NightClaw. The format: ../FORMAT.md.
+
+# ---------------------------------------------------------------- opening
+
+family bass.opening.low-ground-01
+  part     bass
+  job      opening
+  mood     still dark
+  tempo    any
+  idea        0/8 -3/8 0/4 -3/4 -5/8
+  answer      0/8 -3/8 0/4 -3/4 0/8
+  restrained  0/24 -3/8
+  intense     0/4 0/4 -3/4 0/4 -3/4 -1/4 -3/4 -5/4
+
+family bass.opening.rising-floor-01
+  part     bass
+  job      opening
+  mood     searching grand
+  tempo    mid fast
+  idea        0/4 0/4 4/4 7/4 4/8 2/8
+  answer      0/4 0/4 4/4 7/4 4/8 0/8
+  restrained  0/8 4/8 2/16
+  intense     0/2 0/2 0/4 4/4 7/4 9/4 7/4 4/4 2/8
+
+family bass.opening.first-light-01
+  part     bass
+  job      opening
+  mood     still searching
+  tempo    slow mid
+  idea        -3/8 0/8 2/16
+  answer      -3/8 2/8 0/16
+  restrained  -3/16 2/16
+  intense     -3/4 -3/4 0/4 2/4 4/8 2/8
+
+family bass.opening.dark-step-01
+  scales   7
+  part     bass
+  job      opening
+  mood     dark tense
+  tempo    slow mid
+  idea        0/6 1/2 0/8 -3/8 -2/4 -3/4
+  answer      0/6 1/2 0/8 -1/4 -3/4 0/8
+  restrained  0/8 1/8 0/16
+  intense     0/4 0/2 1/2 0/4 0/4 -3/4 -2/2 -3/2 -2/4 -3/4
+
+family bass.opening.gallop-start-01
+  part     bass
+  job      opening
+  mood     wild grand
+  tempo    fast
+  idea        0/2 0/2 0/4 0/2 0/2 4/4 2/16
+  answer      0/2 0/2 0/4 0/2 0/2 4/4 0/16
+  restrained  0/4 0/4 4/8 2/16
+  intense     0/2 0/2 0/4 0/2 0/2 4/4 7/2 7/2 7/4 4/4 2/4
+
+family bass.opening.slow-tide-01
+  part     bass
+  job      opening
+  mood     still
+  tempo    slow
+  idea        0/16 2/8 4/8
+  answer      0/16 2/8 0/8
+  restrained  0/16 4/16
+  intense     0/8 0/8 2/8 4/4 7/4
+
+# ---------------------------------------------------------------- statement
+
+family bass.statement.root-fifth-walk-01
+  part     bass
+  job      statement
+  mood     dark searching
+  tempo    any
+  idea        0/4 -3/4 0/4 2/4 4/4 2/4 0/4 2/4
+  answer      0/4 -3/4 0/4 2/4 4/4 2/4 -3/4 0/4
+  restrained  0/8 -3/8 0/8 2/8
+  intense     0/4 -3/4 0/4 2/4 4/4 7/4 4/4 2/4
+
+family bass.statement.hammer-01
+  scales   7
+  part     bass
+  job      statement
+  mood     tense dark
+  tempo    mid fast
+  idea        0/2 0/2 0/2 0/2 1/4 0/4 -3/8 -2/4 -3/4
+  answer      0/2 0/2 0/2 0/2 1/4 0/4 -3/8 -2/4 0/4
+  restrained  0/4 0/4 1/4 0/4 -3/16
+  intense     0/2 0/2 0/2 0/2 1/2 1/2 0/4 -3/4 -3/4 -2/4 -3/4
+
+family bass.statement.lope-01
+  part     bass
+  job      statement
+  mood     searching still
+  tempo    slow mid
+  idea        0/6 2/2 4/8 2/6 0/2 -3/8
+  answer      0/6 2/2 4/8 2/6 -3/2 0/8
+  restrained  0/8 4/8 2/8 -3/8
+  intense     0/6 2/2 4/4 7/4 4/6 2/2 -3/8
+
+family bass.statement.pedal-pulse-01
+  part     bass
+  job      statement
+  mood     still dark
+  tempo    any
+  idea        0/2 r/2 0/2 r/2 0/2 r/2 -3/4 0/2 r/2 0/2 r/2 2/8
+  answer      0/2 r/2 0/2 r/2 0/2 r/2 -3/4 0/2 r/2 0/2 r/2 0/8
+  restrained  0/2 r/6 0/2 r/6 -3/2 r/6 2/8
+  intense     0/2 0/2 0/2 r/2 0/2 0/2 -3/4 0/2 0/2 0/2 2/2 4/8
+
+family bass.statement.canyon-call-01
+  part     bass
+  job      statement
+  mood     grand searching
+  tempo    mid fast
+  idea        0/4 4/4 7/4 4/4 2/8 4/8
+  answer      0/4 4/4 7/4 4/4 2/8 0/8
+  restrained  0/8 7/8 4/16
+  intense     0/4 4/4 7/4 9/2 7/2 4/4 2/4 4/8
+
+family bass.statement.riverbed-01
+  part     bass
+  job      statement
+  mood     still searching
+  tempo    slow mid
+  idea        0/12 -1/2 -3/2 -5/16
+  answer      0/12 -1/2 -3/2 -7/16
+  restrained  0/16 -5/16
+  intense     0/8 2/4 0/2 -1/2 -3/4 -5/4 -3/8
+
+# ---------------------------------------------------------------- suspension
+
+family bass.suspension.hang-01
+  part     bass
+  job      suspension
+  mood     still tense
+  tempo    slow mid
+  idea        0/8 3/8 2/16
+  answer      0/8 3/8 2/8 0/8
+  restrained  0/16 3/8 2/8
+  intense     0/4 0/4 3/8 2/4 4/4 3/4 2/4
+
+family bass.suspension.low-ache-01
+  scales   7
+  part     bass
+  job      suspension
+  mood     dark tense
+  tempo    slow
+  idea        -3/12 -2/4 -3/16
+  answer      -3/8 -2/8 -3/8 0/8
+  restrained  -3/16 -2/8 -3/8
+  intense     -3/4 -3/4 -2/4 -3/4 0/4 1/4 0/8
+
+family bass.suspension.high-wait-01
+  part     bass
+  job      suspension
+  mood     searching
+  tempo    mid
+  idea        4/8 5/8 4/8 2/8
+  answer      4/8 5/8 4/8 0/8
+  restrained  4/16 5/8 4/8
+  intense     4/4 4/4 5/8 4/4 7/4 5/4 4/4
+
+family bass.suspension.held-breath-01
+  part     bass
+  job      suspension
+  mood     still
+  tempo    any
+  idea        0/4 r/4 2/4 r/4 4/16
+  answer      0/4 r/4 2/4 r/4 0/16
+  restrained  0/8 r/8 4/16
+  intense     0/4 r/4 2/4 r/4 4/8 7/8
+
+family bass.suspension.drift-down-01
+  scales   7
+  part     bass
+  job      suspension
+  mood     searching dark
+  tempo    slow mid
+  idea        2/8 1/8 0/8 -1/4 -3/4
+  answer      2/8 1/8 0/8 -1/4 0/4
+  restrained  2/8 1/8 0/16
+  intense     4/4 2/4 1/8 0/4 -1/4 -3/4 -2/2 -3/2
+
+family bass.suspension.sky-held-01
+  part     bass
+  job      suspension
+  mood     grand still
+  tempo    mid fast
+  idea        0/4 4/4 7/16 6/4 4/4
+  answer      0/4 4/4 7/16 4/4 0/4
+  restrained  0/8 7/16 4/8
+  intense     0/4 4/4 7/8 9/8 7/4 4/4
+
+# ---------------------------------------------------------------- continuation
+
+family bass.continuation.walking-on-01
+  scales   7
+  part     bass
+  job      continuation
+  mood     searching
+  tempo    mid fast
+  idea        0/4 1/4 2/4 4/4 2/4 1/4 0/4 -3/4
+  answer      0/4 1/4 2/4 4/4 2/4 1/4 0/8
+  restrained  0/8 2/8 4/8 -3/8
+  intense     0/2 1/2 2/2 4/2 7/4 4/4 2/4 1/4 0/4 -3/4
+
+family bass.continuation.rolling-01
+  part     bass
+  job      continuation
+  mood     dark searching
+  tempo    any
+  idea        0/4 -3/2 0/2 2/4 -3/4 0/4 -3/2 0/2 -5/8
+  answer      0/4 -3/2 0/2 2/4 -3/4 0/4 -3/2 0/2 -7/8
+  restrained  0/8 2/8 0/8 -5/8
+  intense     0/4 -3/2 0/2 2/4 4/4 0/4 -3/2 0/2 -5/4 -3/4
+
+family bass.continuation.slow-turn-01
+  part     bass
+  job      continuation
+  mood     still
+  tempo    slow
+  idea        0/8 2/8 4/8 2/8
+  answer      0/8 2/8 4/8 0/8
+  restrained  0/8 2/24
+  intense     0/8 2/4 4/4 7/8 4/8
+
+family bass.continuation.dark-run-01
+  scales   7
+  part     bass
+  job      continuation
+  mood     dark tense
+  tempo    mid fast
+  idea        0/2 0/2 1/2 0/2 -1/4 -3/4 -2/2 -3/2 -4/4 -3/8
+  answer      0/2 0/2 1/2 0/2 -1/4 -3/4 -2/2 -3/2 -4/4 -7/8
+  restrained  0/4 1/4 0/4 -1/4 -3/16
+  intense     0/2 0/2 1/2 0/2 -1/2 0/2 -3/4 -2/2 -3/2 -4/2 -5/2 -3/8
+
+family bass.continuation.two-step-01
+  part     bass
+  job      continuation
+  mood     still searching
+  tempo    any
+  idea        0/4 0/4 2/4 2/4 4/4 4/4 2/8
+  answer      0/4 0/4 2/4 2/4 4/4 4/4 0/8
+  restrained  0/8 2/8 4/16
+  intense     0/4 0/4 2/4 2/4 4/4 4/4 7/4 4/4
+
+family bass.continuation.high-plain-01
+  part     bass
+  job      continuation
+  mood     grand searching
+  tempo    mid fast
+  idea        7/4 4/4 0/4 4/4 7/4 9/4 4/8
+  answer      7/4 4/4 0/4 4/4 7/4 4/4 0/8
+  restrained  7/8 0/8 4/16
+  intense     7/2 7/2 4/4 0/4 4/4 7/4 9/2 11/2 9/4 4/4
+
+# ---------------------------------------------------------------- arrival
+
+family bass.arrival.home-ground-01
+  part     bass
+  job      arrival
+  mood     still grand
+  tempo    any
+  idea        4/4 2/4 1/4 2/4 0/16
+  answer      4/4 2/4 1/4 2/4 -3/16
+  restrained  4/8 2/8 0/16
+  intense     4/4 2/4 1/4 2/4 4/4 2/4 0/8
+
+family bass.arrival.landing-01
+  scales   7
+  part     bass
+  job      arrival
+  mood     dark
+  tempo    any
+  idea        -3/4 -2/4 -1/4 -2/4 -3/4 -1/4 0/8
+  answer      -3/4 -2/4 -1/4 -2/4 -3/16
+  restrained  -3/8 -1/4 0/20
+  intense     -3/4 -2/4 -1/4 -2/4 -3/4 -1/2 0/2 1/4 0/4
+
+family bass.arrival.big-drop-01
+  part     bass
+  job      arrival
+  mood     grand wild
+  tempo    mid fast
+  idea        7/4 4/4 2/4 0/4 -3/8 0/8
+  answer      7/4 4/4 2/4 0/4 -3/16
+  restrained  7/8 2/8 0/16
+  intense     7/2 7/2 4/4 2/4 0/4 -3/4 -1/4 -3/4 0/4
+
+family bass.arrival.soft-close-01
+  part     bass
+  job      arrival
+  mood     still
+  tempo    slow mid
+  idea        2/8 0/8 -3/16
+  answer      2/8 0/8 -7/16
+  restrained  2/8 -3/24
+  intense     2/4 4/4 2/4 0/4 -3/8 0/8
+
+family bass.arrival.phrygian-home-01
+  scales   7
+  part     bass
+  job      arrival
+  mood     dark tense
+  tempo    slow mid
+  idea        1/8 0/8 1/4 0/4 0/4 -3/4
+  answer      1/8 0/8 1/4 0/4 0/8
+  restrained  1/8 0/24
+  intense     1/4 0/4 1/4 0/4 1/2 0/2 -1/2 -2/2 -3/8
+
+family bass.arrival.gallop-home-01
+  part     bass
+  job      arrival
+  mood     wild grand
+  tempo    fast
+  idea        0/2 0/2 4/2 0/2 0/2 0/2 4/2 0/2 7/4 4/4 0/8
+  answer      0/2 0/2 4/2 0/2 0/2 0/2 4/2 0/2 7/4 4/4 -3/8
+  restrained  0/4 4/4 0/4 4/4 7/8 0/8
+  intense     0/2 0/2 4/2 0/2 0/2 0/2 4/2 7/2 9/4 7/4 4/4 0/4
+
+# ---------------------------------------------------------------- transition
+
+family bass.transition.climb-01
+  scales   7
+  part     bass
+  job      transition
+  mood     searching tense
+  tempo    any
+  idea        0/4 1/4 2/4 3/4 4/8 5/4 4/4
+  answer      0/4 1/4 2/4 3/4 4/8 2/4 0/4
+  restrained  0/8 2/4 3/4 4/16
+  intense     0/2 1/2 2/2 3/2 4/4 5/4 6/4 7/4 6/4 4/4
+
+family bass.transition.falling-bridge-01
+  part     bass
+  job      transition
+  mood     dark searching
+  tempo    slow mid
+  idea        7/8 6/4 4/4 2/8 1/4 2/4
+  answer      7/8 6/4 4/4 2/8 1/4 0/4
+  restrained  7/8 4/8 2/16
+  intense     7/4 9/4 7/4 6/4 4/4 2/4 1/4 2/4
+
+family bass.transition.stair-down-01
+  scales   7
+  part     bass
+  job      transition
+  mood     dark
+  tempo    any
+  idea        0/4 -1/4 -2/4 -3/4 -4/4 -5/4 -6/4 -5/4
+  answer      0/4 -1/4 -2/4 -3/4 -4/4 -5/4 -6/4 -7/4
+  restrained  0/8 -2/8 -3/8 -5/8
+  intense     0/2 -1/2 -2/2 -3/2 -4/2 -5/2 -6/2 -7/2 -6/4 -5/4 -4/4 -5/4
+
+family bass.transition.octave-throw-01
+  part     bass
+  job      transition
+  mood     grand wild
+  tempo    mid fast
+  idea        0/4 7/4 0/4 7/4 2/4 9/4 4/8
+  answer      0/4 7/4 0/4 7/4 2/4 9/4 7/8
+  restrained  0/8 7/8 2/8 4/8
+  intense     0/2 7/2 0/2 7/2 0/2 7/2 2/2 9/2 4/4 11/4 4/8
+
+family bass.transition.shift-01
+  part     bass
+  job      transition
+  mood     still searching
+  tempo    slow mid
+  idea        0/12 1/4 2/12 4/4
+  answer      0/12 1/4 2/12 0/4
+  restrained  0/16 2/16
+  intense     0/8 1/4 2/4 4/8 5/4 4/4
+
+family bass.transition.rumble-up-01
+  scales   7
+  part     bass
+  job      transition
+  mood     tense dark
+  tempo    mid fast
+  idea        0/2 0/2 0/2 0/2 0/2 0/2 1/2 1/2 2/2 2/2 3/2 3/2 4/8
+  answer      0/2 0/2 0/2 0/2 0/2 0/2 1/2 1/2 2/2 2/2 1/2 1/2 0/8
+  restrained  0/4 0/4 1/4 1/4 2/4 3/4 4/8
+  intense     0/2 0/2 0/2 0/2 1/2 1/2 2/2 2/2 3/2 3/2 4/2 4/2 5/2 6/2 7/6
+
+# ---------------------------------------------------------------- withdrawal
+
+family bass.withdrawal.fade-root-01
+  part     bass
+  job      withdrawal
+  mood     still
+  tempo    any
+  idea        0/4 r/4 0/4 r/4 -3/16
+  answer      0/4 r/4 0/4 r/4 0/16
+  restrained  0/4 r/12 -3/16
+  intense     0/4 r/4 0/4 2/4 -3/8 0/8
+
+family bass.withdrawal.sinking-01
+  part     bass
+  job      withdrawal
+  mood     dark
+  tempo    slow mid
+  idea        2/8 0/8 -1/4 -3/12
+  answer      2/8 0/8 -1/4 -7/12
+  restrained  2/16 -3/16
+  intense     4/4 2/4 0/4 2/4 0/4 -1/4 -3/8
+
+family bass.withdrawal.last-steps-01
+  part     bass
+  job      withdrawal
+  mood     searching still
+  tempo    mid
+  idea        0/4 2/4 0/4 -3/4 0/16
+  answer      0/4 2/4 0/4 -3/4 -3/16
+  restrained  0/8 -3/8 0/16
+  intense     0/4 2/4 4/4 2/4 0/4 -3/4 0/8
+
+family bass.withdrawal.dust-settle-01
+  part     bass
+  job      withdrawal
+  mood     still dark
+  tempo    slow
+  idea        0/16 -3/16
+  answer      0/16 -7/16
+  restrained  0/32
+  intense     0/8 2/8 0/8 -3/8
+
+family bass.withdrawal.trail-off-01
+  part     bass
+  job      withdrawal
+  mood     wild grand
+  tempo    fast
+  idea        0/2 0/2 0/2 0/2 0/4 r/4 0/4 r/4 -3/8
+  answer      0/2 0/2 0/2 0/2 0/4 r/4 -3/4 r/4 0/8
+  restrained  0/4 r/4 0/4 r/12 -3/8
+  intense     0/2 0/2 4/2 0/2 0/2 0/2 4/2 0/2 0/4 r/4 -3/8
+
+family bass.withdrawal.low-moan-01
+  scales   7
+  part     bass
+  job      withdrawal
+  mood     tense dark
+  tempo    slow mid
+  idea        0/8 1/4 0/4 -3/16
+  answer      0/8 1/4 0/4 -7/16
+  restrained  0/12 1/4 -3/16
+  intense     0/4 0/4 1/4 0/4 1/4 0/4 -2/4 -3/4
+
+# ---------------------------------------------------------------- answer
+
+family bass.answer.reply-low-01
+  part     bass
+  job      answer
+  mood     still searching
+  tempo    any
+  answers  opening statement continuation
+  idea        0/4 2/4 0/8
+  answer      0/4 2/4 -3/8
+  restrained  0/16
+  intense     0/4 2/4 4/4 0/4
+
+family bass.answer.dark-reply-01
+  scales   7
+  part     bass
+  job      answer
+  mood     dark tense
+  tempo    any
+  answers  statement suspension transition
+  idea        1/4 0/4 -3/8
+  answer      1/4 0/4 0/8
+  restrained  0/8 -3/8
+  intense     1/2 0/2 1/2 0/2 1/2 0/2 -2/2 -3/2 -3/8
+
+family bass.answer.echo-fifth-01
+  part     bass
+  job      answer
+  mood     grand searching
+  tempo    mid fast
+  answers  opening statement arrival
+  idea        4/4 7/4 4/4 0/4
+  answer      4/4 7/4 4/4 -3/4
+  restrained  4/8 0/8
+  intense     4/2 4/2 7/4 9/4 7/4 4/4 0/8
+
+family bass.answer.settle-answer-01
+  part     bass
+  job      answer
+  mood     still
+  tempo    slow mid
+  answers  suspension continuation transition
+  idea        2/8 0/8 0/16
+  answer      2/8 -3/8 -3/16
+  restrained  2/8 0/24
+  intense     2/4 4/4 2/4 0/4 -3/4 0/12
+
+family bass.answer.gallop-reply-01
+  part     bass
+  job      answer
+  mood     wild grand
+  tempo    fast
+  answers  statement continuation transition
+  idea        0/2 0/2 4/2 0/2 7/4 0/4
+  answer      0/2 0/2 4/2 0/2 7/4 -3/4
+  restrained  0/4 4/4 0/8
+  intense     0/2 0/2 4/2 0/2 7/2 7/2 9/2 7/2 4/4 0/4
+
+family bass.answer.low-nod-01
+  part     bass
+  job      answer
+  mood     dark searching
+  tempo    any
+  answers  opening statement suspension continuation
+  idea        -3/4 0/4 -3/8 -7/8
+  answer      -3/4 0/4 -3/4 0/4
+  restrained  -3/8 -7/8
+  intense     -3/2 -3/2 0/4 2/4 0/4 -3/4 -7/4

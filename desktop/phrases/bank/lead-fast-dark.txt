@@ -1,0 +1,269 @@
+# The Lead's fast dark families: for the fast Phrygian scenes (dark, tense, wild), gallops and runs on the
+# half-step above the root. Seven-note scenes only. Original, written for NightClaw. The format: ../FORMAT.md.
+# Articulation first written by ../articulate.py, then checked.
+
+# ---------------------------------------------------------------- opening
+
+family lead.opening.cinder-dash-01
+  scales   7
+  part     lead
+  job      opening
+  mood     tense
+  tempo    fast
+  answers  statement
+  idea        0/2~ 1/2~ 0/2~ -1/2~ 0/4 4/4~ 3/2~ 4/2~ 5/2~ 4/2 2/8
+  answer      4/2~ 5/2~ 4/2~ 3/2~ 4/4 0/4~ 1/2~ 0/2~ -1/2 0/2. 0/8
+  restrained  0/4~ -1/4~ 0/4 4/4 2/16
+  intense     0/2~ 1/2~ 0/2~ -1/2~ 0/4 4/4~ 3/2~ 4/2~ 5/2 4/2. 7/4>, 6/2~ 5/2 4/8
+
+family lead.opening.black-flare-01
+  scales   7
+  part     lead
+  job      opening
+  mood     dark wild
+  tempo    fast
+  answers  statement continuation
+  idea        4/1. 4/1. 4/2~ 5/2 4/2. 1/4~ 2/4 4/16
+  answer      4/1. 4/1. 4/2~ 5/2 4/2. 1/4~ 2/4 0/16
+  restrained  4/4~ 5/4~ 4/4 1/4 2/16
+  intense     4/1. 4/1. 4/2~ 5/2 4/2. 1/4~ 2/4 4/4, 7/4>~ 6/2~ 5/2 4/8
+
+family lead.opening.scorpion-sign-01
+  scales   7
+  part     lead
+  job      opening
+  mood     dark tense
+  tempo    fast
+  answers  statement
+  idea        -3/4 0/4~ -1/2~ 0/2~ 1/4~ 2/4~ 1/2~ 0/2 2/8
+  answer      -3/4 0/4~ -1/2~ 0/2~ 1/4~ 0/4~ -1/2~ -2/2 -3/8
+  restrained  -3/4 0/4~ -1/4~ 0/4 2/16
+  intense     -3/4 0/4~ -1/2~ 0/2~ 1/4~ 2/4~ 1/2~ 2/2 4/4, 5/2 4/2. 7/8>
+
+# ---------------------------------------------------------------- statement
+
+family lead.statement.war-drum-01
+  scales   7
+  part     lead
+  job      statement
+  mood     tense
+  tempo    fast
+  answers  opening
+  idea        4/2. 4/2. 4/2~ 3/2~ 4/4 1/4~ 2/2~ 1/2~ 2/2 4/2 2/8
+  answer      4/2. 4/2. 4/2~ 3/2~ 4/4 1/4~ 2/2~ 1/2~ 0/2~ -1/2 0/8
+  restrained  4/4~ 3/4~ 4/4 1/4 2/16
+  intense     4/2. 4/2. 4/2~ 5/2~ 4/4 1/4~ 2/2~ 1/2~ 2/2 4/2. 7/4>, 6/2~ 5/2~ 4/4
+
+family lead.statement.flintlock-01
+  scales   7
+  part     lead
+  job      statement
+  mood     dark
+  tempo    fast
+  answers  opening continuation
+  idea        0/3 2/1~ 1/2 0/2. 4/4 2/4~ 1/2~ 2/2 0/4 2/8
+  answer      0/3 2/1~ 1/2 0/2. 4/4 2/4~ 1/2~ 0/2~ -1/4 0/8
+  restrained  0/4~ 1/4 0/8 4/16
+  intense     0/3 2/1~ 1/2 0/2. 4/4 2/4~ 1/2~ 2/2 4/4~ 5/2~ 4/2, 7/8
+
+family lead.statement.thunder-hoof-01
+  scales   7
+  part     lead
+  job      statement
+  mood     dark tense wild
+  tempo    fast
+  answers  opening
+  idea        0/1. 0/1. 0/2~ 1/2 0/2. 0/1. 0/1. 0/2~ -1/2 0/2. 4/4~ 3/4 2/8
+  answer      0/1. 0/1. 0/2~ 1/2 0/2. 0/1. 0/1. 0/2~ -1/2 -3/4~ -2/4 -3/8
+  restrained  0/4~ 1/4~ 0/4~ -1/4 0/16
+  intense     0/1. 0/1. 0/2~ 1/2 0/2. 0/1. 0/1. 0/2~ -1/2 0/2. 4/4~ 3/4 7/8>
+
+# ---------------------------------------------------------------- suspension
+
+family lead.suspension.held-blade-01
+  scales   7
+  part     lead
+  job      suspension
+  mood     tense
+  tempo    fast
+  answers  statement
+  idea        4/8 5/2~ 4/2~ 3/2~ 4/2 5/8 4/8
+  answer      4/8 5/2~ 4/2~ 3/2~ 2/2 1/8 0/8
+  restrained  4/8 5/12 4/12
+  intense     4/8 5/2~ 4/2~ 3/2~ 4/2~ 5/4 7/4>, 6/4 4/12
+
+family lead.suspension.storm-eye-01
+  scales   7
+  part     lead
+  job      suspension
+  mood     dark
+  tempo    fast
+  answers  statement continuation
+  idea        2/4~ 1/4 2/8 4/4~ 3/4 4/8
+  answer      2/4~ 1/4 2/8 1/4 -1/4 0/8
+  restrained  2/4~ 1/4 2/24
+  intense     2/4~ 1/4 2/8 4/4~ 3/4~ 4/4~ 5/4, 7/8 6/4 4/4
+
+family lead.suspension.ghost-rider-01
+  scales   7
+  part     lead
+  job      suspension
+  mood     tense dark
+  tempo    fast
+  answers  statement
+  idea        -1/2~ 0/6~ -1/2~ 0/6 2/4~ 1/4 2/8
+  answer      -1/2~ 0/6~ -1/2~ 0/6~ -1/4~ -2/4 -3/8
+  restrained  -1/2 0/14 2/16
+  intense     -1/2~ 0/6~ -1/2~ 0/6 2/4~ 3/4~ 4/4, 5/4> 4/8
+
+# ---------------------------------------------------------------- continuation
+
+family lead.continuation.flood-run-01
+  scales   7
+  part     lead
+  job      continuation
+  mood     dark wild
+  tempo    fast
+  answers  statement
+  idea        0/2~ 1/2~ 2/2~ 3/2~ 4/2~ 3/2~ 2/2~ 1/2~ 2/2~ 3/2~ 4/2~ 5/2 4/8
+  answer      0/2~ 1/2~ 2/2~ 3/2~ 4/2~ 3/2~ 2/2~ 1/2~ 0/2~ -1/2~ -2/2~ -1/2 0/8
+  restrained  0/4 2/4 4/4 2/8 4/12
+  intense     0/2~ 1/2~ 2/2~ 3/2~ 4/2~ 3/2~ 2/2~ 1/2~ 2/2~ 3/2~ 4/2~ 5/2~ 6/2~ 7/6
+
+family lead.continuation.cut-bank-01
+  scales   7
+  part     lead
+  job      continuation
+  mood     tense
+  tempo    fast
+  answers  statement suspension
+  idea        4/2 2/2 4/2 2/2~ 1/4~ 2/4 4/2~ 5/2~ 4/2 2/2 4/8
+  answer      4/2 2/2 4/2 2/2~ 1/4~ 2/4~ 1/2~ 0/2~ -1/2 1/2 0/8
+  restrained  4/4 2/4~ 1/4 2/20
+  intense     4/2 2/2 4/2 2/2~ 1/4~ 2/4 4/2~ 5/2 7/4>~ 6/2~ 5/2, 4/8
+
+family lead.continuation.tar-river-01
+  scales   7
+  part     lead
+  job      continuation
+  mood     dark
+  tempo    fast
+  answers  statement
+  idea        2/2~ 1/2~ 0/2~ 1/2~ 2/4 4/4 2/2~ 1/2~ 0/2~ 1/2 2/8
+  answer      2/2~ 1/2~ 0/2~ 1/2~ 2/4 4/4 2/2~ 1/2 0/12
+  restrained  2/4 0/4 2/4 4/4 2/16
+  intense     2/2~ 1/2~ 0/2~ 1/2~ 2/4 4/4~ 5/2~ 4/2~ 3/2 4/2. 7/4, 6/2 4/6
+
+# ---------------------------------------------------------------- transition
+
+family lead.transition.rockfall-01
+  scales   7
+  part     lead
+  job      transition
+  mood     wild dark
+  tempo    fast
+  answers  continuation
+  idea        7/2. 7/2 5/2~ 4/2 2/4~ 1/2~ 0/2~ 1/4~ 2/4 4/8
+  answer      7/2. 7/2 5/2~ 4/2 2/4~ 1/2~ 0/2~ -1/4~ -2/4 -3/8
+  restrained  7/4 4/4 5/8 4/16
+  intense     7/2. 7/2 5/2~ 4/2 2/4~ 1/2~ 0/2~ 1/4~ 2/4 4/4, 7/4>~ 6/2~ 7/2
+
+family lead.transition.cliff-run-01
+  scales   7
+  part     lead
+  job      transition
+  mood     tense
+  tempo    fast
+  answers  continuation
+  idea        0/2 2/2 4/2 2/2 4/2~ 5/2~ 4/4~ 5/2 7/2 5/2~ 4/2 2/8
+  answer      0/2 2/2 4/2 2/2 4/2~ 5/2~ 4/4~ 3/2~ 2/2~ 1/2 0/2. 0/8
+  restrained  0/4 2/4 4/4~ 5/4 4/16
+  intense     0/2 2/2 4/2 2/2 4/2~ 5/2~ 4/4~ 5/2 7/2 9/2 7/2 5/2~ 4/2, 7/8>
+
+family lead.transition.ash-whirl-01
+  scales   7
+  part     lead
+  job      transition
+  mood     dark wild
+  tempo    fast
+  answers  continuation suspension
+  idea        4/2~ 3/2~ 4/2~ 3/2~ 2/4~ 1/4~ 0/2~ 1/2~ 2/2~ 3/2 4/8
+  answer      4/2~ 3/2~ 4/2~ 3/2~ 2/4~ 1/4~ 0/2~ 1/2~ 0/2~ -1/2 0/8
+  restrained  4/4~ 3/4 2/8 1/4 2/12
+  intense     4/2~ 3/2~ 4/2~ 3/2~ 2/4~ 1/4~ 0/2~ 1/2~ 2/2~ 3/2~ 4/4~ 5/4, 7/8>
+
+# ---------------------------------------------------------------- arrival
+
+family lead.arrival.war-gate-01
+  scales   7
+  part     lead
+  job      arrival
+  mood     tense
+  tempo    fast
+  answers  continuation
+  idea        0/2. 0/2~ 1/2~ 0/2 2/4~ 1/4 4/2~ 3/2~ 2/2~ 1/2 0/8
+  answer      0/2. 0/2~ 1/2~ 0/2 2/4~ 1/4 -1/2~ 0/2~ 1/2 0/2. -3/8
+  restrained  0/4~ 1/4 2/8 1/4 0/12
+  intense     0/2. 0/2~ 1/2~ 0/2 2/4~ 1/4 4/2~ 3/2~ 4/2~ 5/2 7/8>, 4/8
+
+family lead.arrival.dark-summit-01
+  scales   7
+  part     lead
+  job      arrival
+  mood     dark grand
+  tempo    fast
+  answers  continuation transition
+  idea        2/2 4/2~ 5/2 4/2. 7/8 6/2~ 5/2 4/4. 4/8
+  answer      2/2 4/2~ 5/2 4/2. 7/8 6/2~ 5/2~ 4/4 0/8
+  restrained  4/4~ 5/4 7/8 4/16
+  intense     2/2 4/2~ 5/2 4/2. 7/8> 6/2~ 5/2~ 4/2~ 5/2 7/4, 8/2~ 9/2 7/8
+
+family lead.arrival.last-charge-01
+  scales   7
+  part     lead
+  job      arrival
+  mood     tense wild
+  tempo    fast
+  answers  continuation
+  idea        4/2. 4/2. 4/2~ 5/2 4/2. 4/2. 4/2~ 5/2 7/4~ 6/4 7/8
+  answer      4/2. 4/2. 4/2~ 5/2 4/2. 4/2. 4/2~ 3/2~ 2/4~ 1/4 0/8
+  restrained  4/4~ 5/4~ 4/4~ 5/4 7/16
+  intense     4/2. 4/2. 4/2~ 5/2 4/2. 4/2. 4/2~ 5/2 7/4~ 8/4~ 9/4>, 8/2~ 7/6
+
+# ---------------------------------------------------------------- withdrawal
+
+family lead.withdrawal.retreat-run-01
+  scales   7
+  part     lead
+  job      withdrawal
+  mood     dark
+  tempo    fast
+  answers  arrival
+  idea        4/2~ 3/2~ 2/2~ 1/2~ 0/4 2/4~ 1/2~ 0/2~ -1/4 0/8
+  answer      4/2~ 3/2~ 2/2~ 1/2~ 0/4 2/4~ 1/2~ 0/2~ 1/4 -3/8
+  restrained  4/4 2/4 0/8 1/4 0/12
+  intense     4/2~ 3/2~ 2/2~ 1/2~ 0/4 2/4 4/2~ 5/2~ 4/4, 2/4~ 1/4 0/8
+
+family lead.withdrawal.trailing-hooves-01
+  scales   7
+  part     lead
+  job      withdrawal
+  mood     tense
+  tempo    fast
+  answers  arrival
+  idea        7/4~ 6/2~ 5/2~ 4/4~ 3/2~ 2/2~ 1/4~ 2/4 0/8
+  answer      7/4~ 6/2~ 5/2~ 4/4~ 3/2~ 2/2~ 1/4~ 0/4 -3/8
+  restrained  7/8 5/4~ 4/4 2/4 0/12
+  intense     7/4> 9/2~ 8/2~ 7/4~ 6/2~ 5/2~ 4/4, 3/2~ 2/2~ 1/4 0/8
+
+family lead.withdrawal.cold-trail-01
+  scales   7
+  part     lead
+  job      withdrawal
+  mood     dark tense
+  tempo    fast
+  answers  arrival
+  idea        0/2~ 1/2~ 0/2~ 1/2~ 0/4~ -1/4~ -2/2~ -1/2~ -2/2~ -1/2 -3/8
+  answer      0/2~ 1/2~ 0/2~ 1/2~ 0/4~ -1/4~ -2/2~ -1/2 0/4. 0/8
+  restrained  0/4~ 1/4~ 0/4~ -1/4 -3/16
+  intense     0/2~ 1/2~ 2/2~ 1/2~ 0/4~ -1/4~ -2/2~ -1/2~ 0/2~ 1/2~ 2/4>, 0/4 -3/4

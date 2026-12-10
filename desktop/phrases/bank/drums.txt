@@ -1,0 +1,424 @@
+# The drums' families (the Skin drums): B the low boom, g a ghost or mid stroke, h the high stroke, t the
+# talking stroke; a bar or two played in place of the beat's own, then the beat again. Original, written for
+# NightClaw. The format: ../FORMAT.md.
+
+# ---------------------------------------------------------------- opening
+
+family drums.opening.first-boom-01
+  part     drums
+  job      opening
+  mood     still dark
+  tempo    any
+  idea        B/16 B/12 g/4
+  answer      B/16 B/4 g/4 B/8
+  restrained  B/32
+  intense     B/12 g/4 B/8 g/4 g/2 g/2
+
+family drums.opening.gather-01
+  part     drums
+  job      opening
+  mood     searching tense
+  tempo    any
+  idea        B/4 g/4 g/4 g/2 g/2 B/4 g/4 g/2 g/2 g/2 g/2
+  answer      B/4 g/4 g/4 g/4 B/4 g/4 g/4 B/4
+  restrained  B/8 g/8 B/8 g/8
+  intense     B/2 g/2 g/2 g/2 g/2 g/2 g/2 g/1 g/1 B/2 g/2 g/2 g/2 g/1 g/1 g/2 g/2 g/1 g/1
+
+family drums.opening.heartbeat-in-01
+  part     drums
+  job      opening
+  mood     still
+  tempo    any
+  idea        B/3 B/13
+  answer      B/3 B/9 B/4
+  restrained  B/16
+  intense     B/3 B/8 g/3 g/2
+
+family drums.opening.war-entry-01
+  part     drums
+  job      opening
+  mood     grand wild
+  tempo    mid fast
+  idea        B/4 h/4 B/4 h/4 B/4 h/4 B/2 h/2 h/2 h/2
+  answer      B/4 h/4 B/4 h/4 B/4 h/4 B/8
+  restrained  B/8 B/8 B/8 B/8
+  intense     B/2 g/2 h/2 g/2 B/2 g/2 h/2 g/2 B/2 g/2 h/2 g/2 B/2 h/1 h/1 h/2 h/1 h/1
+
+family drums.opening.talk-call-01
+  part     drums
+  job      opening
+  mood     searching
+  tempo    any
+  idea        t/3 t/3 t/2 g/4 t/4
+  answer      t/3 t/3 t/2 B/8
+  restrained  t/3 t/13
+  intense     t/3 t/3 t/2 g/2 g/2 t/2 t/1 t/1
+
+# ---------------------------------------------------------------- statement
+
+family drums.statement.trot-01
+  part     drums
+  job      statement
+  mood     still searching
+  tempo    any
+  idea        B/3 g/1 B/3 g/1 B/3 g/1 B/2 g/2
+  answer      B/3 g/1 B/3 g/1 B/4 B/4
+  restrained  B/4 B/4 B/4 B/4
+  intense     B/2 g/1 g/1 B/1 g/2 g/1 B/2 g/1 g/1 B/1 g/1 g/1 g/1
+
+family drums.statement.stalk-01
+  part     drums
+  job      statement
+  mood     dark tense
+  tempo    slow mid
+  idea        B/6 g/2 B/6 g/2 B/6 g/2 B/4 h/2 g/2
+  answer      B/6 g/2 B/6 g/2 B/6 g/2 B/8
+  restrained  B/8 B/8 B/16
+  intense     B/4 g/2 g/2 B/4 g/2 g/2 B/4 g/2 g/2 B/2 h/2 h/2 g/2
+
+family drums.statement.ridge-drums-01
+  part     drums
+  job      statement
+  mood     grand
+  tempo    mid fast
+  idea        B/4 h/2 h/2 B/4 h/2 h/2 B/4 h/2 h/2 B/2 h/2 h/2 h/2
+  answer      B/4 h/2 h/2 B/4 h/2 h/2 B/4 h/2 h/2 B/8
+  restrained  B/4 h/4 B/4 h/4 B/4 h/4 B/4 h/4
+  intense     B/2 g/2 h/2 h/2 B/2 g/2 h/2 h/2 B/2 g/2 h/2 h/2 B/2 h/1 h/1 h/1 h/1 h/2
+
+family drums.statement.low-tread-01
+  part     drums
+  job      statement
+  mood     still dark
+  tempo    slow
+  idea        B/8 g/4 g/4
+  answer      B/8 g/4 B/4
+  restrained  B/8 g/8
+  intense     B/4 g/4 g/4 g/2 g/2
+
+family drums.statement.talk-groove-01
+  part     drums
+  job      statement
+  mood     searching wild
+  tempo    mid fast
+  idea        t/3 g/1 t/3 g/1 t/3 g/1 t/2 B/2
+  answer      t/3 g/1 t/3 g/1 B/8
+  restrained  t/4 t/4 t/4 t/4
+  intense     t/2 g/1 t/1 t/2 g/1 t/1 t/2 g/1 t/1 t/2 B/1 B/1
+
+# ---------------------------------------------------------------- answer
+
+family drums.answer.nod-01
+  part     drums
+  job      answer
+  mood     still
+  tempo    any
+  answers  opening statement continuation
+  idea        g/2 g/2 B/12
+  answer      g/2 g/2 h/12
+  restrained  g/4 B/12
+  intense     g/2 g/2 g/2 B/4 g/2 B/4
+
+family drums.answer.talk-back-01
+  part     drums
+  job      answer
+  mood     searching tense
+  tempo    any
+  answers  statement suspension transition
+  idea        t/2 t/2 t/4 B/8
+  answer      t/2 t/2 t/4 h/8
+  restrained  t/4 B/12
+  intense     t/2 t/2 t/2 t/2 t/2 t/2 B/4
+
+family drums.answer.high-reply-01
+  part     drums
+  job      answer
+  mood     grand wild
+  tempo    mid fast
+  answers  opening statement arrival
+  idea        h/2 h/2 h/2 h/2 B/4 B/4
+  answer      h/2 h/2 h/2 h/2 B/8
+  restrained  h/4 h/4 B/8
+  intense     h/2 h/2 h/2 h/2 h/2 h/2 B/2 B/2
+
+family drums.answer.low-answer-01
+  part     drums
+  job      answer
+  mood     dark
+  tempo    slow mid
+  answers  suspension continuation transition
+  idea        B/4 g/4 B/8
+  answer      B/4 g/4 g/8
+  restrained  B/8 B/8
+  intense     B/2 g/2 g/2 g/2 B/4 g/4
+
+family drums.answer.double-knock-01
+  part     drums
+  job      answer
+  mood     still searching
+  tempo    any
+  answers  statement continuation arrival
+  idea        B/2 B/6 g/2 g/6
+  answer      B/2 B/6 B/8
+  restrained  B/2 B/14
+  intense     B/2 B/2 g/4 g/2 g/2 g/2 g/2
+
+# ---------------------------------------------------------------- suspension
+
+family drums.suspension.tremble-01
+  part     drums
+  job      suspension
+  mood     tense still
+  tempo    any
+  idea        g/2 g/2 g/2 g/2 g/2 g/2 g/2 g/2
+  answer      g/2 g/2 g/2 g/2 g/2 g/2 B/4
+  restrained  g/4 g/4 g/4 g/4
+  intense     g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1
+
+family drums.suspension.held-breath-01
+  part     drums
+  job      suspension
+  mood     still dark
+  tempo    slow mid
+  idea        B/24 g/2 g/2 g/2 g/2
+  answer      B/24 g/2 g/2 B/4
+  restrained  B/16 g/16
+  intense     B/8 g/8 g/2 g/2 g/2 g/2 g/1 g/1 g/1 g/1 g/1 g/1 g/1 g/1
+
+family drums.suspension.distant-thunder-01
+  part     drums
+  job      suspension
+  mood     dark searching
+  tempo    slow
+  idea        B/8 B/6 g/10 B/8
+  answer      B/8 B/6 g/10 B/4 B/4
+  restrained  B/8 B/24
+  intense     B/8 B/4 g/2 g/2 g/8 B/4 g/2 g/2
+
+family drums.suspension.high-wait-01
+  part     drums
+  job      suspension
+  mood     searching grand
+  tempo    mid fast
+  idea        h/8 h/8 h/4 h/4 h/2 h/2 h/2 h/2
+  answer      h/8 h/8 h/4 h/4 B/8
+  restrained  h/8 h/8 h/8 h/8
+  intense     h/4 g/4 h/4 g/4 h/2 g/2 h/2 g/2 h/1 h/1 h/1 h/1 h/1 h/1 h/1 h/1
+
+family drums.suspension.talk-hold-01
+  part     drums
+  job      suspension
+  mood     tense
+  tempo    mid
+  idea        t/8 t/4 t/4
+  answer      t/8 t/4 B/4
+  restrained  t/8 t/8
+  intense     t/4 t/4 t/2 t/2 t/2 t/2
+
+# ---------------------------------------------------------------- continuation
+
+family drums.continuation.keep-going-01
+  part     drums
+  job      continuation
+  mood     searching
+  tempo    mid fast
+  idea        B/2 g/2 g/2 h/2 B/2 g/2 g/2 h/2
+  answer      B/2 g/2 g/2 h/2 B/2 g/2 B/4
+  restrained  B/4 g/4 B/4 g/4
+  intense     B/2 g/1 g/1 g/1 g/1 h/1 g/1 B/2 g/1 g/1 g/1 g/1 h/1 h/1
+
+family drums.continuation.march-on-01
+  part     drums
+  job      continuation
+  mood     grand dark
+  tempo    any
+  idea        B/3 g/3 g/2 B/3 g/3 g/2
+  answer      B/3 g/3 g/2 B/8
+  restrained  B/8 B/3 g/5
+  intense     B/3 g/3 g/2 B/3 g/3 g/1 B/1
+
+family drums.continuation.night-patter-01
+  part     drums
+  job      continuation
+  mood     still dark
+  tempo    slow
+  idea        g/4 g/2 g/2 g/4 g/2 g/2 B/8 g/4 g/4
+  answer      g/4 g/2 g/2 g/4 g/2 g/2 B/16
+  restrained  g/8 g/8 B/16
+  intense     g/2 g/2 g/2 g/2 g/2 g/2 g/2 g/2 B/4 g/2 g/2 g/4 g/2 g/2
+
+family drums.continuation.wild-run-01
+  part     drums
+  job      continuation
+  mood     wild
+  tempo    fast
+  idea        B/2 g/1 t/1 B/2 g/1 t/1 B/2 g/1 t/1 B/2 g/1 t/1
+  answer      B/2 g/1 t/1 B/2 g/1 t/1 B/8
+  restrained  B/3 t/1 B/3 t/1 B/8
+  intense     B/1 g/1 g/1 t/1 B/1 g/1 g/1 t/1 B/1 g/1 g/1 t/1 B/1 g/1 t/1 t/1
+
+family drums.continuation.loping-hands-01
+  part     drums
+  job      continuation
+  mood     searching still
+  tempo    slow mid
+  idea        B/6 g/4 g/6
+  answer      B/6 g/4 B/6
+  restrained  B/6 g/10
+  intense     B/6 g/2 g/2 g/4 g/2
+
+# ---------------------------------------------------------------- arrival
+
+family drums.arrival.landfall-01
+  part     drums
+  job      arrival
+  mood     grand
+  tempo    any
+  idea        B/4 g/2 g/2 h/2 h/2 h/2 h/2 B/16>
+  answer      B/4 g/2 g/2 h/2 h/2 h/2 h/2 B/8 B/8
+  restrained  B/16 B/16>
+  intense     B/2 g/2 g/2 g/2 h/2 h/2 h/2 h/1 h/1 B/8> B/8
+
+family drums.arrival.home-boom-01
+  part     drums
+  job      arrival
+  mood     still dark
+  tempo    slow mid
+  idea        g/2 g/2 g/2 g/2 B/8
+  answer      g/2 g/2 g/2 g/2 B/4 B/4
+  restrained  g/8 B/8
+  intense     g/2 g/2 g/2 g/2 g/2 g/2 g/2 g/2 B/16>
+
+family drums.arrival.thunder-land-01
+  part     drums
+  job      arrival
+  mood     wild grand
+  tempo    fast
+  idea        B/2 B/2 B/2 B/2 B/8>
+  answer      B/2 B/2 B/2 B/2 B/4 B/4
+  restrained  B/4 B/4 B/8>
+  intense     B/2 B/1 B/1 B/2 B/1 B/1 B/4> B/4
+
+family drums.arrival.talk-home-01
+  part     drums
+  job      arrival
+  mood     searching
+  tempo    mid
+  idea        t/2 t/2 t/2 t/2 t/4 B/4
+  answer      t/2 t/2 t/2 t/2 t/4 h/4
+  restrained  t/4 t/4 t/4 B/4
+  intense     t/2 t/2 t/2 t/2 t/2 t/2 t/2 B/2
+
+family drums.arrival.deep-arrival-01
+  part     drums
+  job      arrival
+  mood     dark tense
+  tempo    slow
+  idea        g/8 g/8 g/4 g/4 B/8
+  answer      g/8 g/8 g/4 g/4 B/4 B/4
+  restrained  g/16 g/4 g/4 B/8
+  intense     g/4 g/4 g/4 g/4 g/2 g/2 g/2 g/2 B/8>
+
+# ---------------------------------------------------------------- transition
+
+family drums.transition.roll-up-01
+  part     drums
+  job      transition
+  mood     tense
+  tempo    any
+  idea        r/8 g/2 g/2 g/2 g/1 g/1
+  answer      r/8 g/2 g/2 h/2 B/2
+  restrained  r/12 g/2 g/2
+  intense     r/4 g/2 g/2 g/2 g/2 g/1 g/1 g/1 g/1
+
+family drums.transition.tumble-01
+  part     drums
+  job      transition
+  mood     wild grand
+  tempo    fast
+  idea        B/8 h/2 h/2 h/1 h/1 h/1 h/1
+  answer      B/8 h/2 h/2 B/4
+  restrained  B/12 h/2 h/1 h/1
+  intense     B/4 h/2 h/2 h/2 h/1 h/1 h/1 h/1 h/1 h/1
+
+family drums.transition.talk-fill-01
+  part     drums
+  job      transition
+  mood     searching
+  tempo    mid
+  idea        B/8 t/2 t/2 t/1 t/1 t/2
+  answer      B/8 t/2 t/2 B/4
+  restrained  B/8 t/4 t/4
+  intense     B/4 t/2 t/2 t/2 t/1 t/1 t/1 t/1 t/1 t/1
+
+family drums.transition.stagger-01
+  part     drums
+  job      transition
+  mood     dark tense
+  tempo    slow mid
+  idea        r/4 B/4 g/2 g/2 B/2 g/2
+  answer      r/4 B/4 g/2 g/2 B/4
+  restrained  r/4 B/8 B/4
+  intense     r/4 B/2 g/2 g/2 g/2 B/2 g/1 g/1
+
+family drums.transition.gather-storm-01
+  part     drums
+  job      transition
+  mood     grand dark
+  tempo    mid fast
+  idea        B/16 g/2 g/2 g/2 g/2 h/2 h/2 h/1 h/1 h/1 h/1
+  answer      B/16 g/2 g/2 g/2 g/2 B/8
+  restrained  B/16 g/4 g/4 h/4 h/4
+  intense     B/8 g/4 g/4 g/2 g/2 g/2 g/2 h/2 h/1 h/1 h/1 h/1 h/1 h/1
+
+# ---------------------------------------------------------------- withdrawal
+
+family drums.withdrawal.fade-out-01
+  part     drums
+  job      withdrawal
+  mood     still
+  tempo    any
+  idea        B/4 g/4 g/8 g/16
+  answer      B/4 g/4 g/8 B/16
+  restrained  B/4 g/28
+  intense     B/4 g/2 g/2 g/4 g/4 g/4 g/12
+
+family drums.withdrawal.last-steps-01
+  part     drums
+  job      withdrawal
+  mood     dark
+  tempo    slow
+  idea        B/6 g/6 g/4
+  answer      B/6 g/6 B/4
+  restrained  B/12 g/4
+  intense     B/4 g/2 g/6 g/2 g/2
+
+family drums.withdrawal.dying-talk-01
+  part     drums
+  job      withdrawal
+  mood     searching still
+  tempo    mid
+  idea        t/4 t/6 t/6
+  answer      t/4 t/6 B/6
+  restrained  t/4 t/12
+  intense     t/2 t/2 t/2 t/4 t/4 t/2
+
+family drums.withdrawal.settle-thunder-01
+  part     drums
+  job      withdrawal
+  mood     grand
+  tempo    slow mid
+  idea        B/8 B/8 B/8 g/8
+  answer      B/8 B/8 B/4 g/4 B/8
+  restrained  B/16 B/16
+  intense     B/4 g/4 B/4 g/4 B/4 g/4 g/2 g/6
+
+family drums.withdrawal.ember-01
+  part     drums
+  job      withdrawal
+  mood     tense dark
+  tempo    any
+  idea        g/2 g/4 g/8 g/2
+  answer      g/2 g/4 g/6 B/4
+  restrained  g/2 g/14
+  intense     g/2 g/2 g/2 g/2 g/4 g/2 g/2

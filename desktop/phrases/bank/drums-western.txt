@@ -1,0 +1,180 @@
+# The Skin drums' western families (19 November 2026): for the twelve western scenes only (mood western: no other
+# scene draws them). Written for NightClaw after what Dylan's spaghetti western recordings measure (/mnt/project-
+# files/nightclaw/western-scenes/analysis.md), the idioms, never the tunes: hooves, the war tom, the gallop, boom and
+# chick, the march's roll, the whip. The format: ../FORMAT.md.
+
+# ---------------------------------------------------------------- opening
+
+family drums.opening.clip-clop-01
+  part     drums
+  job      opening
+  mood     western still
+  tempo    any
+  idea        h/3 h/1 h/4 h/3 h/1 h/4
+  answer      h/3 h/1 h/4 h/3 h/1 B/4
+  restrained  h/4 h/4 h/4 h/4
+  intense     h/3 h/1 h/3 h/1 h/3 h/1 h/2 h/2
+
+family drums.opening.war-tom-01
+  part     drums
+  job      opening
+  mood     western grand wild
+  tempo    any
+  idea        B/4 g/4 g/4 g/4 B/4 g/4 g/4 g/4
+  answer      B/4 g/4 g/4 g/4 B/4 g/4 B/8
+  restrained  B/8 g/8 g/8 g/8
+  intense     B/2 g/2 g/2 g/2 B/2 g/2 g/2 g/2 B/2 g/2 g/2 g/2 B/2 g/2 g/2 g/2
+
+# ---------------------------------------------------------------- statement
+
+family drums.statement.gallop-drive-01
+  part     drums
+  job      statement
+  mood     western wild
+  tempo    mid fast
+  idea        B/3 g/1 g/4 h/3 g/1 g/4 B/3 g/1 g/4 h/3 g/1 g/4
+  answer      B/3 g/1 g/4 h/3 g/1 g/4 B/3 g/1 g/4 h/3 g/1 B/4
+  restrained  B/4 g/4 h/4 g/4
+  intense     B/3 g/1 g/2 g/2 h/3 g/1 g/2 g/2 B/3 g/1 g/2 g/2 h/3 g/1 h/4>
+
+family drums.statement.boom-chick-01
+  part     drums
+  job      statement
+  mood     western grand
+  tempo    any
+  idea        B/4 h/4 B/4 h/4
+  answer      B/4 h/4 B/4 B/4
+  restrained  B/8 h/8
+  intense     B/4 h/2 h/2 B/4 h/2 h/2
+
+# ---------------------------------------------------------------- continuation
+
+family drums.continuation.march-roll-01
+  part     drums
+  job      continuation
+  mood     western tense
+  tempo    any
+  idea        g/2 g/1 g/1 g/4 g/2 g/1 g/1 g/4
+  answer      g/2 g/1 g/1 g/4 g/2 g/1 g/1 B/4
+  restrained  g/2 g/1 g/1 g/12
+  intense     g/1 g/1 g/1 g/1 g/2 g/2 g/1 g/1 g/1 g/1 g/2 g/2
+
+family drums.continuation.trail-pulse-01
+  part     drums
+  job      continuation
+  mood     western searching
+  tempo    slow mid
+  idea        B/6 g/2 h/4 g/4 B/6 g/2 h/4 g/4
+  answer      B/6 g/2 h/4 g/4 B/6 g/2 B/8
+  restrained  B/8 h/8 B/8 h/8
+  intense     B/6 g/2 h/2 h/2 g/4 B/6 g/2 h/2 h/2 g/2 g/2
+
+# ---------------------------------------------------------------- suspension
+
+family drums.suspension.distant-tom-01
+  part     drums
+  job      suspension
+  mood     western still dark
+  tempo    any
+  idea        B/10 g/2 g/4
+  answer      B/10 g/2 B/4
+  restrained  B/12 B/4
+  intense     B/6 g/2 g/2 g/2 g/4
+
+family drums.suspension.rim-tick-01
+  part     drums
+  job      suspension
+  mood     western tense
+  tempo    any
+  idea        h/4 r/4 h/4 r/4
+  answer      h/4 r/4 h/4 B/4
+  restrained  h/8 r/8
+  intense     h/2 h/2 r/4 h/2 h/2 r/4
+
+# ---------------------------------------------------------------- transition
+
+family drums.transition.whip-lead-in-01
+  part     drums
+  job      transition
+  mood     western wild
+  tempo    any
+  idea        r/12 h/4>
+  answer      r/12 B/4
+  restrained  r/14 h/2>
+  intense     r/8 g/2 g/2 h/2 h/2>
+
+family drums.transition.tom-fill-01
+  part     drums
+  job      transition
+  mood     western grand tense
+  tempo    mid fast
+  idea        B/2 g/2 g/2 g/2 t/2 t/2 g/2 g/2
+  answer      B/2 g/2 g/2 g/2 t/2 t/2 B/4
+  restrained  B/4 g/4 t/4 g/4
+  intense     B/1 g/1 g/1 g/1 g/2 g/2 t/2 t/2 g/1 g/1 g/1 g/1
+
+# ---------------------------------------------------------------- arrival
+
+family drums.arrival.hit-home-01
+  part     drums
+  job      arrival
+  mood     western grand
+  tempo    any
+  idea        g/2 g/1 g/1 g/2 g/2 B/8>
+  answer      g/2 g/1 g/1 g/2 g/2 B/4 B/4
+  restrained  g/4 g/4 B/8
+  intense     g/1 g/1 g/2 g/1 g/1 g/2 B/8>
+
+family drums.arrival.gallop-stop-01
+  part     drums
+  job      arrival
+  mood     western wild
+  tempo    mid fast
+  idea        h/3 h/1 h/3 h/1 B/8>
+  answer      h/3 h/1 h/3 h/1 B/4 B/4
+  restrained  h/2 h/2 B/12
+  intense     h/3 h/1 h/3 h/1 h/3 h/1 B/4>
+
+# ---------------------------------------------------------------- withdrawal
+
+family drums.withdrawal.fading-hooves-01
+  part     drums
+  job      withdrawal
+  mood     western still
+  tempo    any
+  idea        h/3 h/1 h/12
+  answer      h/3 h/1 B/12
+  restrained  h/4 h/12
+  intense     h/3 h/1 h/3 h/1 h/8
+
+family drums.withdrawal.last-drum-01
+  part     drums
+  job      withdrawal
+  mood     western dark
+  tempo    any
+  idea        B/6 g/2 g/8
+  answer      B/6 g/2 B/8
+  restrained  B/14 g/2
+  intense     B/4 g/4 g/4 g/4
+
+# ---------------------------------------------------------------- answer
+
+family drums.answer.roll-reply-01
+  part     drums
+  job      answer
+  mood     western tense
+  tempo    any
+  idea        g/2 g/2 B/4 g/8
+  answer      g/2 g/2 B/4 B/8
+  restrained  g/2 B/14
+  intense     g/1 g/1 g/2 B/4 g/4 g/4
+
+family drums.answer.hoof-reply-01
+  part     drums
+  job      answer
+  mood     western still
+  tempo    any
+  idea        h/3 h/1 h/4 B/8
+  answer      h/4 h/4 B/4 B/4
+  restrained  h/8 B/8
+  intense     h/2 h/2 h/2 h/1 h/1 B/8

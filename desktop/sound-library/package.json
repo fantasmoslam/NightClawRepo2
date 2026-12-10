@@ -1,0 +1,11 @@
+{
+  "name": "nightclaw-offline-sound-library",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview:05": "node audition/render-batch05.mjs"
+  },
+  "dependencies": {
+    "lamejs": "1.2.1"
+  }
+}

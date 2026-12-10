@@ -1,0 +1,248 @@
+# The Lead's slow five-note families: still and searching, for the slow pentatonic and Dorian scenes, written on
+# the chord's own notes so they keep their shape in every five-note scale. Original, written for NightClaw. The
+# format: ../FORMAT.md. Articulation first written by ../articulate.py, then checked.
+
+# ---------------------------------------------------------------- opening
+
+family lead.opening.moss-light-01
+  part     lead
+  job      opening
+  mood     still
+  tempo    slow
+  answers  statement
+  idea        2/6 4/18^ 2/8
+  answer      2/6 4/18^ 0/8
+  restrained  2/8 4/24^
+  intense     2/8 4/12^ 7/4, 7/8 4/16
+
+family lead.opening.morning-frost-01
+  part     lead
+  job      opening
+  mood     still searching
+  tempo    slow
+  answers  statement suspension
+  idea        4/16 2/4 0/4 2/8^
+  answer      4/16 2/4 0/12
+  restrained  4/16 0/4 2/12^
+  intense     4/16 2/4 0/4 2/8^, 4/8 7/8 4/16
+
+family lead.opening.distant-shore-01
+  part     lead
+  job      opening
+  mood     searching
+  tempo    slow
+  answers  statement
+  idea        -3/8 0/8 0/8 2/8^
+  answer      -3/8 0/8 0/8 -3/8
+  restrained  -3/10 0/22
+  intense     -3/8 0/8 0/8 2/8^, 4/8 7/8 4/16
+
+# ---------------------------------------------------------------- statement
+
+family lead.statement.long-field-01
+  part     lead
+  job      statement
+  mood     still
+  tempo    slow
+  answers  opening
+  idea        2/12 0/4 2/8^ 4/8
+  answer      2/12 0/4 2/8^ 0/8
+  restrained  2/12 0/8 4/12
+  intense     2/12 0/4 2/8^ 4/8, 7/8 4/16
+
+family lead.statement.cairn-01
+  part     lead
+  job      statement
+  mood     searching
+  tempo    slow
+  answers  opening continuation
+  idea        4/8 4/4 2/4 4/16^
+  answer      4/8 4/4 2/4 0/16
+  restrained  4/12 2/8 4/12^
+  intense     4/8 4/4 2/4 4/8^ 9/8, 7/16
+
+family lead.statement.ice-field-01
+  part     lead
+  job      statement
+  mood     still searching
+  tempo    slow
+  answers  opening
+  idea        0/6 2/2 4/8^ 2/4 4/4 2/8
+  answer      0/6 2/2 4/8^ 2/4 0/12
+  restrained  0/6 2/10^ 4/16
+  intense     0/6 2/2 4/8^ 2/4 4/4 7/8, 4/16
+
+# ---------------------------------------------------------------- suspension
+
+family lead.suspension.hanging-star-01
+  part     lead
+  job      suspension
+  mood     still
+  tempo    slow
+  answers  statement
+  idea        7/16 4/16
+  answer      7/16 4/8 7/8
+  restrained  7/24 4/8
+  intense     7/16 9/8^ 7/8, 7/8 4/24
+
+family lead.suspension.drift-ice-01
+  part     lead
+  job      suspension
+  mood     searching
+  tempo    slow
+  answers  statement
+  idea        4/8 2/16 4/8^
+  answer      4/8 2/16 0/8
+  restrained  4/8 2/24
+  intense     4/8 2/16 4/8^, 7/16 4/16
+
+family lead.suspension.night-pool-01
+  part     lead
+  job      suspension
+  mood     still searching
+  tempo    slow
+  answers  statement continuation
+  idea        0/12 2/20^
+  answer      0/12 2/4 0/16
+  restrained  0/8 2/24^
+  intense     0/12 2/4 4/16^, 2/16
+
+# ---------------------------------------------------------------- continuation
+
+family lead.continuation.slow-current-01
+  part     lead
+  job      continuation
+  mood     still
+  tempo    slow
+  answers  statement
+  idea        4/8 2/8 0/8 2/8^
+  answer      4/8 2/8 4/4 0/12
+  restrained  4/12 2/4 0/4 2/12^
+  intense     4/8 2/8 0/8 2/8^, 4/8 7/8 4/16
+
+family lead.continuation.wandering-star-01
+  part     lead
+  job      continuation
+  mood     searching
+  tempo    slow
+  answers  statement suspension
+  idea        7/8 4/8 4/8 2/8
+  answer      7/8 4/8 4/8 0/8
+  restrained  7/12 4/20
+  intense     7/8 9/8^ 7/8 4/8, 4/8 2/8
+
+family lead.continuation.feather-01
+  part     lead
+  job      continuation
+  mood     still searching
+  tempo    slow
+  answers  statement
+  idea        2/4 0/4 2/8^ 4/12 2/4
+  answer      2/4 0/4 2/8^ 4/12 0/4
+  restrained  2/4 0/12 2/16^
+  intense     2/4 0/4 2/8^ 4/8 7/8, 4/16
+
+# ---------------------------------------------------------------- transition
+
+family lead.transition.snowmelt-01
+  part     lead
+  job      transition
+  mood     still
+  tempo    slow
+  answers  continuation
+  idea        0/8 2/8^ 4/8 9/8
+  answer      0/8 2/8^ 4/8 0/8
+  restrained  0/16 4/16
+  intense     0/8 2/8^ 4/8 9/8, 7/8 4/8 9/16
+
+family lead.transition.lifting-mist-01
+  part     lead
+  job      transition
+  mood     searching
+  tempo    slow
+  answers  continuation
+  idea        -3/8 0/8 -3/8 2/8
+  answer      -3/8 0/8 -3/8 0/8
+  restrained  -3/16 2/16
+  intense     -3/8 0/8 -3/8 2/8, 0/8 2/8^ 4/16
+
+family lead.transition.thaw-01
+  part     lead
+  job      transition
+  mood     still searching
+  tempo    slow
+  answers  continuation suspension
+  idea        4/12 2/4 4/4 9/12
+  answer      4/12 2/4 4/4 0/12
+  restrained  4/12 2/4 9/16
+  intense     4/12 2/4 4/4 9/12, 7/8 9/8^ 11/16
+
+# ---------------------------------------------------------------- arrival
+
+family lead.arrival.still-harbor-01
+  part     lead
+  job      arrival
+  mood     still
+  tempo    slow
+  answers  continuation
+  idea        2/12 4/4 2/8 0/8
+  answer      2/12 4/4 2/8 -3/8
+  restrained  2/12 4/4 0/16
+  intense     2/12 4/4 7/8 7/8, 4/16
+
+family lead.arrival.long-way-home-01
+  part     lead
+  job      arrival
+  mood     searching
+  tempo    slow
+  answers  continuation
+  idea        4/6 7/10 4/16
+  answer      4/6 7/10 7/8 0/8
+  restrained  4/16 7/16
+  intense     4/8 9/8 7/8 4/8, 4/8 0/8
+
+family lead.arrival.ashore-01
+  part     lead
+  job      arrival
+  mood     still searching
+  tempo    slow
+  answers  continuation transition
+  idea        0/12 -3/4 0/16
+  answer      0/12 -3/4. -3/16
+  restrained  0/12 -3/20
+  intense     0/12 -3/4 0/8 0/8, 2/8^ 4/8 0/16
+
+# ---------------------------------------------------------------- withdrawal
+
+family lead.withdrawal.nightfall-hush-01
+  part     lead
+  job      withdrawal
+  mood     still
+  tempo    slow
+  answers  arrival
+  idea        4/18 2/6 0/8
+  answer      4/18 2/6 -3/8
+  restrained  4/20 0/12
+  intense     4/16 7/8 7/8, 4/8 4/8 0/16
+
+family lead.withdrawal.embers-fade-01
+  part     lead
+  job      withdrawal
+  mood     searching
+  tempo    slow
+  answers  arrival
+  idea        2/8 0/8 2/8^ -3/8
+  answer      2/8 0/8 2/8^ 0/8
+  restrained  2/8 -3/24
+  intense     2/8 4/8^ 2/8 0/8, 2/8 -3/24
+
+family lead.withdrawal.quiet-close-01
+  part     lead
+  job      withdrawal
+  mood     still searching
+  tempo    slow
+  answers  arrival
+  idea        0/4 2/4 0/8 -3/4 0/12
+  answer      0/4 2/4 0/8 -3/16
+  restrained  0/8 -3/4 0/20
+  intense     0/4 2/4 4/8^ 2/4 0/4, -3/4 0/12
