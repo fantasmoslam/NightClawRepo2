@@ -1,7 +1,7 @@
 name: NightClaw PC
 on:
   push:
-    branches: [nightclaw-pc]
+    branches: [main, nightclaw-pc]
   workflow_dispatch:
     inputs:
       screenshots_in_log:
@@ -14,6 +14,9 @@ on:
         default: false
 permissions:
   contents: read
+env:
+  # Surge XT's pinned commit: built by the surge and surge-fx jobs, named in the package's SURGE-SOURCE.txt
+  SURGE_COMMIT: 78f07b152a9ff55d9357ed0b1f3053bf5c123254
 jobs:
   engine:
     runs-on: ubuntu-24.04
@@ -115,8 +118,6 @@ jobs:
   # skins: NightClaw's added, from Surge Dark) and Surge\SurgeXTUserData (NightClaw's skin as its default)
   surge:
     runs-on: windows-2022
-    env:
-      SURGE_COMMIT: 78f07b152a9ff55d9357ed0b1f3053bf5c123254
     steps:
       - uses: actions/checkout@v4
       - name: Surge XT built before (by its commit)
@@ -164,8 +165,6 @@ jobs:
   # same Surge folder (it finds SurgeXTData there)
   surge-fx:
     runs-on: windows-2022
-    env:
-      SURGE_COMMIT: 78f07b152a9ff55d9357ed0b1f3053bf5c123254
     steps:
       - name: Surge XT Effects built before (by its commit)
         id: cache
@@ -269,8 +268,109 @@ jobs:
           Copy-Item LICENSE build/nightclaw-pc/LICENSE.txt
           Copy-Item tools/research/taiko-bank-05/ATTRIBUTION.md build/nightclaw-pc/TAIKO-ATTRIBUTION.md
           "Source: https://github.com/$env:GITHUB_REPOSITORY/tree/$env:GITHUB_SHA" | Set-Content build/nightclaw-pc/SOURCE.txt
+          Copy-Item desktop/surge/SURGE-LICENSE.txt build/nightclaw-pc/SURGE-LICENSE.txt   # (Surge XT, Surge XT Effects: GPL-3.0, Surge's own copy)
+          @("Surge XT and Surge XT Effects (the Surge Synth Team), GPL-3.0: SURGE-LICENSE.txt.",
+            "Built unmodified from https://github.com/surge-synthesizer/surge/tree/$env:SURGE_COMMIT (with its submodules);",
+            "NightClaw's skin (Surge\SurgeXTData\skins\NightClaw.surge-skin) is made from Surge Dark by desktop/surge/nightclaw_skin.py in NightClaw's source.") | Set-Content build/nightclaw-pc/SURGE-SOURCE.txt
       - uses: actions/upload-artifact@v4
         with:
           name: NightClaw-PC-Windows-x64
           retention-days: 14   # (25 November 2026: the account's artifact storage filled; the build to try: two weeks)
           path: build/nightclaw-pc/
+  # The Windows installer (desktop/installer/NightClaw.iss, Inno Setup 7): made from the build above, then installed,
+  # self-tested, updated and uninstalled on this runner. Waits only for the Windows build, not the sound checks.
+  installer:
+    needs: [windows]
+    runs-on: windows-latest
+    env:
+      INNO_VERSION: 7.1.1
+      NIGHTCLAW_VERSION: 0.5.0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: NightClaw-PC-Windows-x64
+          path: build/nightclaw-pc
+      - name: Inno Setup (the official release, its signature checked)
+        shell: pwsh
+        run: |
+          $tag = "is-" + $env:INNO_VERSION.Replace(".", "_")
+          $exe = "$env:RUNNER_TEMP\innosetup-$env:INNO_VERSION-x64.exe"
+          Invoke-WebRequest "https://github.com/jrsoftware/issrc/releases/download/$tag/innosetup-$env:INNO_VERSION-x64.exe" -OutFile $exe
+          $sig = Get-AuthenticodeSignature $exe
+          if ($sig.Status -ne "Valid" -or $sig.SignerCertificate.Subject -notmatch "Pyrsys") { throw "Inno Setup's signature: $($sig.Status) $($sig.SignerCertificate.Subject)" }
+          $p = Start-Process $exe -ArgumentList @("/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/CURRENTUSER", "/DIR=$env:RUNNER_TEMP\inno") -Wait -PassThru
+          if ($p.ExitCode -or -not (Test-Path "$env:RUNNER_TEMP\inno\ISCC.exe")) { throw "Inno Setup install failed ($($p.ExitCode))" }
+      - name: Make the installer
+        shell: pwsh
+        run: |
+          $v = "$env:NIGHTCLAW_VERSION-build$env:GITHUB_RUN_NUMBER"
+          & "$env:RUNNER_TEMP\inno\ISCC.exe" /Qp "/DBuildDir=$((Resolve-Path build/nightclaw-pc).Path)" "/DAppVersion=$v" "/O$PWD\build\installer" desktop\installer\NightClaw.iss
+          if ($LASTEXITCODE) { throw "Installer build failed" }
+          $f = Get-Item build/installer/NightClaw-Setup-*.exe
+          $zip = (Get-ChildItem build/nightclaw-pc -Recurse -File | Measure-Object Length -Sum).Sum
+          "Installer: $($f.Name), {0:N1} MB (the build folder it holds: {1:N1} MB unpacked)" -f ($f.Length / 1MB), ($zip / 1MB)
+      - name: Install, self-test, update and uninstall (every problem reported in one pass)
+        shell: pwsh
+        run: |
+          $bad = [System.Collections.Generic.List[string]]::new()
+          function Check($ok, $what) { if ($ok) { "ok    $what" } else { "FAIL  $what"; $bad.Add($what) } }
+          $setup = (Get-Item build/installer/NightClaw-Setup-*.exe).FullName
+          $app = Join-Path $env:LOCALAPPDATA "Programs\NightClaw"
+          $key = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\{3E6E6D9A-DD85-499B-9EFA-05BC0042DFE4}_is1"
+          $menu = Join-Path ([Environment]::GetFolderPath("Programs")) "NightClaw.lnk"
+          $user = Join-Path $app "Surge\SurgeXTUserData"
+          function Install($log) {
+            $p = Start-Process $setup -ArgumentList @("/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/LOG=$env:RUNNER_TEMP\$log") -Wait -PassThru
+            return $p.ExitCode
+          }
+          # first install
+          Check ((Install "install.log") -eq 0) "the installer finishes (exit code 0)"
+          Check (Test-Path "$app\NightClaw.exe") "NightClaw.exe in $app"
+          foreach ($f in "NightClaw.exe.config", "nightclaw-engine.dll", "nightclaw-throat.dll", "LICENSE.txt", "SOURCE.txt", "SURGE-LICENSE.txt", "SURGE-SOURCE.txt", "TAIKO-ATTRIBUTION.md", "Clayborn-LICENSE.txt",
+                       "Surge\Surge XT.vst3\Contents\x86_64-win\Surge XT.vst3", "Surge\Surge XT Effects.vst3\Contents\x86_64-win\Surge XT Effects.vst3",
+                       "Surge\SurgeXTData\skins\NightClaw.surge-skin", "Surge\SurgeXTUserData\SurgeXTUserDefaults.xml", "Surge\SurgeXTUserData\Patches\Dylan\CREDITS.md") {
+            Check (Test-Path (Join-Path $app $f)) "installed: $f"
+          }
+          Check (-not (Test-Path "$app\interface-preview")) "the build's screenshots left out"
+          $n = @(Get-ChildItem "$user\Patches\Dylan" -Filter *.fxp -ErrorAction SilentlyContinue).Count
+          $m = @(Get-ChildItem "build/nightclaw-pc/Surge/SurgeXTUserData/Patches/Dylan" -Filter *.fxp).Count
+          Check ($n -gt 0 -and $n -eq $m) "all $m shipped presets installed ($n)"
+          Check (Test-Path $menu) "Start menu shortcut"
+          Check (Test-Path $key) "listed in Windows' installed apps (per user)"
+          Check (-not (Test-Path (Join-Path $env:ProgramFiles "NightClaw"))) "nothing in Program Files"
+          # NightClaw's own self-test, run from the installed copy (it checks Surge's layout there too)
+          $p = Start-Process "$app\NightClaw.exe" -ArgumentList @("--self-test", "$env:RUNNER_TEMP\installed-qa") -WindowStyle Hidden -Wait -PassThru
+          Check ($p.ExitCode -eq 0) "self-test of the installed copy"
+          if ($p.ExitCode) { Get-Content "$env:RUNNER_TEMP\installed-qa\self-test.log" -ErrorAction SilentlyContinue }
+          # the user's own things, then an update over them
+          New-Item -ItemType Directory -Force "$user\Patches\Mine" | Out-Null
+          Set-Content "$user\Patches\Mine\My Patch.fxp" "mine"
+          Add-Content "$user\SurgeXTUserDefaults.xml" "<!-- changed by the user -->"
+          Set-Content "$app\NightClaw.exe.config" "stale"
+          Check ((Install "update.log") -eq 0) "the update finishes (exit code 0)"
+          Check ((Get-Content "$app\NightClaw.exe.config" -Raw) -ne "stale`r`n") "an update replaces NightClaw's files"
+          Check (Test-Path "$user\Patches\Mine\My Patch.fxp") "an update keeps the user's own Surge patches"
+          Check ((Get-Content "$user\SurgeXTUserDefaults.xml" -Raw) -match "changed by the user") "an update keeps Surge's settings"
+          Check (@(Get-ChildItem "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall" | Where-Object { $_.PSChildName -like "*3E6E6D9A*" }).Count -eq 1) "one entry in installed apps after the update"
+          # uninstall (the uninstaller hands over to a copy of itself, so wait for the app's files to go)
+          $u = Join-Path $app "unins000.exe"
+          Check (Test-Path $u) "uninstaller present"
+          if (Test-Path $u) { Start-Process $u -ArgumentList @("/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/LOG=$env:RUNNER_TEMP\uninstall.log") -Wait }
+          for ($i = 0; $i -lt 60 -and ((Test-Path "$app\NightClaw.exe") -or (Test-Path $u)); $i++) { Start-Sleep 1 }
+          Check (-not (Test-Path "$app\NightClaw.exe")) "uninstall removes NightClaw"
+          Check (-not (Test-Path "$app\Surge\SurgeXTData")) "uninstall removes Surge's factory data"
+          Check (-not (Test-Path "$user\Patches\Dylan\CREDITS.md")) "uninstall removes the shipped presets"
+          Check (-not (Test-Path $menu)) "uninstall removes the Start menu shortcut"
+          Check (-not (Test-Path $key)) "uninstall removes the installed-apps entry"
+          Check (Test-Path "$user\Patches\Mine\My Patch.fxp") "uninstall keeps the user's own Surge patches"
+          Check (Test-Path "$user\SurgeXTUserDefaults.xml") "uninstall keeps Surge's settings"
+          if ($bad.Count) {
+            foreach ($l in "install.log", "update.log", "uninstall.log") { "--- $l"; Get-Content "$env:RUNNER_TEMP\$l" -ErrorAction SilentlyContinue | Select-Object -Last 40 }
+            throw "$($bad.Count) installer check(s) failed: $($bad -join '; ')"
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NightClaw-PC-Windows-x64-Setup
+          retention-days: 14
+          path: build/installer/NightClaw-Setup-*.exe
