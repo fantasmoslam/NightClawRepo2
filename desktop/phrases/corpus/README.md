@@ -1,10 +1,12 @@
 # The scenes' own phrase families: the corpus and the composer
 
-Every scene has phrase families of its own, written for it from real music (`desktop/phrases/gen`): 401,231 in
-all, nearly 800 times what the hand-written bank holds. Per scene, about 4,000 for the Lead and up to 2,000 each
-for the bass, the accompaniment and the drums (a part falls short where its model ran out of attempts first: the
-bass 1,399 to 2,000, the drums 1,111 to 2,000). The hand-written bank stays as it is and is still drawn
-from, one draw in four. Each scene's own families are its only source for the other three.
+Every scene has phrase families of its own, written for it from real music (`desktop/phrases/gen`): 603,003 in
+all, 450 times what the hand-written bank holds. Per scene, about 4,000 for the Lead and up to 4,000 each for the
+bass, the accompaniment and the drums (Dylan, 11 December 2026: every part to the Lead's size; a part falls short
+where its model ran out of attempts first: the bass 2,442 to 4,000, the accompaniment 3,250 to 4,000, the drums
+1,846 to 3,956; written with `compose.py --parts bass,accomp,drums --bass 4000 --accomp 4000 --drums 4000`, about
+four hours on four cores, the Lead's files left as they were). The hand-written bank (335 families a part) is
+still drawn from, one draw in four. Each scene's own families are its only source for the other three.
 
 ## How they are made
 
@@ -56,7 +58,7 @@ from, one draw in four. Each scene's own families are its only source for the ot
    among the most natural 2.5 written for it.
 7. **Packed and built in**. `phrasec.py pack` checks the scenes' families together with the hand-written bank
    and writes them as the engine reads them. `desktop/pb_data.c` builds them into the engine, and
-   `pc_engine.c` hands them over at start (`en_pb_bank`). Packed, they are 59 MB (40 bytes a family and 3 a note),
+   `pc_engine.c` hands them over at start (`en_pb_bank`). Packed, they are 90 MB (40 bytes a family and 3 a note),
    which takes about a minute and a half to pack.
 
 ## The sources
