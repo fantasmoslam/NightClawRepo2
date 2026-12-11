@@ -4,7 +4,7 @@ Extract the ZIP and open **NightClaw.exe**. Keep its DLL and configuration besid
 
 ## MIDI keyboard and knob input
 
-Open **MIDI**, select your keyboard input and click **Connect**. Inputs are opened only when you connect. MIDI notes play the existing monophonic Lead, follow the selected scale and the engine's pitch range, and have last-note priority: release the newest key to return to an older held key. Note-on with zero velocity is treated as note-off. Sustain CC64 is tracked per MIDI channel. Keyboard playing starts the audio output without starting generative transport; Play starts the composition as before.
+Open **Audio & MIDI**, select your keyboard input and click **Connect**. Inputs are opened only when you connect. MIDI notes play the existing monophonic Lead, follow the selected scale and the engine's pitch range, and have last-note priority: release the newest key to return to an older held key. Note-on with zero velocity is treated as note-off. Sustain CC64 is tracked per MIDI channel. Keyboard playing starts the audio output without starting generative transport; Play starts the composition as before.
 
 Select All channels or one Lead channel. **Play MIDI in the background** allows keyboard and learned knobs to keep working while you use another app. With it off, leaving the app releases MIDI-held notes and ignores background input. Mouse pads and MIDI take Lead ownership from each other; re-articulate a key after playing a mouse pad. Release keyboard clears incoming held notes and sustain without stopping the composition.
 
@@ -12,7 +12,7 @@ Select All channels or one Lead channel. **Play MIDI in the background** allows 
 
 To map a knob or fader, choose one of four macros, seven track levels, master level, three conductor controls, tempo, a track's tone, movement or reverb, or a phrase bank (the Lead's, the Sequence's, Sequence 2's or the Skin drums'), press Learn next knob, then move the control. Pedal and panic CCs are reserved. Each target has one mapping, and each channel/CC pair controls one target. Macros are bipolar (-50 to +50, centred near CC64); track levels use 0-100. Save map and Load map transfer assignments in a separate XML file. Controller maps are not embedded in project files. Learned level changes are saved as scene edits, while macro moves remain temporary.
 
-**MPK mini Plus (37 keys):** connecting it with an empty map applies the recommended map, and the MIDI page's *MPK recommended* button applies it at any time: K1 Filter, K2 Energy, K3 Space, K4 Dub, K5 Lead level, K6 Drone level, K7 Sequence level, K8 Master, from the factory program's CC 70-77 on channel 1. Keys play the Lead, pads stay creature calls, and Learn changes any knob. Neither recommended map has a free knob for the phrase banks; learn them onto any spare control.
+**MPK mini Plus (37 keys):** connecting it with an empty map applies the recommended map, and the Audio & MIDI page's *MPK recommended* button applies it at any time: K1 Filter, K2 Energy, K3 Space, K4 Dub, K5 Lead level, K6 Drone level, K7 Sequence level, K8 Master, from the factory program's CC 70-77 on channel 1. Keys play the Lead, pads stay creature calls, and Learn changes any knob. Neither recommended map has a free knob for the phrase banks; learn them onto any spare control.
 
 **Akai MIDImix:** connecting it with an empty map, or the *MIDImix recommended* button, applies its map (factory preset, channel 1). Strips 1-7 are Drone, Sequence, Lead, Sequence 2, Atmosphere, Skin drums and Creature calls: top knob tone, middle knob movement (Ghosts for the drums, Auto chance for the calls), bottom knob reverb, fader level. Strip 8: knobs Focus, Closing space and Development, fader Energy. Master fader: Master. Bank Left/Right: previous/next scene; Solo: Conductor on/off; strip 8 Rec Arm: play/stop; strip 8 Mute: silence. Its other buttons do nothing (they never play the Lead). Only one MIDI input is open at a time, so the MPK and the MIDImix can't be used together yet.
 
@@ -24,7 +24,7 @@ The audio-engine DLL is byte-identical to the approved 0.4 build. MIDI changes s
 
 ## Restored NightClaw controls
 
-**NightClaw tools** exposes the existing engine controls through the original page groups: sequence density/length/octave/grid, Lead phrases/glide/vibrato, repeats, echo and space, five filter-motion pages, atmosphere sound, arc, Skin drums and creature controls. Additional engine parameters appear under Other engine controls. All 141 parameter entries are reachable; MIDI output is labelled Pending and cannot be edited; input is configured separately on the MIDI page.
+**Engine** exposes the existing engine controls through the original page groups: sequence density/length/octave/grid, Lead phrases/glide/vibrato, repeats, echo and space, five filter-motion pages, atmosphere sound, arc, Skin drums and creature controls. Additional engine parameters appear under Other engine controls. All 141 parameter entries are reachable; MIDI output is labelled Pending and cannot be edited; input is configured separately on the MIDI page.
 
 **Pattern lanes** provides 16 numbered switches for both gate, octave and accent lanes plus skips. Set Pattern mode as in the original instrument to hear manual lanes. All sixteen bits, including bit 16, save correctly. Each **Chord slot** exposes its root, kind and voicing; Chord progression includes the existing walk/loop setting and Drift. **Custom scale** lets you select allowed notes while keeping the root and at least two others.
 
@@ -107,7 +107,7 @@ from its next call, and putting another creature in a slot starts it at its own.
 Keys (its kit), a SAURUS 2 creature's up to Tuned. Every control is a MIDI Learn target (Parts → Drone, Lead or
 Creature calls → SAURUS), and Open SAURUS is a page target.
 
-The SAURUS page has two sub-tabs. **Classic** is the page above. **Creatures** designs your own creatures from
+The **Creatures** page has two views. **Classic** is the page above (SAURUS's own controls). **Designer** designs your own creatures from
 recordings. NightClaw keeps them in **Documents\NightClaw\SAURUS** (made on first run; **Open folder** opens it):
 copy recordings (WAV, MP3 or FLAC) into **Library**; mic takes go into **Takes**; each creature is a `.saurus` file in
 **Creatures**, shared by every project, with its last render beside it in Creatures\Renders.
@@ -133,7 +133,7 @@ A rendered creature is chosen under **Designed** in the creature lists (the Crea
 and Creature 3). Each call plays a whole take at its own pitch, never the same take twice in a row, through the calls'
 level, distance, reverb, mute, Stop, Freeze, Automatic calls and answers, one call at a time; the Call tone does not
 apply to it. A project keeps each slot's creature by name; a creature whose file is gone shows **Missing** and stays
-silent. The 43 synthesized creatures are **Legacy**: the **Show legacy creatures** switch at the top of the SAURUS tab
+silent. The 43 synthesized creatures are **Legacy**: the **Show legacy creatures** switch at the top of the Creatures page
 shows or hides them in the lists (NightClaw remembers it); a scene using one still plays it while hidden, and the pads
 stay the first eight. MIDI Learn has each slot's designed creature (Parts → Creature calls → Designed) and **Audition
 designed creature**.
@@ -186,7 +186,7 @@ own bare saw (Init Saw): the Drone on **Pad 1**, the Sequence on **Calm**, the L
 On a Surge track NightClaw's knobs are Surge's own controls: one value, kept in Surge's patch (so each scene and the
 project keep it), shown in Surge's units. The **Tone** (the Drone's Colour) is the cutoff of the patch's first low-pass
 filter (else its first filter that is on), the Drone's **Reso** that filter's resonance, **Attack**, **Decay**,
-**Sustain** and **Release** Surge's Amp EG, the Lead's **Glide** Surge's Portamento, and the Plugins page's bend range
+**Sustain** and **Release** Surge's Amp EG, the Lead's **Glide** Surge's Portamento, and the Parts page's bend range
 Surge's Pitch Bend Up and Down (at most 24). Surge's scene B moves with scene A. Choosing a patch, changing scene, or
 setting something in Surge's own window moves the knobs to match. The **Movement** and the performance sweeps move
 Surge's cutoff while the music plays (not while that track's Surge window is open: what you set there stays as set).
@@ -195,7 +195,7 @@ reaches Surge as pitch bend.
 Of Surge's 3,563 factory and third-party patches, 2,716 have a low-pass for the Tone, 544 another kind of filter (the
 Tone moves that one), and 303 none in scene A (the Tone does nothing on them).
 
-On the Instrument page a melodic track's row is its **Surge patch**: a category, then a patch (Surge's factory patches,
+On the Parts page a melodic part's **Patch** row is its **Surge patch**: a category, then a patch (Surge's factory patches,
 the third-party sets that come with it, and your own under User). Choosing a patch loads it at once. **Editor** opens
 that track's Surge in its own window, in NightClaw's colours (Surge's dark skin, recoloured), where everything Surge has
 is there: its own patch browser, oscillators, filters, envelopes, modulation and effects. The row follows a patch chosen
@@ -204,7 +204,7 @@ in Surge's own browser.
 Each scene keeps its own patches: what each track's Surge sounds like when you leave a scene is what it plays when you
 come back, and the project keeps every scene's patches. A project saved with Surge in another folder opens with the Surge
 beside this NightClaw and keeps its sounds. If the `Surge` folder is missing, the tracks play NightClaw's own voices and
-the Instrument page says so.
+the Parts page says so.
 
 ### The space: Surge's effects
 
@@ -234,7 +234,7 @@ own space plays.
 
 ### The Skins' beats
 
-The Skin drums play the taiko recordings, as on the hardware. On the Instrument page, choose **Skin drums**: the
+The Skin drums play the taiko recordings, as on the hardware. On the Parts page, choose **Skin drums**: the
 **Beat** list has the hardware's fourteen, then 24 more on the PC:
 
 - **TRAIN**, **SHUFFLE**, **BACKBEAT**, **TWOSTEP**, **MARCH**, **STOMP**;
@@ -250,13 +250,13 @@ do. Each scene keeps its beat and the project keeps them all (the hardware keeps
 Your own Surge patches and settings are saved inside `Surge\SurgeXTUserData` in NightClaw's folder. Copy that folder
 somewhere safe before replacing NightClaw's folder with a new build.
 
-The **PLUGINS** page (the last page) shows each melodic track's instrument. A track can play another VST3 instrument
+On the Parts page, a melodic part's **Sound** card shows its plugin. A part can play another VST3 instrument
 instead of NightClaw's Surge (RipplerX, or anything installed in `C:\Program Files\Common Files\VST3` or your own
-`AppData\Local\Programs\Common\VST3`, or **Browse for a .vst3…**). For each track:
+`AppData\Local\Programs\Common\VST3`, or **Browse for a .vst3…**). For the part chosen in the mixer:
 
-- **Editor** opens the plugin's own window (for Surge, the same as the Instrument page's Editor).
+- **Open Surge editor** (or **Open plugin editor**) opens the plugin's own window.
 - **Gain** (-24 to +12 dB) levels the plugin against the other tracks.
-- **Bend range** (1 to 48 semitones) must match the patch's own pitch-bend range, so that bends, the pitch wheel and
+- **Bend range** (1 to 48 semitones, shown as st) must match the patch's own pitch-bend range, so that bends, the pitch wheel and
   the vibrato land in tune (most Surge patches use 2).
 
 What reaches a track's plugin: its notes and their velocity (the Drone's chords as chords; the Lead one line, legato
@@ -293,6 +293,31 @@ Additional tests: desktop/test_tools.py validates parameter persistence, signed 
 
 Run NightClaw.exe --midi-test OUTPUT_DIRECTORY for deterministic MIDI routing, sustain, channel, map validation, callback-queue and native held-note checks. The regular --self-test includes these checks.
 
+
+## Layout (UI pass, December 2026)
+The window has a top bar (the scene, **Play**/**Rest**, **Silence**, **Master**, **Open**, **Save**, **Save as**), a page
+rail on the left, and the Lead and creature pads along the bottom. Under the rail, **Now** shows whether it is playing,
+the scene, the Conductor's form, stage, part in front and bar (or the generator playing), and the audio load.
+
+The pages, grouped in the rail:
+
+- **Sound: Parts.** The mixer (each part's level, and what it plays under its name), then the chosen part's **Sound**
+  (its plugin, Surge patch or voice, editor, gain, octave and bend range; the Creature calls' Creature 2 and 3),
+  **Tone** (Filter, Movement, Reverb) and **Envelope** (drawn, with Attack, Decay, Sustain, Release).
+  **Even out patch levels** is beside the part's name. This page replaces the Instrument and Plugins pages.
+- **Sound: Creatures.** The **Designer** and **Classic** views (was the SAURUS tab).
+- **Music: Conductor.** On or off with its form, the seed, **Return to classic…**, the plan of the form as a row of
+  stages with a ruler and a red line where the music is, then **Shape** and **Phrase banks**.
+- **Music: Scene.** **Key & tempo** (Tempo, the root as twelve keys, the mode as a list), **Space**, and **How the
+  piece moves**.
+- **Play: Perform.** Macros (upright), each part's **Mute** and **Solo**, all 24 effect and move pads at once,
+  the scene's switches and the one-click actions.
+- **Setup: Audio & MIDI.** The audio output (moved here from Scene & space), the MIDI input and how it plays, and the
+  controller assignments (List or MIDImix).
+- **Setup: Engine.** Every engine control in its groups (was NightClaw tools).
+
+Saved MIDI maps keep working: the pages keep their numbers inside, so an "Open page" action opens the same page under
+its new name.
 
 ## Redesigned PC interface
 The `codex/nightclaw-pc-interface` branch rebuilds the six pages with rounded controls, the FM-1's Clayborn typeface for all text and plain-language hover help. Master is beside Play; the Lead bank is on Conductor. Scene & effects is now Scene & space. Performance actions, toggles and holds are grouped separately. Pattern lanes use a lane picker and a full sixteen-step row. Controller maps remain on MIDI. Details and validation are in [UI-REDESIGN.md](UI-REDESIGN.md).

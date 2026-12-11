@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 using System;using System.IO;using System.Text;using System.Linq;using System.Drawing;using System.Drawing.Drawing2D;using System.Windows.Forms;
 using System.Collections.Generic;using System.Collections.Concurrent;using System.Threading;
-// The SAURUS tab's Creatures sub-tab (stage 1, 5 December 2026): the creature designer.
+// The Creatures page's Designer (stage 1, 5 December 2026; the SAURUS tab's Creatures view until the UI pass): the creature designer.
 //  Left: your creatures (each a .saurus file in Documents\NightClaw\SAURUS\Creatures), + New creature, the sources (the
 //  Library's recordings and the mic's Takes; the SAURUS throat and noise are made), Open folder, and the mic (its input,
 //  meter, Record and Stop; a take is saved as a WAV in Takes, nothing monitored).
@@ -26,13 +26,13 @@ partial class NightClaw {
   public void Post(Action job){jobs.Add(job);}
  }
  void OnWindow(Action a){try{if(!IsDisposed&&IsHandleCreated)BeginInvoke(a);}catch(InvalidOperationException){}}
- // ---- the SAURUS tab: its header (the sub-tabs and the legacy switch), Creatures and Classic
+ // ---- the Creatures page: its header (the two views and the legacy switch), the Designer and Classic (SAURUS's own controls)
  TabPage BuildSaurusShell(){
-  saurusTab=new TabPage("SAURUS"){BackColor=Dark};tabs.TabPages.Add(saurusTab);
+  saurusTab=new TabPage("Creatures"){BackColor=Dark};tabs.TabPages.Add(saurusTab);
   var shell=Card(1);shell.RowCount=2;shell.RowStyles.Add(new RowStyle(SizeType.Absolute,44));shell.RowStyles.Add(new RowStyle(SizeType.Percent,100));saurusTab.Controls.Add(shell);
-  saurusViews=new SoftTabs{Dock=DockStyle.Fill,AccessibleName="SAURUS views"};saurusViews.HideHeaders();creaturesPage=new TabPage("Creatures"){BackColor=PanelColor};classicPage=new TabPage("Classic"){BackColor=PanelColor};saurusViews.TabPages.AddRange(new[]{creaturesPage,classicPage});
+  saurusViews=new SoftTabs{Dock=DockStyle.Fill,AccessibleName="Creatures views"};saurusViews.HideHeaders();creaturesPage=new TabPage("Designer"){BackColor=PanelColor};classicPage=new TabPage("Classic"){BackColor=PanelColor};saurusViews.TabPages.AddRange(new[]{creaturesPage,classicPage});
   var head=Table(3);head.Padding=new Padding(0);head.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,250));head.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));head.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,270));PercentRows(head,1);
-  var strip=new PageStrip(saurusViews){Dock=DockStyle.Fill,AccessibleName="SAURUS views",Margin=new Padding(3,2,3,2)};head.Controls.Add(strip,0,0);Tip(strip,"Creatures: design your own creatures from recordings, your mic, the SAURUS throat and noise. Classic: SAURUS's controls on the dinosaur voices and the legacy creatures.");
+  var strip=new PageStrip(saurusViews){Dock=DockStyle.Fill,AccessibleName="Creatures views",Margin=new Padding(3,2,3,2)};head.Controls.Add(strip,0,0);Tip(strip,"Designer: design your own creatures from recordings, your mic, the SAURUS throat and noise. Classic: SAURUS's controls on the dinosaur voices and the legacy creatures.");
   legacyToggle=new SoftToggle{Text="Show legacy creatures",Dock=DockStyle.Fill,Checked=AppSettings.Get("show_legacy","0")=="1"};legacyToggle.CheckedChanged+=(o,e)=>{AppSettings.Set("show_legacy",legacyToggle.Checked?"1":"0");if(!refreshing)RefreshCast();};head.Controls.Add(legacyToggle,2,0);Tip(legacyToggle,"Show the 43 synthesized creatures from before the designer in the creature lists (the Creature calls' creature, Creature 2 and Creature 3). Scenes that use one still play it while they are hidden. The pads always play the first eight. NightClaw remembers this.");
   shell.Controls.Add(head,0,0);shell.Controls.Add(saurusViews,0,1);
   saurusViews.SelectedIndexChanged+=(o,e)=>{if(saurusViews.SelectedTab==classicPage)RefreshSaurus();else RefreshDesigner();MicFollowPage();};
@@ -61,7 +61,7 @@ partial class NightClaw {
  void BuildCreatures(){
   sdWorker=new SdWorker();string folderError=Designs.Ensure();Designs.Scan();
   saveTimer=new System.Windows.Forms.Timer{Interval=600};saveTimer.Tick+=(o,e)=>{saveTimer.Stop();SaveDesignNow();};
-  var page=Table(3);page.Padding=new Padding(0);page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,190));page.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,190));PercentRows(page,1);creaturesPage.Controls.Add(page);
+  var page=Table(3);page.Padding=new Padding(0);page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,190));page.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,166));   /* (the right column narrower since the page rail: the middle's layer rows need the room) */PercentRows(page,1);creaturesPage.Controls.Add(page);
   // the left: creatures, sources, mic
   var left=Table(1);left.Padding=new Padding(0,0,6,0);left.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));int[] rows={24,-1,36,36,24,36,12,36};left.RowCount=rows.Length;foreach(int h in rows)left.RowStyles.Add(h<0?new RowStyle(SizeType.Percent,100):new RowStyle(SizeType.Absolute,h));page.Controls.Add(left,0,0);
   left.Controls.Add(Heading("Your creatures"),0,0);

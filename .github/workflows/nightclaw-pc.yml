@@ -248,13 +248,14 @@ jobs:
           & powershell.exe -NoProfile -ExecutionPolicy Bypass -STA -File desktop/test_ui.ps1 -BuildDirectory build/nightclaw-pc -OfflineAudio
           if ($LASTEXITCODE) { throw "Live UI regression checks failed" }
       - name: Capture every page at minimum size
+        if: ${{ !cancelled() }}   # (the pictures too when a UI check fails: they show what failed)
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force build/nightclaw-pc/interface-preview | Out-Null
           $p = Start-Process -FilePath build/nightclaw-pc/NightClaw.exe -ArgumentList @("--smoke", "build/nightclaw-pc/interface-preview/instrument.png", "1008", "729") -WindowStyle Hidden -Wait -PassThru
           if ($p.ExitCode) { throw "UI screenshots failed" }
       - name: Screenshots in the log
-        if: ${{ inputs.screenshots_in_log }}
+        if: ${{ !cancelled() && inputs.screenshots_in_log }}
         shell: pwsh
         run: |
           foreach ($f in Get-ChildItem build/nightclaw-pc/interface-preview/*.png) {
