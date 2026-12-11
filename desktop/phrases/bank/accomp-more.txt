@@ -688,7 +688,7 @@ family accomp.statement.harmonica-chord-02
   idea        0/6 2/2 4/8 2/6 4/2 2/8
   answer      0/6 2/2 4/8 2/6 0/10
   restrained  0/14 4/2 2/16
-  intense     0/4 2/2 4/2 5/4 4/4 2/4 4/2 5/2 4/4 2/8
+  intense     0/4 2/2 4/2 5/4 4/4 2/4 4/2 7/2 4/4 2/8
 
 family accomp.statement.spanish-arp-02
   scales   7
@@ -696,8 +696,8 @@ family accomp.statement.spanish-arp-02
   job      statement
   mood     western dark tense
   tempo    fast
-  idea        0/2 1/2 4/2 1/2 0/2 1/2 4/2 1/2 0/4 1/2 4/2 2/8
-  answer      0/2 1/2 4/2 1/2 0/2 1/2 4/2 1/2 0/16
+  idea        0/2 1/2 4/2 1/2 0/2 2/2 4/2 1/2 0/4 1/2 4/2 2/8
+  answer      0/2 1/2 4/2 1/2 0/2 2/2 4/2 1/2 0/16
   restrained  0/4 1/4 4/4 2/4
   intense     0/2 1/2 4/2 1/2 0/2 1/2 4/2 7/2 8/2 7/2 4/2 1/2 0/2 1/2 2/4
 
@@ -1013,7 +1013,7 @@ family accomp.suspension.desert-heat-02
   idea        0/6 1/10 0/8 2/8
   answer      0/8 1/8 0/8 -3/8
   restrained  0/22 1/2 0/8
-  intense     0/4 1/4 0/4 1/4 2/4 1/4 0/8
+  intense     0/4 1/4 0/4 -1/4 0/4 2/4 0/8
 
 family accomp.suspension.lone-chord-02
   part     accomp
@@ -1776,7 +1776,7 @@ family accomp.arrival.lonesome-close-02
   idea        2/8 1/4 0/4 -1/4 0/12
   answer      2/8 1/4 0/4 -1/4 -3/12
   restrained  2/20 0/12
-  intense     2/4 3/4 2/4 1/4 0/4 -1/4 -2/4 -1/4 0/8
+  intense     2/4 3/4 2/4 1/4 0/4 -1/4 -3/4 -2/4 0/8
 
 
 # ---------------------------------------------------------------- transition
@@ -2115,10 +2115,10 @@ family accomp.transition.dust-storm-arp-02
   job      transition
   mood     western tense dark
   tempo    fast
-  idea        0/2 1/2 4/2 1/2 0/2 1/2 4/2 1/2 0/2 1/2 4/4 4/8
-  answer      0/2 1/2 4/2 1/2 0/2 1/2 4/2 1/2 4/16
+  idea        0/2 1/2 4/2 2/2 0/2 1/2 4/2 1/2 0/2 1/2 4/4 4/8
+  answer      0/2 1/2 4/2 2/2 0/2 1/2 4/2 1/2 4/16
   restrained  0/4 4/4 2/4 4/4
-  intense     0/2 1/2 4/2 1/2 0/2 1/2 4/2 1/2 0/2 1/2 4/2 7/2 8/2 7/2 4/4
+  intense     0/2 1/2 4/2 2/2 0/2 1/2 4/2 1/2 0/2 1/2 4/2 7/2 8/2 7/2 4/4
 
 family accomp.transition.any-turn-02
   part     accomp
@@ -2447,7 +2447,7 @@ family accomp.withdrawal.west-wind-fade-02
   idea        4/8 2/8 4/4 2/4 0/32
   answer      4/8 2/8 4/4 2/4 4/32
   restrained  4/20 0/32
-  intense     4/4 5/4 4/4 2/4 4/2 5/2 4/2 2/2 0/32
+  intense     4/4 5/4 4/4 2/4 4/2 7/2 4/2 2/2 0/32
 
 family accomp.withdrawal.campfire-out-02
   part     accomp
@@ -2468,7 +2468,7 @@ family accomp.withdrawal.lone-rider-fade-02
   idea        4/8 3/8 2/4 1/4 0/32
   answer      4/8 3/8 2/8 1/4 0/4 -3/32
   restrained  4/16 1/4 0/32
-  intense     4/4 5/4 4/4 3/4 2/4 1/4 0/4 -1/4 0/32
+  intense     4/4 5/4 4/4 3/4 2/4 0/4 1/4 -1/4 0/32
 
 family accomp.withdrawal.church-fade-02
   part     accomp
@@ -2881,7 +2881,7 @@ family accomp.answer.flamenco-reply-02
   tempo    fast
   answers  transition statement
   idea        4/2 1/2 0/2 1/2 4/4 1/2 0/4
-  answer      4/2 1/2 0/2 1/2 4/2 1/2 4/4
+  answer      4/2 1/2 0/2 1/2 4/2 2/2 4/4
   restrained  4/4 1/4 0/8
   intense     4/2 1/2 0/2 1/2 4/2 7/2 8/2 7/2 4/2 1/2 0/4
 

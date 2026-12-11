@@ -2351,7 +2351,7 @@ family bass.withdrawal.riders-gone-02
   job      withdrawal
   mood     western still
   tempo    mid
-  idea        0/4 4/4 0/4 -3/4 0/8 r/8 -3/8 r/8 0/16
+  idea        0/4 4/4 0/4 -3/4 0/8 r/8 -5/8 r/8 0/16
   answer      0/4 4/4 0/4 -3/4 0/8 r/8 -3/24
   restrained  0/8 -3/8 r/16 0/16
   intense     0/2 0/2 4/4 0/2 0/2 -3/4 0/4 2/4 r/8 -3/8 r/8 0/16
@@ -2375,7 +2375,7 @@ family bass.withdrawal.last-standoff-02
   idea        0/4 0/4 1/4 0/4 r/8 0/4 1/4 0/4 -3/4 -2/4 -3/12
   answer      0/4 0/4 1/4 0/4 r/8 0/4 1/4 0/16
   restrained  0/8 1/4 0/4 r/8 -3/24
-  intense     0/2 0/2 1/2 0/2 0/2 0/2 1/2 0/2 r/8 0/2 1/2 2/2 1/2 0/4 -1/4 -2/4 -3/12
+  intense     0/2 0/2 1/2 0/2 0/2 0/2 1/2 0/2 r/8 0/2 1/2 2/2 4/2 2/4 0/4 -1/4 -3/12
 
 family bass.withdrawal.sunset-ride-02
   part     bass
@@ -2395,7 +2395,7 @@ family bass.withdrawal.boots-off-02
   idea        0/12 -3/4 -2/4 -3/12 r/8 0/24
   answer      0/12 -3/4 -2/4 -3/12 r/8 -3/24
   restrained  0/16 r/16 0/16
-  intense     0/4 0/4 -3/4 -1/4 0/4 -1/4 -3/8 r/8 -3/4 -1/4 0/16
+  intense     0/4 0/4 -3/4 -1/4 0/4 -1/4 -3/8 r/8 -3/4 -2/4 0/16
 
 family bass.withdrawal.any-settle-02
   part     bass
@@ -2788,7 +2788,7 @@ family bass.answer.lament-reply-02
   idea        2/8 1/4 0/4 -1/4 -2/4 -3/8
   answer      2/8 1/4 0/4 -1/4 -2/4 0/8
   restrained  2/12 0/4 -3/16
-  intense     2/4 3/4 2/4 1/4 0/4 -1/4 -2/4 -3/4 -4/4 -3/8
+  intense     2/4 3/4 2/4 1/4 0/4 -1/4 -3/4 -2/4 -4/4 -3/8
 
 family bass.answer.any-answer-02
   part     bass

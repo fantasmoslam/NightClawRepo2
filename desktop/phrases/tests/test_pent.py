@@ -57,12 +57,12 @@ def main():
         c = os.path.join(d, "t.c")
         with open(c, "w") as f:
             f.write('#include <stdio.h>\n#include "phrase_pent.h"\n'
-                    "typedef struct { int n; int8_t degs[16]; int ns; int8_t sc[7], pa[7]; int cr; int16_t want[16]; } case_t;\n"
+                    "typedef struct { int n; int8_t degs[32]; int ns; int8_t sc[7], pa[7]; int cr; int16_t want[32]; } case_t;\n"
                     "static const case_t C[] = {\n")
             for degs, scale, parent, croot, want in cases:
                 f.write("{%d,{%s},%d,{%s},{%s},%d,{%s}},\n" % (len(degs), ",".join(map(str, degs)), len(scale), ",".join(map(str, scale)),
                                                           ",".join(map(str, parent)), croot, ",".join(map(str, want))))
-            f.write("};\nint main(void){unsigned i;int bad=0,k;for(i=0;i<sizeof C/sizeof C[0];i++){int16_t o[16];\n"
+            f.write("};\nint main(void){unsigned i;int bad=0,k;for(i=0;i<sizeof C/sizeof C[0];i++){int16_t o[32];\n"
                     " pb_pent_map(C[i].degs,C[i].n,C[i].sc,C[i].ns,C[i].pa,C[i].cr,o);for(k=0;k<C[i].n;k++)if(o[k]!=C[i].want[k]){\n"
                     "  if(bad<10){printf(\"FAIL case %u note %d: %d, the checker's %d\\n\",i,k,o[k],C[i].want[k]);}bad++;break;}}\n"
                     " printf(\"%u lines, %s\\n\",(unsigned)(sizeof C/sizeof C[0]),bad?\"FAILED\":\"all agree\");return bad!=0;}\n")
