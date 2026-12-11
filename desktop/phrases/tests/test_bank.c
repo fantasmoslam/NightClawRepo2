@@ -9,7 +9,9 @@
  *   in a seven-note scene its degrees as written (an octave apart at most), in any other its line's shape (the
  *   checker's five-note reading) with a note let go held by the one before; the same seed plays the same;
  *   a bank call answered by its family's answer form as written; its marks played as the voice can sound them;
- *   the answer and restraint rules (RULES.md) kept, and the keys first.
+ *   the answer and restraint rules (RULES.md) kept, and the keys first;
+ *   each palette scene (20 on) draws at least half its families of its palette's moods, over its run and four more
+ *   seeds (a run alone draws 7 to 10: too few to tell its share), 70% over all.
  * With "pools" (test_bank pools): the same with the scenes' own families loaded (pb_data.c, as the app has them):
  *   every scene's own families written for its tempo and scale; a family drawn is the hand-written bank's or the
  *   scene's own, never another scene's; the scene's own three draws in four (within chance in each scene, 65 to
@@ -60,7 +62,7 @@ static int seven(uint16_t pool)
         n += pool >> i & 1;
     return n == 7;
 }
-static int tempo_of;
+static int tempo_of, dseed = 7391;          /* (the Conductor's seed: 7391 but in the palette check's extra runs) */
 static uint16_t start(int piece, uint32_t seed, int bank, int mem)
 {
     int16_t pp[P_NPARAMS];
@@ -80,7 +82,7 @@ static uint16_t start(int piece, uint32_t seed, int bank, int mem)
     en_piece_theme(piece);
     en_drum_pattern(en_piece_beat(piece));
     en_regrow();
-    en_desktop_direction(1, 70, 85, 7391, 70);
+    en_desktop_direction(1, 70, 85, dseed, 70);
     en_desktop_direction_reset();
     en_desktop_bank(0, bank);
     en_play(1);
@@ -566,10 +568,53 @@ int main(int argc, char **argv)
             tot[k][0] += ideas, tot[k][1] += banked, tot[k][2] += drawn, tot[k][3] += fit;
         }
     }
-    {                                            /* (each new scene's draws are few: at least half each, 70% in all) */
+    {                                            /* (a scene's own run draws 7 to 10 families, too few for a share:
+                                                  * PAL_RUNS more seeds and Conductor seeds each at Bank 100, run four
+                                                  * scenes at a time, each from a fresh engine; then at least half in
+                                                  * each scene and 70% in all) */
+        enum { PAL_RUNS = 4, PAL_W = 4 };
+        struct { int fails, checks, hit[EN_NPIECES], n[EN_NPIECES]; } r;
+        int w, fd[PAL_W][2], up = 0;
+        fflush(stdout);
+        for (w = 0; w < PAL_W; w++) {
+            if (pipe(fd[w]))
+                break;
+            if (!fork()) {
+                int i;
+                fails = checks = 0;
+                memset(mood_hit, 0, sizeof mood_hit), memset(mood_n, 0, sizeof mood_n);
+                for (s = 20 + w; s < EN_NPIECES; s += PAL_W)
+                    for (i = 0; i < PAL_RUNS; i++) {
+                        int a = 0, b2 = 0, c = 0, d = 0;
+                        dseed = 7391 + 977 * (i + 1);
+                        run(s, 7391 + 131 * (i + 1), 100, 0, &a, &b2, &c, &d);
+                    }
+                r.fails = fails, r.checks = checks;
+                memcpy(r.hit, mood_hit, sizeof r.hit), memcpy(r.n, mood_n, sizeof r.n);
+                fflush(stdout);
+                _exit(write(fd[w][1], &r, sizeof r) != (ssize_t)sizeof r);
+            }
+            close(fd[w][1]);                     /* (a run that dies: its read ends, not waits) */
+            up++;
+        }
+        CHECK(up == PAL_W, "the palette check's %d runs started (%d of %d)", PAL_W, up, PAL_W);
+        for (w = 0; w < up; w++) {
+            const int ok = read(fd[w][0], &r, sizeof r) == (ssize_t)sizeof r;
+            CHECK(ok, "the palette check's run %d reported", w);
+            if (ok) {
+                fails += r.fails, checks += r.checks;
+                for (s = 20; s < EN_NPIECES; s++)
+                    mood_hit[s] += r.hit[s], mood_n[s] += r.n[s];
+            }
+            close(fd[w][0]);
+        }
+        while (wait(NULL) > 0)
+            ;
+    }
+    {                                            /* (at least half in each palette scene, 70% in all) */
         int hit = 0, n = 0;
         for (s = 20; s < EN_NPIECES; s++) {
-            CHECK(mood_n[s] >= 5 && 100 * mood_hit[s] >= 50 * mood_n[s], "%s: %d of %d families of its palette's moods",
+            CHECK(mood_n[s] >= 20 && 100 * mood_hit[s] >= 50 * mood_n[s], "%s: %d of %d families of its palette's moods",
                   en_piece_name(s), mood_hit[s], mood_n[s]);
             hit += mood_hit[s], n += mood_n[s];
         }
