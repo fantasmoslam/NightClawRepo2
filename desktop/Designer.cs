@@ -61,7 +61,7 @@ partial class NightClaw {
  void BuildCreatures(){
   sdWorker=new SdWorker();string folderError=Designs.Ensure();Designs.Scan();
   saveTimer=new System.Windows.Forms.Timer{Interval=600};saveTimer.Tick+=(o,e)=>{saveTimer.Stop();SaveDesignNow();};
-  var page=Table(3);page.Padding=new Padding(0);page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,174));page.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,174));   /* (the side columns narrower since the page rail: the middle's layer rows need the room) */PercentRows(page,1);creaturesPage.Controls.Add(page);
+  var page=Table(3);page.Padding=new Padding(0);page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,190));page.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,166));   /* (the right column narrower since the page rail: the middle's layer rows need the room) */PercentRows(page,1);creaturesPage.Controls.Add(page);
   // the left: creatures, sources, mic
   var left=Table(1);left.Padding=new Padding(0,0,6,0);left.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));int[] rows={24,-1,36,36,24,36,12,36};left.RowCount=rows.Length;foreach(int h in rows)left.RowStyles.Add(h<0?new RowStyle(SizeType.Percent,100):new RowStyle(SizeType.Absolute,h));page.Controls.Add(left,0,0);
   left.Controls.Add(Heading("Your creatures"),0,0);

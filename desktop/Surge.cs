@@ -74,5 +74,5 @@ partial class NightClaw {
   voiceRow.ResumeLayout(true);right.ResumeLayout(true);
   if(surge)RefreshSurgeRow();}
  static void SetColumn(TableLayoutPanel t,int i,ColumnStyle c){var o=t.ColumnStyles[i];if(o.SizeType!=c.SizeType||o.Width!=c.Width)t.ColumnStyles[i]=c;}
- void ShowSoundRow(int r,bool on,int height){float want=on?Px(height):0;var o=right.RowStyles[r];if(o.SizeType!=SizeType.Absolute||o.Height!=want)right.RowStyles[r]=new RowStyle(SizeType.Absolute,want);var c=soundRowControls[r];if(c!=null&&c.Visible!=on)c.Visible=on;}
+ void ShowSoundRow(int r,bool on,int height){float want=on?Px(height):0;var o=right.RowStyles[r];if(o.SizeType!=SizeType.Absolute||o.Height!=want)right.RowStyles[r]=new RowStyle(SizeType.Absolute,want);var c=soundRowControls[r];if(c!=null)c.Visible=on;}   // (set each time: Visible reads false while the window is hidden, so a comparison would skip it)
 }

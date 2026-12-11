@@ -76,7 +76,7 @@ partial class NightClaw : Form {
   var body=Table(2);body.Padding=new Padding(0);body.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,140));body.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));PercentRows(body,1);root.Controls.Add(body,0,1);
   rail=new PageRail(tabs,new[]{"Sound","Music","Play","Setup"},new[]{new[]{0,6},new[]{1,2},new[]{4},new[]{5,3}}){Dock=DockStyle.Top};Tip(rail,"The pages. Up and Down arrows move between them.");
   var nav=new Panel{Dock=DockStyle.Fill,BackColor=Dark,Margin=new Padding(0,0,4,0)};
-  state=TextLabel("Stopped",12,Ui.Muted);state.TextAlign=ContentAlignment.TopLeft;state.AutoEllipsis=false;state.Padding=new Padding(10,0,0,0);
+  state=TextLabel("Stopped",12,Ui.Muted);state.TextAlign=ContentAlignment.TopLeft;state.AutoEllipsis=false;state.Padding=new Padding(7,0,0,0);
   nowTitle=TextLabel("Now",12,PageRail.GroupInk);nowTitle.Dock=DockStyle.Top;nowTitle.Padding=new Padding(7,0,0,0);nowTitle.TextAlign=ContentAlignment.BottomLeft;
   nav.Controls.Add(state);nav.Controls.Add(nowTitle);nav.Controls.Add(rail);   /* (docked last to first: the rail at the top, Now under it, the status filling the rest) */
   body.Controls.Add(nav,0,0);body.Controls.Add(tabs,1,0);
