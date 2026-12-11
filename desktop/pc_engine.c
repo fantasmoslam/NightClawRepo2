@@ -79,6 +79,10 @@ API int pc_bank_own(int scene){int lo,hi;if(scene<0)return bank_own;if(scene>=NP
 API int pc_direction_get(int p){return p==0?direction.enabled:p==1?direction.strength:p==2?direction.space:p==3?direction.seed:p==4?direction.development:-1;}
 API int pc_direction_stat(int p){int v;pc_lock();v=en_desktop_direction_stat(p);pc_unlock();return v;}
 API int pc_direction_preview(int bar){return direction_role(&direction,(uint32_t)bar);}
+/* bar's place in the Conductor's forms (field 0 the stage's kind, 1 the form, 2 the stage in it, 3 its stages, 4 its first
+ * bar), as the plan strip draws them */
+API int pc_direction_where(int bar,int field){direction_pos w;direction_where(&direction,(uint32_t)(bar<0?0:bar),&w);return field==0?w.kind:field==1?w.form:field==2?w.index:field==3?w.count:field==4?w.start:-1;}
+API const char *pc_direction_form_name(int form){return form>=0&&form<DIRECTION_NFORM?DIRECTION_FORMS[form].name:"";}
 API void pc_direction_set(int p,int v){
  pc_lock();
  if(p==0){direction.enabled=!!v;if(direction.enabled){if(planner.enabled)release_note();planner.enabled=0;en_lead_auto(1);}}

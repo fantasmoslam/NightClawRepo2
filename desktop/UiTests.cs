@@ -37,7 +37,7 @@ partial class NightClaw {
   using(var heading=(Font)Ui.Font(12,true).Clone())using(var small=(Font)Ui.Font(9).Clone())for(int i=0;i<8;i++){Rectangle r=PlanCard(i);int hh=TextHeight(heading),sh=TextHeight(small);
    UiCheck(PlanPad+hh+PlanLineGap+sh+PlanPad<=r.Height,"Plan card too short for its text: "+r);
    FitsText(PlanStages[i],heading,new Rectangle(0,0,r.Width-24,hh),false,"plan stage");
-   for(int role=0;role<PlanRoles.Length;role++)FitsText(PlanLine(role,i),small,new Rectangle(0,0,r.Width-24,sh),false,"plan line");}
+   for(int role=0;role<PlanRoles.Length;role++)for(int stage=i;stage<16;stage+=8)FitsText(PlanLine(role,stage),small,new Rectangle(0,0,r.Width-24,sh),false,"plan line");}   /* (a form's stages to 16: the second page's lines on the same cards) */
   tabs.SelectedIndex=5;Application.DoEvents();
   CheckMessages(midiStatus,new[]{"No MIDI inputs found. Plug in a controller, then refresh inputs.","MIDI inputs changed. Notes released; choose an input and reconnect.","Input list refreshed. Choose a controller and connect.","Connected: MPK mini Plus. Keyboard plays Lead; use MIDI Learn for knobs.","Channel 16 / CC 127 / value 127 / background input disabled"});
   CheckMessages(midiLearnStatus,new[]{MpkMapText,MidimixMapText,"Turn the knob for Creature calls - Auto chance through part of its range. Pedal and panic are reserved.","Press a pad, key or button for Action - Conductor on / off. Pedal and panic are reserved.","Select a target, press Learn knob, then move a controller knob."});

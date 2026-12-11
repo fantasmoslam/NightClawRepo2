@@ -2007,7 +2007,8 @@ int en_desktop_direction_stat(int field){
 #ifdef EN_HOST
  if(field==18)return (int)en_skin_hits;
 #endif
- if(field==13)return (int)(desktop_tick/64u%8u);
+ if(field==13)return direction_stage(&desktop_direction,desktop_tick/16u);
+ if(field>=19&&field<=22){direction_pos w;direction_where(&desktop_direction,desktop_tick/16u,&w);return field==19?w.form:field==20?w.index:field==21?w.count:w.start;}   /* (the form playing: which, the stage in it, its stages, its first bar) */
  if(field==14)return pe(P_DENSITY);
  if(field==15)return pe(P_LDENS);
  if(field==16)return (int)desktop_variations;
@@ -2255,13 +2256,13 @@ static void desktop_develop_sequences(void){
  int l;
  if(!desktop_home_valid){memcpy(desktop_home,sq,sizeof desktop_home);desktop_home_valid=1;}
  if(!desktop_direction.enabled||!desktop_direction.development||(sixteenth&63u)||!sixteenth)return;
- if((sixteenth/64u)%8u==5u)desktop_theme_due=1;
+ if(direction_stage(&desktop_direction,sixteenth/16u)==DS_RETURN)desktop_theme_due=1;
  for(l=0;l<2;l++)if(!lock&&!sq_written[l]&&!par[P_SMODE]){
   seq_t before=sq[l];
   uint32_t local=direction_hash((uint32_t)desktop_direction.seed^((sixteenth/64u*97u)+(uint32_t)l));
   if(!local)local=1;
   int evolve=direction_lift(&desktop_direction,sixteenth/16u,3);
-  if((sixteenth/64u)%8u==5u)sq[l]=desktop_home[l];
+  if(direction_stage(&desktop_direction,sixteenth/16u)==DS_RETURN)sq[l]=desktop_home[l];
   else if(evolve)seq_vary(&sq[l],&local,nsteps?nsteps:7,40+desktop_direction.development/2,evolve,!l);
   if(memcmp(&before,&sq[l],sizeof before))desktop_variations++;
  }
@@ -3830,7 +3831,7 @@ static void lead_plan(void)                      /* the next phrase: the group's
                                                   * block's Memory) */
 #ifdef EN_DESKTOP
         if(desktop_direction.enabled&&desktop_direction.development&&
-           ((sixteenth/64u)%8u==3u||(sixteenth/64u)%8u==6u)&&desktop_lead_stage!=sixteenth/64u&&
+           (direction_stage(&desktop_direction,sixteenth/16u)==DS_DRIVE||direction_stage(&desktop_direction,sixteenth/16u)==DS_CLIMAX)&&desktop_lead_stage!=sixteenth/64u&&
            !(ld_bank[ld_slot].cm&LD_PLAYED)){
             ld_motif_t before=ld_bank[ld_slot];
             ld_vary(&ld_bank[ld_slot]);
