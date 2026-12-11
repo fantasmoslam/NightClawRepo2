@@ -1,0 +1,453 @@
+# The chord progression bank (desktop/phrases/PROGRESSIONS.md). Degrees 0-6 are the scale's chords, I to VII, in
+# whatever mode is playing; /n holds a chord for n of the scene's chord changes; p keeps Sequence 2 on the home note
+# under it (a pedal). Every progression lands home.
+
+# ---- the major modes (Ionian, Lydian, Mixolydian) ----
+progression major.plain-01
+  modes  major
+  mood   grand still
+  tempo  any
+  chords 0 3 4 0
+progression major.arch-01
+  modes  major
+  mood   grand searching
+  tempo  any
+  chords 0 5 3 4 0
+progression major.arch-02
+  modes  major
+  mood   grand
+  tempo  mid fast
+  chords 0 4 5 3 0
+progression major.turn-01
+  modes  major
+  mood   searching
+  tempo  any
+  chords 0 1 4 0
+progression major.turn-02
+  modes  major
+  mood   searching grand
+  tempo  any
+  chords 0 5 1 4 0
+progression major.pedal-01
+  modes  major
+  mood   still
+  tempo  slow mid
+  chords 0 3p 4p 0
+progression major.rise-01
+  modes  major
+  mood   grand searching
+  tempo  any
+  chords 0 2 3 4 0
+progression major.plagal-01
+  modes  major
+  mood   still grand
+  tempo  slow mid
+  chords 0 4 3 0
+progression major.circle-01
+  modes  major
+  mood   searching
+  tempo  mid fast
+  chords 0 5 2 3 0 4 0
+progression major.lift-01
+  modes  major
+  mood   grand
+  tempo  any
+  chords 0 3 5 4 0
+progression major.late-01
+  modes  major
+  mood   searching
+  tempo  any
+  chords 3 4 0
+progression major.late-02
+  modes  major
+  mood   searching still
+  tempo  any
+  chords 5 3 4 0
+progression major.circle-02
+  modes  major
+  mood   searching grand
+  tempo  mid fast
+  chords 0 2 5 1 4 0
+progression major.long-01
+  modes  major
+  mood   grand
+  tempo  slow mid
+  chords 0 5 3 1 4/2 0
+progression major.hold-01
+  modes  major
+  mood   still
+  tempo  slow
+  chords 0/2 3/2 0
+progression major.answer-01
+  modes  major
+  mood   grand searching
+  tempo  any
+  chords 0 4 0 3 4 0
+progression mixo.flat7-01
+  modes  mixolydian
+  mood   grand wild
+  tempo  any
+  chords 0 6 3 0
+progression mixo.flat7-02
+  modes  mixolydian
+  mood   wild grand
+  tempo  mid fast
+  chords 0 4 6 3 0
+progression mixo.flat7-03
+  modes  mixolydian
+  mood   searching
+  tempo  any
+  chords 0 6 0 3 6 0
+progression lydian.float-01
+  modes  lydian
+  mood   still searching
+  tempo  slow mid
+  chords 0 1p 0 1p 0
+progression lydian.float-02
+  modes  lydian
+  mood   searching grand
+  tempo  any
+  chords 0 1 4 1 0
+progression lydian.float-03
+  modes  lydian
+  mood   still grand
+  tempo  slow mid
+  chords 0 1 6 4 0
+
+# ---- the minor modes (Dorian, Phrygian, Aeolian, harmonic minor, Phrygian dominant) ----
+progression minor.descent-01
+  modes  minor
+  mood   dark searching
+  tempo  any
+  chords 0 6 5 4 0
+progression minor.descent-02
+  modes  minor
+  mood   dark still
+  tempo  slow mid
+  chords 0 6p 5p 6p 0
+progression minor.descent-03
+  modes  minor
+  mood   dark grand
+  tempo  any
+  chords 0 6 5 6 0
+progression minor.epic-01
+  modes  minor
+  mood   grand dark
+  tempo  any
+  chords 0 5 6 0
+progression minor.epic-02
+  modes  minor
+  mood   grand searching
+  tempo  any
+  chords 0 2 6 3 0
+progression minor.epic-03
+  modes  minor
+  mood   grand
+  tempo  mid fast
+  chords 0 5 2 6 0
+progression minor.epic-04
+  modes  minor
+  mood   grand wild
+  tempo  fast
+  chords 5 6 0
+progression minor.plain-01
+  modes  minor
+  mood   dark
+  tempo  any
+  chords 0 3 4 0
+progression minor.plain-02
+  modes  minor
+  mood   dark tense
+  tempo  any
+  chords 0 3 0 4 0
+progression minor.plain-03
+  modes  minor
+  mood   dark searching
+  tempo  any
+  chords 0 5 3 4 0
+progression minor.step-01
+  modes  minor
+  mood   dark searching
+  tempo  any
+  chords 0 6 0 3 0
+progression minor.step-02
+  modes  minor
+  mood   searching
+  tempo  any
+  chords 0 6 3 0
+progression minor.step-03
+  modes  minor
+  mood   dark
+  tempo  any
+  chords 0 3 6 0
+progression minor.pedal-01
+  modes  minor
+  mood   still dark
+  tempo  slow mid
+  chords 0 3p 4p 0
+progression minor.pedal-02
+  modes  minor
+  mood   still dark
+  tempo  slow
+  chords 0 5p 3p 0
+progression minor.pedal-03
+  modes  minor
+  mood   tense still
+  tempo  any
+  chords 0 6p 3p 6p 0
+progression minor.late-01
+  modes  minor
+  mood   dark
+  tempo  any
+  chords 3 4 0
+progression minor.late-02
+  modes  minor
+  mood   grand dark
+  tempo  any
+  chords 5 3 4 0
+progression minor.walk-01
+  modes  minor
+  mood   searching
+  tempo  mid fast
+  chords 0 4 5 2 3 0 4 0
+progression minor.walk-02
+  modes  minor
+  mood   searching dark
+  tempo  any
+  chords 0 2 3 4/2 0
+progression minor.walk-03
+  modes  minor
+  mood   dark grand
+  tempo  any
+  chords 0 5 3 6 0
+progression minor.wild-01
+  modes  minor
+  mood   wild dark
+  tempo  fast
+  chords 0 6 5 6 5 6 0
+progression minor.wild-02
+  modes  minor
+  mood   wild tense
+  tempo  mid fast
+  chords 0 3 0 6 5 0
+progression minor.hold-01
+  modes  minor
+  mood   still dark
+  tempo  slow
+  chords 0/2 5/2 0
+progression minor.hold-02
+  modes  minor
+  mood   still searching
+  tempo  slow mid
+  chords 0/2 3 6 0
+progression dorian.rise-01
+  modes  dorian
+  mood   searching
+  tempo  any
+  chords 0 3 0 3 6 0
+progression dorian.rise-02
+  modes  dorian
+  mood   searching still
+  tempo  any
+  chords 0 1 3 0
+progression dorian.rise-03
+  modes  dorian
+  mood   searching grand
+  tempo  mid fast
+  chords 0 3 1 4 0
+progression phrygian.shadow-01
+  modes  phrygian
+  mood   tense dark
+  tempo  any
+  chords 0 1 0
+progression phrygian.shadow-02
+  modes  phrygian
+  mood   dark tense
+  tempo  any
+  chords 0 1 6 0
+progression phrygian.shadow-03
+  modes  phrygian
+  mood   dark
+  tempo  any
+  chords 0 5 1 0
+progression phrygian.shadow-04
+  modes  phrygian
+  mood   dark grand
+  tempo  slow mid
+  chords 0 6 5 1 0
+progression phrygian.shadow-05
+  modes  phrygian
+  mood   tense
+  tempo  slow mid
+  chords 0 1p 6p 1p 0
+progression harmonic.cadence-01
+  modes  harmonic
+  mood   dark tense
+  tempo  any
+  chords 0 3 4 0
+progression harmonic.cadence-02
+  modes  harmonic
+  mood   tense grand
+  tempo  any
+  chords 0 5 4 0
+progression harmonic.cadence-03
+  modes  harmonic
+  mood   dark grand
+  tempo  slow mid
+  chords 0 5 3 4/2 0
+
+# ---- any mode: short, slow turns that suit every scale ----
+progression any.sway-01
+  modes  any
+  mood   still
+  tempo  any
+  chords 0 3 0
+progression any.sway-02
+  modes  any
+  mood   still searching
+  tempo  any
+  chords 0 4/2 0
+progression any.sway-03
+  modes  any
+  mood   still dark
+  tempo  slow mid
+  chords 0 3p 0
+progression any.drift-01
+  modes  any
+  mood   searching
+  tempo  any
+  chords 0 5 3 0
+progression any.drift-02
+  modes  any
+  mood   searching
+  tempo  any
+  chords 0 3 5 0
+progression any.drift-03
+  modes  any
+  mood   still
+  tempo  slow mid
+  chords 0 5p 3p 0
+progression any.drift-04
+  modes  any
+  mood   searching grand
+  tempo  any
+  chords 0 2 5 3 4 0
+progression any.drift-05
+  modes  any
+  mood   grand
+  tempo  any
+  chords 0 4 3 0
+
+# ---- western (the twelve western scenes only) ----
+progression western.trail-01
+  modes  minor
+  mood   western dark
+  tempo  any
+  chords 0 6 5 4 0
+progression western.trail-02
+  modes  harmonic
+  mood   western tense
+  tempo  any
+  chords 0 5 4 0
+progression western.trail-03
+  modes  harmonic
+  mood   western dark
+  tempo  slow mid
+  chords 0 3 4/2 0
+progression western.dust-01
+  modes  phrygdom
+  mood   western tense
+  tempo  any
+  chords 0 1 0
+progression western.dust-02
+  modes  phrygdom
+  mood   western tense grand
+  tempo  any
+  chords 0 1 6 0
+progression western.dust-03
+  modes  phrygdom
+  mood   western dark
+  tempo  slow mid
+  chords 0 6 1 0
+progression western.dust-04
+  modes  phrygdom
+  mood   western wild
+  tempo  mid fast
+  chords 0 3 1 0
+progression western.dust-05
+  modes  phrygdom
+  mood   western still
+  tempo  slow
+  chords 0 1p 0/2
+progression western.open-01
+  modes  major
+  mood   western grand
+  tempo  any
+  chords 0 3 0 4 0
+progression western.open-02
+  modes  mixolydian
+  mood   western grand still
+  tempo  any
+  chords 0 6 3 0
+progression western.open-03
+  modes  minor
+  mood   western grand
+  tempo  any
+  chords 0 5 6 0
+progression western.grave-01
+  modes  minor
+  mood   western dark still
+  tempo  slow
+  chords 0 6p 5p 0
+
+# ---- more for the thinner modes and moods ----
+progression lydian.float-04
+  modes  lydian
+  mood   searching
+  tempo  any
+  chords 0 4 1 0
+progression lydian.float-05
+  modes  lydian
+  mood   grand searching
+  tempo  mid fast
+  chords 0 5 1 4 0
+progression lydian.float-06
+  modes  lydian
+  mood   still
+  tempo  slow
+  chords 0/2 6 1 0
+progression lydian.float-07
+  modes  lydian
+  mood   grand wild
+  tempo  fast
+  chords 0 1 2 1 0
+progression dorian.rise-04
+  modes  dorian
+  mood   searching dark
+  tempo  any
+  chords 0 6 3 4 0
+progression dorian.rise-05
+  modes  dorian
+  mood   still searching
+  tempo  slow mid
+  chords 0 3p 0/2
+progression dorian.rise-06
+  modes  dorian
+  mood   wild searching
+  tempo  fast
+  chords 0 3 6 3 0
+progression major.drive-01
+  modes  major
+  mood   wild grand
+  tempo  fast
+  chords 0 4 3 4 0
+progression minor.drive-01
+  modes  minor
+  mood   wild dark
+  tempo  fast
+  chords 0 5 6 5 0
+progression minor.drive-02
+  modes  minor
+  mood   wild tense
+  tempo  mid fast
+  chords 0 6 0 5 6 0

@@ -6,6 +6,9 @@ internal static class Engine {
  [DllImport("nightclaw-engine.dll",CallingConvention=CallingConvention.Cdecl)] public static extern int pc_direction_stat(int p);
  [DllImport("nightclaw-engine.dll",CallingConvention=CallingConvention.Cdecl)] public static extern int pc_direction_preview(int bar);
  [DllImport("nightclaw-engine.dll",CallingConvention=CallingConvention.Cdecl)] public static extern int pc_direction_where(int bar,int field);
+ [DllImport("nightclaw-engine.dll",CallingConvention=CallingConvention.Cdecl)] public static extern int pc_prog_get();
+ [DllImport("nightclaw-engine.dll",CallingConvention=CallingConvention.Cdecl)] public static extern void pc_prog_set(int v);
+ [DllImport("nightclaw-engine.dll",CallingConvention=CallingConvention.Cdecl)] public static extern int pc_prog_stat(int field);
  [DllImport("nightclaw-engine.dll",CallingConvention=CallingConvention.Cdecl)] static extern IntPtr pc_direction_form_name(int form);
  public static string FormName(int form){return Marshal.PtrToStringAnsi(pc_direction_form_name(form));}
  [DllImport("nightclaw-engine.dll",CallingConvention=CallingConvention.Cdecl)] public static extern int pc_bank_get(int part);
