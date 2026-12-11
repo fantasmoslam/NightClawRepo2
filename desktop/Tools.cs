@@ -10,7 +10,7 @@ partial class NightClaw {
  string PtrName(IntPtr p){return Marshal.PtrToStringAnsi(p);}
  void BuildTools(){EnsureMidiCatalog();
   toolsTab=new TabPage("Engine"){BackColor=Dark};performTab=new TabPage("Perform"){BackColor=Dark};tabs.TabPages.Add(toolsTab);tabs.TabPages.Add(performTab);
-  var split=Columns(250,-100);toolsTab.Controls.Add(split);
+  var split=Columns(290,-100);toolsTab.Controls.Add(split);
   var treeCard=Card(1);treeCard.Padding=new Padding(8,10,4,10);split.Controls.Add(treeCard,0,0);
   toolTree=new TreeView{Dock=DockStyle.Fill,BackColor=PanelColor,ForeColor=Bone,Font=Ui.Font(12),ItemHeight=32,HideSelection=false,BorderStyle=BorderStyle.None};treeCard.Controls.Add(toolTree,0,0);PercentRows(treeCard,1);
   var right=Card(1);right.Padding=new Padding(12,8,12,8);Rows(right,36,52,-100,52);split.Controls.Add(right,1,0);
@@ -49,7 +49,7 @@ partial class NightClaw {
   c.CheckedChanged+=(s,e)=>{if(toolsRefreshing)return;int current=gestures.Base(kind);gestures.SetBase(kind,c.Checked?current|flag:current&~flag);};transientChecks.Add(c);return c;
  }
  void ToolHold(Control panel,string text,int kind,int flag){
-  var b=(SoftButton)Btn(text);b.Pad=true;b.Margin=new Padding(2);bool held=false;string source="mouse:"+(++gestureSerial);
+  var b=(SoftButton)Btn(text);b.Pad=true;b.Margin=new Padding(1,2,1,2);bool held=false;string source="mouse:"+(++gestureSerial);
   b.MouseDown+=(s,e)=>{if(e.Button==MouseButtons.Left){held=true;b.Capture=true;gestures.Acquire(source,kind,flag,flag);b.BackColor=Red;}};
   Action release=()=>{if(!held)return;held=false;gestures.Release(source);b.BackColor=PanelColor;};
   heldToolReleases.Add(release);
@@ -67,7 +67,7 @@ partial class NightClaw {
  // the one-click actions (UI pass, 11 December 2026: the three banks laid out together, no tabs to switch).
  void BuildPerform(){
   var root=Table(1);root.Padding=new Padding(0);Rows(root,226,206,-100);performTab.Controls.Add(root);
-  var rowA=Columns(300,-100);root.Controls.Add(rowA,0,0);
+  var rowA=Columns(340,-100);root.Controls.Add(rowA,0,0);
   var macroCard=Card(1);macroCard.Padding=new Padding(10,6,10,8);Rows(macroCard,30,-100);var mh=Columns(-100,120);mh.Controls.Add(CardTitle("Macros"),0,0);var mhint=Hint("Centre is off");mhint.TextAlign=ContentAlignment.MiddleRight;mh.Controls.Add(mhint,1,0);macroCard.Controls.Add(mh,0,0);
   var macros=ButtonGrid(4,1);Rows(macros,26,-100,26);string[] labels={"Filter","Dub","Energy","Space"};
   for(int i=0;i<4;i++){int id=i;var m=MakeSlider(labels[i],-50,50,0,Bone,v=>Engine.pc_macro_set(id,v),v=>v.ToString("+0;-0;0"),false);m.Bar.Vertical=true;m.Bar.Margin=new Padding(0,4,0,4);m.Name.TextAlign=m.Value.TextAlign=ContentAlignment.MiddleCenter;m.Name.Margin=m.Value.Margin=new Padding(0);Tip(m.Bar,HelpText(labels[i]+" macro"));macros.Controls.Add(m.Name,i,0);macros.Controls.Add(m.Bar,i,1);macros.Controls.Add(m.Value,i,2);macroRows.Add(m);}
@@ -78,7 +78,7 @@ partial class NightClaw {
    var c=ToolStep("Mute",2,masks[i]);c.AccessibleName="Mute "+partNames[i];c.Dock=DockStyle.Fill;c.Margin=new Padding(3,2,3,2);Tip(c,"Silence "+partNames[i]+" until switched back on.");mix.Controls.Add(c,1,i);
    ToolSolo(mix,"Solo",masks[i]);var solo=mix.Controls[mix.Controls.Count-1];solo.AccessibleName="Solo "+partNames[i];solo.Margin=new Padding(3,2,3,2);mix.SetCellPosition(solo,new TableLayoutPanelCellPosition(2,i));Tip(solo,"Hold to hear only "+partNames[i]+". Let go to bring the rest back.");}
   partCard.Controls.Add(mix,0,1);rowA.Controls.Add(partCard,1,0);
-  var fxCard=Card(1);fxCard.Padding=new Padding(8,6,8,8);Rows(fxCard,30,-100,-100,8,-100);var fh=Columns(-100,330);fh.Controls.Add(CardTitle("Effects & moves"),0,0);var fhint=Hint("Hold a pad. Let go to return.");fhint.TextAlign=ContentAlignment.MiddleRight;fh.Controls.Add(fhint,1,0);fxCard.Controls.Add(fh,0,0);
+  var fxCard=Card(1);fxCard.Padding=new Padding(4,6,4,8);fxCard.Margin=new Padding(3,5,3,5);Rows(fxCard,30,-100,-100,8,-100);var fh=Columns(-100,330);fh.Controls.Add(CardTitle("Effects & moves"),0,0);var fhint=Hint("Hold a pad. Let go to return.");fhint.TextAlign=ContentAlignment.MiddleRight;fh.Controls.Add(fhint,1,0);fxCard.Controls.Add(fh,0,0);
   var effects1=ButtonGrid(8,1);var effects2=ButtonGrid(8,1);var moves=ButtonGrid(8,1);fxCard.Controls.Add(effects1,0,1);fxCard.Controls.Add(effects2,0,2);fxCard.Controls.Add(moves,0,4);for(int i=0;i<16;i++)ToolHold(i<8?effects1:effects2,PtrName(Engine.pc_fx_name(i)),3,1<<i);
   ToolHold(moves,"Rise",4,1);ToolHold(moves,"Close",4,2);ToolHold(moves,"Transpose",4,4);ToolHold(moves,"Drop sequences",5,8);ToolHold(moves,"Echo move",5,16);ToolHold(moves,"Sweep move",5,1);ToolHold(moves,"Open move",5,2);ToolHold(moves,"Close move",5,4);root.Controls.Add(fxCard,0,1);
   var rowC=Columns(250,-100);root.Controls.Add(rowC,0,2);

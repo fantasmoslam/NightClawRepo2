@@ -36,7 +36,7 @@ sealed class SoftButton:Button {
  // look unlike the one-click buttons. Edge: the outline at rest (the creature pads' sulfur), else the line colour.
  public bool Pad;public Color Edge=Color.Empty;
  // where the caption is drawn, and how (the layout test measures the caption the same way)
- public Rectangle TextBox{get{int side=Pad?2:Width<145?3:12;return new Rectangle(side,3,Width-2*side,Height-6);}}
+ public Rectangle TextBox{get{int side=Pad?1:Width<145?3:12;return new Rectangle(side,3,Width-2*side,Height-6);}}
  public TextFormatFlags TextFlags{get{return TextFormatFlags.HorizontalCenter|TextFormatFlags.VerticalCenter|TextFormatFlags.EndEllipsis|(Text.IndexOf(' ')>=0&&Width<145?TextFormatFlags.WordBreak:0);}}
  public SoftButton(){SetStyle(ControlStyles.UserPaint|ControlStyles.AllPaintingInWmPaint|ControlStyles.OptimizedDoubleBuffer|ControlStyles.ResizeRedraw,true);FlatStyle=FlatStyle.Flat;FlatAppearance.BorderSize=0;BackColor=Ui.Card;ForeColor=Ui.Ink;Font=Ui.Font(10);AutoSize=false;Cursor=Cursors.Hand;Margin=new Padding(3);MinimumSize=new Size(0,28);Height=36;UseVisualStyleBackColor=false;}
  protected override void OnMouseEnter(EventArgs e){hover=true;Invalidate();base.OnMouseEnter(e);}protected override void OnMouseLeave(EventArgs e){hover=false;Invalidate();base.OnMouseLeave(e);}protected override void OnGotFocus(EventArgs e){Invalidate();base.OnGotFocus(e);}protected override void OnLostFocus(EventArgs e){Invalidate();base.OnLostFocus(e);}
@@ -164,7 +164,7 @@ sealed class PageRail:Control {
  public Rectangle ItemRect(int page){int y=Top;foreach(var g in groupPages){y+=GroupHeight;foreach(int p in g){if(p==page)return new Rectangle(0,y,Width-2,ItemHeight);y+=ItemHeight+2;}}return Rectangle.Empty;}
  public int Needed{get{int h=Top;foreach(var g in groupPages)h+=GroupHeight+g.Length*(ItemHeight+2);return h+4;}}
  public string Caption(int page){return pages.TabPages[page].Text;}
- public const int TextSide=12;
+ public const int TextSide=10;
  protected override void OnPaint(PaintEventArgs e){var g=e.Graphics;g.Clear(Ui.Bg);g.SmoothingMode=SmoothingMode.AntiAlias;
   for(int k=0;k<groupNames.Length;k++)Ui.Text(g,groupNames[k],Font,GroupInk,GroupRect(k),TextFormatFlags.Bottom|TextFormatFlags.Left);
   foreach(int p in Order){if(p>=pages.TabCount)continue;Rectangle r=ItemRect(p);bool sel=p==pages.SelectedIndex;var rf=new RectangleF(r.X+1,r.Y+1,r.Width-2,r.Height-2);

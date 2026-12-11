@@ -66,13 +66,13 @@ partial class NightClaw {
  // place of its own voices while Surge plays; Creature 2 and 3 for the Creature calls. Rows not used close.
  void LayoutVoiceRow(){bool calls=selected==6,surge=SurgeTrack,slot=selected<4;
   right.SuspendLayout();voiceRow.SuspendLayout();   /* (one layout, and only the rows and columns that change) */
-  SetColumn(voiceRow,1,surge?new ColumnStyle(SizeType.Absolute,0):new ColumnStyle(SizeType.Percent,100));SetColumn(voiceRow,2,surge?new ColumnStyle(SizeType.Percent,44):new ColumnStyle(SizeType.Absolute,0));SetColumn(voiceRow,3,surge?new ColumnStyle(SizeType.Percent,56):new ColumnStyle(SizeType.Absolute,0));
+  SetColumn(voiceRow,1,surge?new ColumnStyle(SizeType.Absolute,0):new ColumnStyle(SizeType.Percent,100));SetColumn(voiceRow,2,new ColumnStyle(SizeType.Absolute,surge?Px(140):0));SetColumn(voiceRow,3,surge?new ColumnStyle(SizeType.Percent,100):new ColumnStyle(SizeType.Absolute,0));
   voice.Visible=!surge;surgeCat.Visible=surgePatch.Visible=surge;
   if(surge)voiceLabel.Text="Patch";
   ShowSoundRow(1,slot,40);ShowSoundRow(3,calls,40);ShowSoundRow(4,calls,40);ShowSoundRow(5,slot,40);ShowSoundRow(6,slot,34);ShowSoundRow(7,slot,40);ShowSoundRow(8,slot,46);
-  instrumentHint.Text=!SurgeOn&&slot?"Surge XT is not in NightClaw's folder: these are NightClaw's own voices.":"Hover to learn. Arrow keys make small changes.";
+  instrumentHint.Text=!SurgeOn&&slot?"Surge XT is missing: NightClaw's own voices play.":"";
   voiceRow.ResumeLayout(true);right.ResumeLayout(true);
   if(surge)RefreshSurgeRow();}
  static void SetColumn(TableLayoutPanel t,int i,ColumnStyle c){var o=t.ColumnStyles[i];if(o.SizeType!=c.SizeType||o.Width!=c.Width)t.ColumnStyles[i]=c;}
- void ShowSoundRow(int r,bool on,int height){float want=on?Px(height):0;var o=right.RowStyles[r];if(o.SizeType!=SizeType.Absolute||o.Height!=want)right.RowStyles[r]=new RowStyle(SizeType.Absolute,want);var c=right.GetControlFromPosition(0,r);if(c!=null&&c.Visible!=on)c.Visible=on;}
+ void ShowSoundRow(int r,bool on,int height){float want=on?Px(height):0;var o=right.RowStyles[r];if(o.SizeType!=SizeType.Absolute||o.Height!=want)right.RowStyles[r]=new RowStyle(SizeType.Absolute,want);var c=soundRowControls[r];if(c!=null&&c.Visible!=on)c.Visible=on;}
 }

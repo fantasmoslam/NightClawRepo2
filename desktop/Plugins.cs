@@ -16,20 +16,20 @@ partial class NightClaw {
  // the Sound card's plugin rows (the card's rows 1 and 5 to 8; LayoutVoiceRow shows them for a melodic part)
  void BuildPluginRows(){
   ScanPlugins();
-  var pickRow=Columns(108,-100);pickRow.Controls.Add(TextLabel("Plugin",12,Bone),0,0);plugPick=Combo();plugPick.AccessibleName="Plugin";pickRow.Controls.Add(plugPick,1,0);right.Controls.Add(pickRow,0,1);
+  var pickRow=Columns(114,-100);pickRow.Controls.Add(TextLabel("Plugin",12,Bone),0,0);plugPick=Combo();plugPick.AccessibleName="Plugin";pickRow.Controls.Add(plugPick,1,0);right.Controls.Add(pickRow,0,1);soundRowControls[1]=pickRow;
   plugPick.SelectedIndexChanged+=(o,e)=>{if(!refreshing&&selected<4)PickPlugin(selected);};Tip(plugPick,"The instrument this part plays: NightClaw's own Surge XT, one installed in Windows' VST3 folders, or Browse for any .vst3. Changing it starts the new plugin on its own first sound.");
-  var editRow=Columns(108,-100);plugEdit=Btn("Open editor");plugEdit.Dock=DockStyle.Fill;plugEdit.Click+=(o,e)=>{if(selected<4)OpenPlugEditor(selected);};editRow.Controls.Add(plugEdit,1,0);right.Controls.Add(editRow,0,5);
+  var editRow=Columns(114,-100);plugEdit=Btn("Open editor");plugEdit.Dock=DockStyle.Fill;plugEdit.Click+=(o,e)=>{if(selected<4)OpenPlugEditor(selected);};editRow.Controls.Add(plugEdit,1,0);right.Controls.Add(editRow,0,5);soundRowControls[5]=editRow;
   Tip(plugEdit,"Open this part's plugin in its own window (Surge: its patch browser, oscillators, filters, envelopes and effects). What you set there is kept with the scene and the project.");
-  var gainRow=Columns(108,-100,70);gainRow.Controls.Add(TextLabel("Gain",12,Bone),0,0);plugGain=new Fader{Minimum=-24,Maximum=12,Value=0,Dock=DockStyle.Fill,Margin=new Padding(4,2,4,2),AccessibleName="Plugin gain",Accent=Bone};plugGainText=TextLabel("0 dB",12,Ui.Muted);plugGainText.TextAlign=ContentAlignment.MiddleRight;
-  plugGain.ValueChanged+=(o,e)=>{plugGainText.Text=(plugGain.Value>0?"+":"")+plugGain.Value+" dB";if(!refreshing&&selected<4){Engine.pc_plug_gain_set(selected,plugGain.Value);Changed();}};gainRow.Controls.Add(plugGain,1,0);gainRow.Controls.Add(plugGainText,2,0);right.Controls.Add(gainRow,0,6);
+  var gainRow=Columns(114,-100,70);gainRow.Controls.Add(TextLabel("Gain",12,Bone),0,0);plugGain=new Fader{Minimum=-24,Maximum=12,Value=0,Dock=DockStyle.Fill,Margin=new Padding(4,2,4,2),AccessibleName="Plugin gain",Accent=Bone};plugGainText=TextLabel("0 dB",12,Ui.Muted);plugGainText.TextAlign=ContentAlignment.MiddleRight;
+  plugGain.ValueChanged+=(o,e)=>{plugGainText.Text=(plugGain.Value>0?"+":"")+plugGain.Value+" dB";if(!refreshing&&selected<4){Engine.pc_plug_gain_set(selected,plugGain.Value);Changed();}};gainRow.Controls.Add(plugGain,1,0);gainRow.Controls.Add(plugGainText,2,0);right.Controls.Add(gainRow,0,6);soundRowControls[6]=gainRow;
   Tip(plugGain,"Its level against the other parts, -24 to +12 dB: patches differ, so level one here. The part's own mixer fader still sets the part.");
-  var octRow=Columns(108,-50,104,-50);octRow.Controls.Add(TextLabel("Octave",12,Bone),0,0);plugOct=Combo();plugOct.AccessibleName="Octave";foreach(var o in OctNames)plugOct.Items.Add(o);plugOct.SelectedIndex=2;octRow.Controls.Add(plugOct,1,0);
+  var octRow=Columns(114,-50,114,-50);octRow.Controls.Add(TextLabel("Octave",12,Bone),0,0);plugOct=Combo();plugOct.AccessibleName="Octave";foreach(var o in OctNames)plugOct.Items.Add(o);plugOct.SelectedIndex=2;octRow.Controls.Add(plugOct,1,0);
   plugOct.SelectedIndexChanged+=(o,e)=>{if(!refreshing&&plugOct.SelectedIndex>=0&&selected<4){Engine.pc_plug_octave_set(selected,plugOct.SelectedIndex-2);Changed();RefreshPlugins();}};
   Tip(plugOct,"Where this part's notes reach its plugin: as written, or up to two octaves up or down. Surge's basses mostly play an octave or more under the note they get, so Sequence 2 starts one up. Notes held let go when it changes; the patch's level is measured again. Kept with the scene's sound and the project.");
-  octRow.Controls.Add(TextLabel("Bend range",12,Bone),2,0);plugBend=Combo();plugBend.AccessibleName="Bend range";octRow.Controls.Add(plugBend,3,0);right.Controls.Add(octRow,0,7);
+  octRow.Controls.Add(TextLabel("Bend range",12,Bone),2,0);plugBend=Combo();plugBend.AccessibleName="Bend range";octRow.Controls.Add(plugBend,3,0);right.Controls.Add(octRow,0,7);soundRowControls[7]=octRow;
   plugBend.SelectedIndexChanged+=(o,e)=>{if(!refreshing&&plugBend.SelectedIndex>=0&&selected<4){Engine.pc_plug_bend_set(selected,plugBend.SelectedIndex+1);Changed();}};
   Tip(plugBend,"The plugin's own pitch-bend range in semitones (st), as its patch sets it (Surge XT: the patch's Bend Up and Down, often 2). Set it the same here and the bend and vibrato reach it in tune.");
-  plugStatus=Hint("");right.Controls.Add(plugStatus,0,8);
+  plugStatus=Hint("");right.Controls.Add(plugStatus,0,8);soundRowControls[8]=plugStatus;
   plugLevels.CheckedChanged+=(o,e)=>{if(refreshing)return;Engine.pc_plug_level_on_set(plugLevels.Checked?1:0);Changed();RefreshPlugins();};   /* (22 November 2026: the switch beside the part's name, for every part) */
   Tip(plugLevels,"For every melodic part: each patch's level is measured when you choose it (a held note on a hidden copy) and its part's level moved to match the part's first patch, at most 24 dB down or 12 up; each part's Gain still goes on top. A patch that dies away while held stays quiet on the Drone after its first seconds. Kept with the project.");
  }

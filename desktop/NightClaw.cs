@@ -4,6 +4,7 @@ using System.Collections.Generic;using System.Runtime.InteropServices;
 partial class NightClaw : Form {
  static readonly Color Bone=Color.FromArgb(230,220,194),Red=Color.FromArgb(255,40,78),Yellow=Color.FromArgb(234,255,0),Purple=Color.FromArgb(166,58,255),Dark=Color.FromArgb(5,5,8),PanelColor=Color.FromArgb(27,18,24);
  readonly string[] tracks={"Drone","Sequence","Lead","Sequence 2","Atmosphere","Skin drums","Creature calls"};
+ TableLayoutPanel planRoot;readonly Control[] soundRowControls=new Control[10];
  ComboBox scene,voice,device;Label state,voiceLabel,nowTitle,formLabel,planHint;PartLabel trackName;Button play;TableLayoutPanel mixer,compose;
  Panel planView;PageRail rail;TabControl tabs;EnvelopeView envelopeView;
  readonly Caption[] stripPatch=new Caption[7];readonly StripCard[] stripCards=new StripCard[7];readonly SliderRow[] levelRows=new SliderRow[7];SliderRow masterSlider;NumericUpDown seed;CheckBox expanded;Timer timer;
@@ -60,12 +61,12 @@ partial class NightClaw : Form {
   // what is playing under it, the page itself, and the pads along the bottom.
   var root=Table(1);root.Padding=new Padding(8,4,8,4);root.RowCount=3;
   root.RowStyles.Add(new RowStyle(SizeType.Absolute,56));root.RowStyles.Add(new RowStyle(SizeType.Percent,100));root.RowStyles.Add(new RowStyle(SizeType.Absolute,84));Controls.Add(root);
-  var top=Table(8);top.Padding=new Padding(0,6,0,6);top.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));foreach(int w in new[]{196,80,92,254,70,64,86})top.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,w));
+  var top=Table(8);top.Padding=new Padding(0,6,0,6);top.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));foreach(int w in new[]{190,80,92,266,70,64,86})top.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,w));
   top.Controls.Add(TextLabel("NIGHTCLAW",16,Bone),0,0);   /* (the wordmark takes what the rest leaves) */
   scene=Combo();for(int i=0;i<Engine.pc_scene_count();i++)scene.Items.Add(Engine.SceneName(i));scene.SelectedIndex=Engine.pc_scene_current();top.Controls.Add(scene,1,0);Tip(scene,"Pick one of the "+Engine.pc_scene_count()+" scenes. Each has its own key, tempo, sounds and mood; scenes 21 to 30 use the modelled instruments and the brighter modes, and the last twelve are western scenes, after the spaghetti western scores.");
   play=Btn("Play");play.ForeColor=Red;play.Dock=DockStyle.Fill;play.Click+=(o,e)=>TogglePlay();top.Controls.Add(play,2,0);Tip(play,"Play starts the music. Rest stops it gently and lets echoes and reverb ring out.");
   var stop=Btn("Silence");stop.Dock=DockStyle.Fill;stop.Click+=(o,e)=>{ResetMidiNotes();ReleaseHeldTools();Engine.pc_panic();RefreshTools();UpdateStatus();};top.Controls.Add(stop,3,0);Tip(stop,"Stop everything at once: every note, echo and held effect.");
-  var master=Table(3);master.Padding=new Padding(8,0,0,0);master.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,68));master.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));master.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,56));masterSlider=AddSlider(master,0,"Master",0,4096,2400,Bone,v=>Engine.pc_master(v),v=>(v*100/4096)+"%");masterSlider.Name.ForeColor=Ui.Muted;PercentRows(master,1);top.Controls.Add(master,4,0);
+  var master=Table(3);master.Padding=new Padding(8,0,0,0);master.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,80));master.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));master.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,56));masterSlider=AddSlider(master,0,"Master",0,4096,2400,Bone,v=>Engine.pc_master(v),v=>(v*100/4096)+"%");masterSlider.Name.ForeColor=Ui.Muted;PercentRows(master,1);top.Controls.Add(master,4,0);
   var open=Btn("Open");open.Dock=DockStyle.Fill;open.Click+=(o,e)=>OpenProject();top.Controls.Add(open,5,0);
   var save=Btn("Save");save.Dock=DockStyle.Fill;save.Click+=(o,e)=>SaveProject(false);top.Controls.Add(save,6,0);
   var saveAs=Btn("Save as");saveAs.Dock=DockStyle.Fill;saveAs.Click+=(o,e)=>SaveProject(true);top.Controls.Add(saveAs,7,0);foreach(var c in new[]{save,saveAs,open})Tip(c,"Save or open your scene edits, envelopes, seed and remembered Lead themes. MIDI maps save separately.");
@@ -74,13 +75,13 @@ partial class NightClaw : Form {
   tabs=new SoftTabs{Dock=DockStyle.Fill,Margin=new Padding(0)};var instrument=new TabPage("Parts"){BackColor=Dark};var composer=new TabPage("Conductor"){BackColor=Dark};var controls=new TabPage("Scene"){BackColor=Dark};tabs.TabPages.AddRange(new[]{instrument,composer,controls});((SoftTabs)tabs).HideHeaders();
   var body=Table(2);body.Padding=new Padding(0);body.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,140));body.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));PercentRows(body,1);root.Controls.Add(body,0,1);
   rail=new PageRail(tabs,new[]{"Sound","Music","Play","Setup"},new[]{new[]{0,6},new[]{1,2},new[]{4},new[]{5,3}}){Dock=DockStyle.Top};Tip(rail,"The pages. Up and Down arrows move between them.");
-  var nav=new Panel{Dock=DockStyle.Fill,BackColor=Dark,Margin=new Padding(0,0,8,0)};
+  var nav=new Panel{Dock=DockStyle.Fill,BackColor=Dark,Margin=new Padding(0,0,4,0)};
   state=TextLabel("Stopped",12,Ui.Muted);state.TextAlign=ContentAlignment.TopLeft;state.AutoEllipsis=false;state.Padding=new Padding(10,0,0,0);
   nowTitle=TextLabel("Now",12,PageRail.GroupInk);nowTitle.Dock=DockStyle.Top;nowTitle.Padding=new Padding(7,0,0,0);nowTitle.TextAlign=ContentAlignment.BottomLeft;
   nav.Controls.Add(state);nav.Controls.Add(nowTitle);nav.Controls.Add(rail);   /* (docked last to first: the rail at the top, Now under it, the status filling the rest) */
   body.Controls.Add(nav,0,0);body.Controls.Add(tabs,1,0);
   BuildParts(instrument);BuildConductor(composer);BuildScene(controls);
-  var pads=Table(2);pads.Padding=new Padding(0);pads.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,36));pads.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,64));PercentRows(pads,1);pads.Controls.Add(PadGroup("Play the Lead · hold",false),0,0);pads.Controls.Add(PadGroup("Creature calls · click",true),1,0);root.Controls.Add(pads,0,2);
+  var pads=Table(2);pads.Padding=new Padding(0);pads.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,30));pads.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,70));PercentRows(pads,1);pads.Controls.Add(PadGroup("Play the Lead · hold",false),0,0);pads.Controls.Add(PadGroup("Creature calls · click",true),1,0);root.Controls.Add(pads,0,2);
   scene.SelectedIndexChanged+=(o,e)=>{if(!refreshing&&scene.SelectedIndex>=0){ResetMidiNotes();Engine.pc_scene(scene.SelectedIndex);RefreshAll();Changed();}};
   BuildTools();BuildMidi();BuildSaurus();FinishPlugins();StartSurge();BlendSurfaces(root);InstallHelp();SetupHelpTypography();timer=new Timer{Interval=100};timer.Tick+=(o,e)=>{DesignerTick();if(++uiTicks%5==0)UpdateStatus();if(uiTicks%3==0)FollowSurgePatch();if(expanded.Checked&&planView.Visible){int bar=Engine.pc_direction_stat(1);if(bar!=lastPaintedBar){lastPaintedBar=bar;planView.Invalidate();}}};timer.Start();Deactivate+=(o,e)=>{MidiDeactivate();ReleaseHeldTools();};FormClosing+=OnClosing;RefreshAll();
  }
@@ -94,10 +95,10 @@ partial class NightClaw : Form {
  static void Rows(TableLayoutPanel t,params float[] heights){t.RowStyles.Clear();t.RowCount=heights.Length;foreach(float h in heights)t.RowStyles.Add(h>0?new RowStyle(SizeType.Absolute,h):new RowStyle(SizeType.Percent,-h));}
  // ---- Parts: the mixer (every part's level and what it plays), then the chosen part's sound, tone and envelope
  void BuildParts(TabPage page){
-  var layout=Table(1);layout.Padding=new Padding(0);Rows(layout,214,38,-100);page.Controls.Add(layout);
+  var layout=Table(1);layout.Padding=new Padding(0);Rows(layout,226,34,-100);page.Controls.Add(layout);
   mixer=Card(1);mixer.Padding=new Padding(8);Rows(mixer,30,-100);var head=Columns(110,-100);head.Controls.Add(CardTitle("Mixer"),0,0);var mixHint=Hint("Click a part to edit it. Drag a fader to set its level.");mixHint.TextAlign=ContentAlignment.MiddleRight;head.Controls.Add(mixHint,1,0);mixer.Controls.Add(head,0,0);
   var strips=Columns(-13.5f,-14.5f,-12.5f,-14.5f,-16,-14,-15);   /* (Atmosphere and Creature calls a little wider: their names are the longest) */mixer.Controls.Add(strips,0,1);
-  for(int i=0;i<7;i++){int tr=i;var strip=new StripCard{ColumnCount=1,Dock=DockStyle.Fill,Margin=new Padding(3),Padding=new Padding(4)};Rows(strip,46,24,-100,24);
+  for(int i=0;i<7;i++){int tr=i;var strip=new StripCard{ColumnCount=1,Dock=DockStyle.Fill,Margin=new Padding(3),Padding=new Padding(4)};strip.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));Rows(strip,42,22,-100,22);
    var button=(SoftButton)Btn(tracks[i]);button.Dock=DockStyle.Fill;button.Margin=new Padding(0);button.PartColor=PartColor(i);button.Click+=(o,e)=>{selected=tr;RefreshEditor();};trackButtons.Add(button);strip.Controls.Add(button,0,0);Tip(button,"Choose "+tracks[i]+" to edit its sound and envelope.");
    var patch=new Caption{Dock=DockStyle.Fill,Margin=new Padding(0),Cursor=Cursors.Hand};stripPatch[i]=patch;strip.Controls.Add(patch,0,1);
    var level=new Fader{Vertical=true,Minimum=0,Maximum=100,Value=Engine.pc_get(Engine.pc_track_param(i,0)),Dock=DockStyle.Fill,Accent=PartColor(i),Margin=new Padding(0,2,0,2),AccessibleName=tracks[i]+" level"};
@@ -108,13 +109,13 @@ partial class NightClaw : Form {
   layout.Controls.Add(mixer,0,0);
   var heading=Columns(-100,250);trackName=new PartLabel{Text="Lead",Font=Ui.Font(16,true),ForeColor=Bone,Dock=DockStyle.Fill,TextAlign=ContentAlignment.MiddleLeft,Margin=new Padding(8,3,3,3)};heading.Controls.Add(trackName,0,0);
   plugLevels=new SoftToggle{Text="Even out patch levels",ForeColor=Bone,Font=Ui.Font(10),AutoSize=false,Dock=DockStyle.Fill,Checked=true,AccessibleName="Even out patch levels"};heading.Controls.Add(plugLevels,1,0);layout.Controls.Add(heading,0,1);
-  var lower=Columns(-50,-50);layout.Controls.Add(lower,0,2);
+  var lower=Columns(-55,-45);layout.Controls.Add(lower,0,2);
   right=Card(1);right.Padding=new Padding(10);Rows(right,26,40,40,40,40,40,34,40,46,-100);lower.Controls.Add(right,0,0);
   right.Controls.Add(TextLabel("Sound",12,Ui.Muted),0,0);
-  voiceRow=Columns(108,-100,-44,-56);voiceLabel=TextLabel("Instrument",12,Bone);voiceRow.Controls.Add(voiceLabel,0,0);voice=Combo();voiceRow.Controls.Add(voice,1,0);right.Controls.Add(voiceRow,0,2);
+  voiceRow=Columns(114,-100,140,-100);voiceLabel=TextLabel("Instrument",12,Bone);voiceRow.Controls.Add(voiceLabel,0,0);voice=Combo();voiceRow.Controls.Add(voice,1,0);right.Controls.Add(voiceRow,0,2);soundRowControls[2]=voiceRow;
   Tip(voice,"Choose this part's sound. Near the end are acoustic instruments modelled from recordings; the Drone and Lead end with a dinosaur voice, shaped on the Creatures page. Skin drums choose a beat instead.");
   BuildCast();BuildSurgeRow();BuildPluginRows();
-  instrumentHint=Hint("Hover to learn. Arrow keys make small changes.");instrumentHint.TextAlign=ContentAlignment.BottomLeft;right.Controls.Add(instrumentHint,0,9);
+  instrumentHint=Hint("");instrumentHint.TextAlign=ContentAlignment.BottomLeft;right.Controls.Add(instrumentHint,0,9);
   var side=Table(1);side.Padding=new Padding(0);Rows(side,146,-100);lower.Controls.Add(side,1,0);
   var tone=Card(1);tone.Padding=new Padding(10,6,10,6);Rows(tone,26,-100);tone.Controls.Add(TextLabel("Tone",12,Ui.Muted),0,0);var toneRows=Sliders();toneRows.Padding=new Padding(0);tone.Controls.Add(toneRows,0,1);side.Controls.Add(tone,0,0);
   var env=Card(1);env.Padding=new Padding(10,6,10,6);Rows(env,36,-100);var envHead=Columns(-100,170);envHead.Controls.Add(TextLabel("Envelope",12,Ui.Muted),0,0);envelopeView=new EnvelopeView{Dock=DockStyle.Fill,Margin=new Padding(3,4,3,4)};envHead.Controls.Add(envelopeView,1,0);env.Controls.Add(envHead,0,0);var envRows=Sliders();envRows.Padding=new Padding(0);env.Controls.Add(envRows,0,1);side.Controls.Add(env,0,1);
@@ -126,8 +127,8 @@ partial class NightClaw : Form {
  int EnvelopeShown(int row){var r=soundRows[row];return r.Bar.Enabled?r.Bar.Value:0;}
  // ---- Conductor: on or off with its form and seed, the plan of the form playing, then its shape and the phrase banks
  void BuildConductor(TabPage page){
-  var compRoot=Table(1);compRoot.Padding=new Padding(0);Rows(compRoot,66,PlanHeight()+60,-100);page.Controls.Add(compRoot);
-  var head=Card(7);head.Padding=new Padding(10,8,10,8);foreach(float w in new float[]{150,-100,56,44,118,44,190})head.ColumnStyles.Add(w>0?new ColumnStyle(SizeType.Absolute,w):new ColumnStyle(SizeType.Percent,-w));PercentRows(head,1);compRoot.Controls.Add(head,0,0);
+  var compRoot=Table(1);compRoot.Padding=new Padding(0);Rows(compRoot,66,PlanHeight(1)+60,-100);page.Controls.Add(compRoot);planRoot=compRoot;
+  var head=Card(7);head.Padding=new Padding(10,8,10,8);foreach(float w in new float[]{150,-100,56,44,118,44,204})head.ColumnStyles.Add(w>0?new ColumnStyle(SizeType.Absolute,w):new ColumnStyle(SizeType.Percent,-w));PercentRows(head,1);compRoot.Controls.Add(head,0,0);
   expanded=new SoftToggle{Text="Conductor",Dock=DockStyle.Fill,Checked=false};expanded.CheckedChanged+=(o,e)=>{if(!refreshing){Engine.pc_planner_set(0,0);Engine.pc_direction_set(0,expanded.Checked?1:0);Changed();planView.Invalidate();UpdateStatus();}};head.Controls.Add(expanded,0,0);Tip(expanded,"Build the piece up, give parts the spotlight, then bring it back down, in one of seven forms of 16 to 64 bars; the seed chooses the order. Off, the original parts play freely.");
   formLabel=TextLabel("",12,Ui.Muted);formLabel.Margin=new Padding(12,3,3,3);head.Controls.Add(formLabel,1,0);
   head.Controls.Add(TextLabel("Seed",12,Ui.Muted),2,0);
@@ -135,7 +136,7 @@ partial class NightClaw : Form {
   var seedDown=Btn("-");seedDown.Dock=DockStyle.Fill;seedDown.AccessibleName="Seed down";seedDown.Click+=(o,e)=>seed.DownButton();var seedUp=Btn("+");seedUp.Dock=DockStyle.Fill;seedUp.AccessibleName="Seed up";seedUp.Click+=(o,e)=>seed.UpButton();head.Controls.Add(seedDown,3,0);head.Controls.Add(seedField,4,0);head.Controls.Add(seedUp,5,0);Tip(seedDown,"One seed lower: another journey.");Tip(seedUp,"One seed higher: another journey.");Tip(seed,"A number guiding the Conductor's choices. Change it for another journey. It does not fix every detail of the performance.");
   var fresh=Btn("Return to classic…");fresh.Dock=DockStyle.Fill;fresh.Click+=(o,e)=>{Engine.pc_planner_set(0,0);Engine.pc_direction_set(0,0);for(int i=0;i<4;i++)Engine.pc_bank_set(i,0);Engine.pc_prog_set(0);Engine.pc_cast_clear();bool was=refreshing;refreshing=true;foreach(var r in bankRows)r.Set(0,100,0);chordRow.Set(0,100,0);refreshing=was;RefreshCast();expanded.Checked=false;planView.Invalidate();Changed();};head.Controls.Add(fresh,6,0);Tip(fresh,"Switch off the Conductor, every phrase bank, the Chord bank and every scene's creature cast (Creature calls' Creature 2 and 3, and Creature answers), returning to the classic NightClaw generator.");
   var plan=Card(1);plan.Padding=new Padding(8,6,8,8);Rows(plan,30,-100);var planHead=Columns(130,-100);planHead.Controls.Add(CardTitle("The plan"),0,0);planHint=Hint("");planHint.TextAlign=ContentAlignment.MiddleRight;planHead.Controls.Add(planHint,1,0);plan.Controls.Add(planHead,0,0);
-  planView=new BufferedPanel{Dock=DockStyle.Fill,BackColor=PanelColor,Margin=new Padding(0)};planView.Paint+=PaintPlan;plan.Controls.Add(planView,0,1);Tip(planView,"The form playing, four bars a stage, eight stages at a time (a longer form turns the page). The highlighted stage and the red line show where the music is now.");compRoot.Controls.Add(plan,0,1);
+  planView=new BufferedPanel{Dock=DockStyle.Fill,BackColor=PanelColor,Margin=new Padding(0)};planView.Paint+=PaintPlan;page.Resize+=(o,e)=>FitPlan();planView.Resize+=(o,e)=>FitPlan();plan.Controls.Add(planView,0,1);Tip(planView,"The form playing, four bars a stage, eight stages at a time (a longer form turns the page). The highlighted stage and the red line show where the music is now.");compRoot.Controls.Add(plan,0,1);
   compose=Columns(-50,-50);compRoot.Controls.Add(compose,0,2);
   var shape=Card(1);shape.Padding=new Padding(10);Rows(shape,32,-100,52);shape.Controls.Add(CardTitle("Shape"),0,0);var direct=Sliders();direct.Padding=new Padding(0);direct.ColumnStyles[0].Width=176;direct.ColumnStyles[2].Width=70;shape.Controls.Add(direct,0,1);shape.Controls.Add(Hint("Your mix and held-note lengths stay yours."),0,2);compose.Controls.Add(shape,0,0);
   var bankCard=Card(1);bankCard.Padding=new Padding(10);Rows(bankCard,32,-100,52);bankCard.Controls.Add(CardTitle("Phrase banks"),0,0);var banks=Sliders();banks.Padding=new Padding(0);banks.ColumnStyles[0].Width=176;banks.ColumnStyles[2].Width=70;bankCard.Controls.Add(banks,0,1);bankCard.Controls.Add(Hint("How often a part plays a written phrase."),0,2);compose.Controls.Add(bankCard,1,0);
@@ -178,7 +179,7 @@ partial class NightClaw : Form {
   string text=(Engine.pc_playing()!=0?"Playing":"Stopped")+"\n"+Engine.SceneName(Engine.pc_scene_current())+"\n"+(expanded.Checked?form+": "+PlanStages[Engine.pc_direction_stat(13)]+"\n"+focus+"\nBar "+at+" of "+length:Engine.pc_planner_get(0)!=0?"Saved legacy Lead planner":"Classic generator")+"\nAudio "+Engine.pc_audio_load().ToString("0.0")+"%";
   if(audio&&Engine.pc_audio_error()!=0){StopAudio();text="Audio output disconnected. Select an output and press Play.";}
   if(state.Text!=text)state.Text=text;
-  string formText=expanded.Checked?form+" · "+length+" bars":"Off: the classic generator plays";if(formLabel.Text!=formText)formLabel.Text=formText;
+  string formText=expanded.Checked?form+" · "+length+" bars":"Classic generator";if(formLabel.Text!=formText)formLabel.Text=formText;
   string planText=expanded.Checked?"Bar "+at+" of "+length+" · the red line is where the music is now":"Switch the Conductor on to follow a form.";if(planHint.Text!=planText)planHint.Text=planText;}
  void SetSound(int c,int v){if(c<4){Engine.pc_set(Engine.pc_track_param(selected,c),v);if(c==0){refreshing=true;levels[selected].Value=v;refreshing=false;}}else if(selected==5&&c==5)Engine.pc_set(Engine.pc_percussion_decay_id(),v);else Engine.pc_envelope_set(selected,c-4,v);if(c>=4)envelopeView.Invalidate();}
  string SoundText(int c,int v){if(c<4)return Engine.ValueText(Engine.pc_track_param(selected,c),v);if(selected==5)return c==5?Engine.ValueText(Engine.pc_percussion_decay_id(),v):"—";if(v<0)return "Voice";if(c==6)return (v*100/127)+"%";return EnvelopeTime(v)+" ms";}
@@ -187,7 +188,7 @@ partial class NightClaw : Form {
  // Creature 2, in the middle distance, and Creature 3, far off. How often one answers another, or the Lead, is the
  // project's Creature answers, on the Conductor page.
  void BuildCast(){
-  for(int s=0;s<2;s++){int slot=s+1;var row=Columns(108,-100);row.Controls.Add(TextLabel(slot==1?"Creature 2":"Creature 3",12,Bone),0,0);var c=Combo();c.AccessibleName=slot==1?"Creature 2, middle distance":"Creature 3, far off";c.SelectedIndexChanged+=(o,e)=>ChooseCreature(c,slot);   /* (its entries: FillCreatures, by RefreshCast) */castCombos[s]=c;row.Controls.Add(c,1,0);right.Controls.Add(row,0,3+s);Tip(c,(slot==1?"Creature 2: a second creature, in the middle distance, quieter and darker than the scene's own. None leaves it out.":"Creature 3: a third creature, far off, quieter, darker and wetter still. None leaves it out.")+" Designed: your creatures from the Creatures page. Legacy: the synthesized ones (shown with the switch on the Creatures page).");}
+  for(int s=0;s<2;s++){int slot=s+1;var row=Columns(114,-100);row.Controls.Add(TextLabel(slot==1?"Creature 2":"Creature 3",12,Bone),0,0);var c=Combo();c.AccessibleName=slot==1?"Creature 2, middle distance":"Creature 3, far off";c.SelectedIndexChanged+=(o,e)=>ChooseCreature(c,slot);   /* (its entries: FillCreatures, by RefreshCast) */castCombos[s]=c;row.Controls.Add(c,1,0);right.Controls.Add(row,0,3+s);soundRowControls[3+s]=row;Tip(c,(slot==1?"Creature 2: a second creature, in the middle distance, quieter and darker than the scene's own. None leaves it out.":"Creature 3: a third creature, far off, quieter, darker and wetter still. None leaves it out.")+" Designed: your creatures from the Creatures page. Legacy: the synthesized ones (shown with the switch on the Creatures page).");}
  }
  void RefreshCast(){bool was=refreshing;refreshing=true;for(int s=0;s<2;s++)FillCreatures(castCombos[s],s+1);if(selected==6)FillCreatures(voice,0);answersRow.Set(0,100,Engine.pc_answers_get());bool calls=selected==6;
   LayoutVoiceRow();
@@ -213,19 +214,20 @@ partial class NightClaw : Form {
    else{int des=Engine.pc_des_slot_get(0);var d=des>=0?Designs.ById(des):null;t=d!=null?d.Name:Engine.CreatureName(Engine.pc_get(Engine.pc_voice_param(6)));}
    if(stripPatch[i].Text!=t){stripPatch[i].Text=t;help.SetToolTip(stripPatch[i],tracks[i]+": "+t);}}}
  void RefreshAll(){seenCycle=Engine.pc_cycle();refreshing=true;masterSlider.Set(0,4096,Engine.pc_master_get());scene.SelectedIndex=Engine.pc_scene_current();for(int i=0;i<7;i++)levelRows[i].Set(0,100,Engine.pc_get(Engine.pc_track_param(i,0)));for(int i=0;i<11;i++){int p=Engine.pc_global_id(i);globalRows[i].Set(Engine.pc_min(p),Engine.pc_max(p),Engine.pc_get(p));}for(int i=0;i<4;i++)bankRows[i].Set(0,100,Engine.pc_bank_get(BankPart[i]));chordRow.Set(0,100,Engine.pc_prog_get());expanded.Checked=Engine.pc_direction_get(0)!=0;seed.Value=Math.Max(1,Engine.pc_direction_get(3));for(int i=0;i<3;i++)composerRows[i].Set(0,100,Engine.pc_direction_get(i==2?4:i+1));refreshing=false;RefreshEditor();RefreshTools();RefreshSaurus();planView.Invalidate();UpdateStatus();}
- // The plan: the form's stages in one row (eight at a time: a longer form's second page while it plays there), each with
- // the part in front, in its colour, and its bars; a ruler of the bars under them, and a red line where the music is.
+ // The plan: the form's stages (eight at a time: a longer form's second page while it plays there), in one row when
+ // the window is wide enough for their captions, else two rows of four; each with the part in front, in its colour, and
+ // its bars, a ruler of the bars under each row, and a red line where the music is.
  void PaintPlan(object sender,PaintEventArgs e){var g=e.Graphics;g.SmoothingMode=System.Drawing.Drawing2D.SmoothingMode.AntiAlias;g.Clear(PanelColor);int bar=Engine.pc_direction_stat(1),start=Engine.pc_direction_where(bar,4),count=Engine.pc_direction_where(bar,3),now=Engine.pc_direction_where(bar,2),page=now/8,n=Math.Min(8,count-page*8);
-  using(var font=(Font)Ui.Font(12).Clone()){int th=TextHeight(font),rulerY=PlanCardHeight()+PlanRulerGap;
+  using(var font=(Font)Ui.Font(12).Clone()){int th=TextHeight(font);
    for(int i=0;i<n;i++){int stage=page*8+i,at=start+stage*4,kind=Engine.pc_direction_where(at,0),role=Engine.pc_direction_preview(at);var r=PlanCard(i);bool active=expanded.Checked&&stage==now;
     Ui.Fill(g,r,active?Color.FromArgb(42,26,36):Color.FromArgb(20,14,19),10);Ui.Outline(g,r,active?Red:Color.FromArgb(46,35,48),10);
     int x=r.X+PlanInset,w=r.Width-2*PlanInset,y=r.Y+PlanPad;
     Ui.Text(g,PlanStages[kind],font,expanded.Checked?Bone:Ui.Muted,new Rectangle(x,y,w,th),TextFormatFlags.VerticalCenter);
     Ui.Text(g,PlanLine(role,stage),font,expanded.Checked?PlanRoleColor(role):Ui.Muted,new Rectangle(x,y+th+PlanLineGap,w,th),TextFormatFlags.VerticalCenter);
     Ui.Text(g,PlanBars(stage),font,Ui.Muted,new Rectangle(x,y+2*(th+PlanLineGap),w,th),TextFormatFlags.VerticalCenter);
-    for(int k=0;k<4;k++){float tx=r.X+r.Width*(k+0.5f)/4;using(var pen=new Pen(k==0?Ui.Muted:Ui.Line))g.DrawLine(pen,tx,rulerY+(k==0?0:5),tx,rulerY+PlanRulerHeight);}}
-   if(expanded.Checked&&now>=page*8&&now<page*8+n){var r=PlanCard(now-page*8);float x=r.X+r.Width*((bar-start-(now)*4)%4+0.5f)/4;using(var b=new SolidBrush(Red))g.FillRectangle(b,x-1,0,2,rulerY+PlanRulerHeight);}}}
- const int PlanPad=8,PlanLineGap=3,PlanGap=6,PlanInset=4,PlanRulerGap=6,PlanRulerHeight=12;
+    int rulerY=r.Bottom+PlanRulerGap;for(int k=0;k<4;k++){float tx=r.X+r.Width*(k+0.5f)/4;using(var pen=new Pen(k==0?Ui.Muted:Ui.Line))g.DrawLine(pen,tx,rulerY+(k==0?0:5),tx,rulerY+PlanRulerHeight);}}
+   if(expanded.Checked&&now>=page*8&&now<page*8+n){var r=PlanCard(now-page*8);float x=r.X+r.Width*(Math.Max(0,bar-start-now*4)%4+0.5f)/4;using(var b=new SolidBrush(Red))g.FillRectangle(b,x-1,r.Y,2,r.Height+PlanRulerGap+PlanRulerHeight);}}}
+ const int PlanPad=8,PlanLineGap=3,PlanGap=6,PlanInset=6,PlanRulerGap=5,PlanRulerHeight=12;
  static readonly string[] PlanStages={"Statement","Build","Lead","Drive","Contrast","Return","Climax","Release"};
  static readonly string[] PlanRoles={"Lead","Sequence","Sequence 2","Ensemble","Space"};
  static string PlanLine(int role,int stage){return PlanRoles[role];}
@@ -233,8 +235,15 @@ partial class NightClaw : Form {
  static Color PlanRoleColor(int role){return role==0?Bone:role<3?Purple:Ui.Muted;}
  static int TextHeight(Font f){return TextRenderer.MeasureText("Ag",f,Size.Empty,TextFormatFlags.NoPadding).Height;}
  static int PlanCardHeight(){int th=TextHeight(Ui.Font(12));return PlanPad+3*th+2*PlanLineGap+PlanPad;}
- static int PlanHeight(){return PlanCardHeight()+PlanRulerGap+PlanRulerHeight+2;}
- Rectangle PlanCard(int i){int w=(planView.Width-7*PlanGap)/8;return new Rectangle(i*(w+PlanGap),0,w,PlanCardHeight());}
+ static int PlanRowHeight(){return PlanCardHeight()+PlanRulerGap+PlanRulerHeight+PlanGap;}
+ static int PlanHeight(int rows){return rows*PlanRowHeight();}
+ // the widest caption a card holds (its stage, part and bars), and so how many cards fit in a row
+ static int planWidest;
+ static int PlanWidest(){if(planWidest==0)using(var f=(Font)Ui.Font(12).Clone()){foreach(var t in PlanStages)planWidest=Math.Max(planWidest,TextRenderer.MeasureText(t,f,Size.Empty,TextFormatFlags.NoPadding).Width);foreach(var t in PlanRoles)planWidest=Math.Max(planWidest,TextRenderer.MeasureText(t,f,Size.Empty,TextFormatFlags.NoPadding).Width);for(int s=0;s<16;s++)planWidest=Math.Max(planWidest,TextRenderer.MeasureText(PlanBars(s),f,Size.Empty,TextFormatFlags.NoPadding).Width);}return planWidest;}
+ int PlanColumns{get{return (planView.Width-7*PlanGap)/8-2*PlanInset>=PlanWidest()?8:4;}}
+ Rectangle PlanCard(int i){int cols=PlanColumns,w=(planView.Width-(cols-1)*PlanGap)/cols;return new Rectangle((i%cols)*(w+PlanGap),(i/cols)*PlanRowHeight(),w,PlanCardHeight());}
+ // the plan's row in the page: as tall as its rows of cards
+ void FitPlan(){if(planRoot==null||planView.Width<=0)return;float want=PlanHeight(PlanColumns==8?1:2)+Px(60);var o=planRoot.RowStyles[1];if(Math.Abs(o.Height-want)>0.5f)planRoot.RowStyles[1]=new RowStyle(SizeType.Absolute,want);}
  bool ConfirmDiscard(){return !dirty||MessageBox.Show(this,"Discard unsaved changes?","NightClaw",MessageBoxButtons.YesNo)==DialogResult.Yes;}
  void SaveProject(bool choose){if(choose||path==""){using(var d=new SaveFileDialog{Filter="NightClaw project|*.nightclaw",DefaultExt="nightclaw",FileName="NightClaw"}){if(d.ShowDialog(this)!=DialogResult.OK)return;path=d.FileName;}}try{var data=new byte[Engine.pc_save_size()];if(Engine.pc_save(data,data.Length)!=data.Length)throw new IOException("Could not capture project.");string tmp=path+".tmp";File.WriteAllBytes(tmp,data);if(File.Exists(path))File.Replace(tmp,path,null);else File.Move(tmp,path);dirty=false;Text="NightClaw PC 0.5.0 — "+Path.GetFileName(path);}catch(Exception ex){MessageBox.Show(this,ex.Message,"Could not save");}}
  void OpenProject(){if(!ConfirmDiscard())return;using(var d=new OpenFileDialog{Filter="NightClaw project|*.nightclaw"}){if(d.ShowDialog(this)!=DialogResult.OK)return;try{byte[] data=File.ReadAllBytes(d.FileName);ResetMidiNotes();ClosePlugEditors();Cursor=Cursors.WaitCursor;int loaded;try{loaded=Engine.pc_load(data,data.Length);}finally{Cursor=Cursors.Default;}if(loaded!=0)throw new IOException("This file is damaged or is not a compatible NightClaw PC project.");Designs.Scan();RefreshDesignList();   /* (the designed creatures it names: known, or Missing) */path=d.FileName;dirty=false;RefreshAll();Text="NightClaw PC 0.5.0 — "+Path.GetFileName(path);}catch(Exception ex){MessageBox.Show(this,ex.Message,"Could not open");}}}
