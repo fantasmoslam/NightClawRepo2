@@ -37,7 +37,7 @@ partial class NightClaw {
   for(int s=0;s<3;s++){string t=SaurusSlots[s]+": "+SlotCreatureName(s);if((string)saurusSlot.Items[s]!=t)saurusSlot.Items[s]=t;}
   bool designed=calls&&Engine.pc_des_slot_get(saurusPart-4)>=0;if(designed)on=false;   // (a designed creature: its sound is its design, not these controls)
   saurusSlot.Visible=calls;saurusPick.ColumnStyles[0]=new ColumnStyle(SizeType.Absolute,calls?340:0);if(calls)saurusSlot.SelectedIndex=saurusPart-4;
-  saurusHint.Text=designed?SaurusSlots[saurusPart-4]+" is a designed creature: change it on the Creatures page.":calls&&!on?"This scene has no "+SaurusSlots[saurusPart-4]+". Choose one on the Creature calls part.":calls?"Changes reach its next call. Kept with the scene.":"Changes reach the notes as they play. Kept with the scene.";
+  saurusHint.Text=designed?SaurusSlots[saurusPart-4]+" is a designed creature: change it in the Designer.":calls&&!on?"This scene has no "+SaurusSlots[saurusPart-4]+". Choose one on the Creature calls part.":calls?"Changes reach its next call. Kept with the scene.":"Changes reach the notes as they play. Kept with the scene.";
   saurusVoice.Text=calls?"":on?Engine.ValueText(Engine.pc_voice_param(saurusPart),Engine.pc_get(Engine.pc_voice_param(saurusPart))):"Choose "+(saurusPart==0?"Sauropod":"Rex Roar")+" for the "+tracks[saurusPart]+" to shape it here.";
   for(int k=0;k<16;k++){var r=saurusRows[k];r.Set(Engine.pc_saurus_min(saurusPart,k),Engine.pc_saurus_max(saurusPart,k),Engine.pc_saurus_get(saurusPart,k));r.Bar.Enabled=r.Name.Enabled=r.Value.Enabled=on;if(!on)r.Value.Text="—";}
   saurusReset.Enabled=on;refreshing=was;}
