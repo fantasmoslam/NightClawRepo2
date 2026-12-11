@@ -28,7 +28,7 @@ partial class NightClaw {
     Engine.pc_saurus_reset(5);Engine.pc_cast_set(1,c2);}
    // designed creatures per slot (2205-2207: the Creatures list's order; the minimum, the slot's legacy creature back) and Audition (3019)
    {int c2=Engine.pc_cast_get(1),cv=Engine.pc_get(Engine.pc_voice_param(6));var list=Designs.Choosable();var dd=midiCatalog.Get(2206);
-    UiCheck(dd!=null&&dd.Label=="Creature 2: designed"&&dd.Low==-1&&dd.High==Math.Max(0,list.Count-1)&&midiCatalog.Get(2205).Label=="Scene's creature: designed"&&MidiBindings.ValidTarget(2207)&&!MidiBindings.ValidTarget(2208)&&midiCatalog.Get(3019)!=null&&MidiBindings.ValidTarget(3019)&&!MidiBindings.ValidTarget(3020)&&MidiBindings.IsAction(3019),"Designed creature MIDI targets");
+    UiCheck(dd!=null&&dd.Label=="Creature 2: designed"&&dd.Low==-1&&dd.High==Math.Max(0,list.Count-1)&&midiCatalog.Get(2205).Label=="Scene's creature: designed"&&MidiBindings.ValidTarget(2207)&&MidiBindings.ValidTarget(2208)&&midiCatalog.Get(2208).Label=="Chord bank"&&!MidiBindings.ValidTarget(2209)&&midiCatalog.Get(3019)!=null&&MidiBindings.ValidTarget(3019)&&!MidiBindings.ValidTarget(3020)&&MidiBindings.IsAction(3019),"Designed creature MIDI targets");
     UiCheck(list.Count>0,"No designed creature for the MIDI checks");
     midiBindings.Assign(2206,0,45,0,MidiBindings.Response.Absolute,"");midiBindings.Assign(2205,0,46,0,MidiBindings.Response.Absolute,"");
     MidiControl(0,45,127);UiCheck(list.Count==0||Engine.pc_des_slot_get(1)==list[list.Count-1].Id,"Creature 2 designed maximum");MidiControl(0,45,0);UiCheck(Engine.pc_des_slot_get(1)==-1&&Engine.pc_cast_get(1)==-1,"Creature 2 designed minimum: not None");Engine.pc_cast_set(1,c2);

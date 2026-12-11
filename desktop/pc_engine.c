@@ -42,6 +42,12 @@ static void apply_direction(void){en_desktop_direction(direction.enabled,directi
 /* the Bank, each part's (0 Lead; 1-3 bass, accompaniment, drums, kept for their banks): the share of its fresh ideas
  * from the phrase bank, 0..100 (0: the generator's alone, as ever). Saved with the project (v6) */
 static int bank_share[4];
+/* (11 December 2026) the Chord bank: the share of the chord progressions from the progression bank, 0..100 (0: the walk
+ * alone, as ever). Saved with the project (v18) */
+static int prog_share;
+extern void en_desktop_prog(int);
+extern int en_desktop_prog_stat(int);
+extern const char *en_desktop_prog_name(int);
 /* the creatures (18 November 2026): each scene's Creature 2 and 3 beside its creature (-1 none), and Answers, how
  * often a call is answered (0..100). A new project starts with every scene's factory cast and Answers at 40; a
  * project saved before v8 opens with none and 0, as it sounded; Reset scene brings the scene's cast back */
@@ -67,6 +73,10 @@ API const char *pc_creature_name(int k){return k>=0&&k<PT_NCALL?pt_name(PT_CALLS
 API void pc_cast_clear(void){pc_lock();memset(cast,-1,sizeof cast);answers=0;apply_cast();designed_cast_clear();pc_unlock();}   /* (and no designed Creature 2 or 3) */
 extern void en_desktop_bank(int,int);
 static void apply_bank(void){int i;for(i=0;i<4;i++)en_desktop_bank(i,bank_share[i]);}
+API int pc_prog_get(void){return prog_share;}
+API void pc_prog_set(int v){pc_lock();prog_share=v<0?0:v>100?100:v;en_desktop_prog(prog_share);pc_unlock();}
+API int pc_prog_stat(int field){int v;pc_lock();v=en_desktop_prog_stat(field);pc_unlock();return v;}
+API const char *pc_prog_name(int f){return en_desktop_prog_name(f);}
 API int pc_bank_get(int part){return part>=0&&part<4?bank_share[part]:-1;}
 API void pc_bank_set(int part,int v){if(part<0||part>3)return;pc_lock();bank_share[part]=v<0?0:v>100?100:v;apply_bank();pc_unlock();}
 extern int en_desktop_bank_stat(int);
@@ -79,6 +89,10 @@ API int pc_bank_own(int scene){int lo,hi;if(scene<0)return bank_own;if(scene>=NP
 API int pc_direction_get(int p){return p==0?direction.enabled:p==1?direction.strength:p==2?direction.space:p==3?direction.seed:p==4?direction.development:-1;}
 API int pc_direction_stat(int p){int v;pc_lock();v=en_desktop_direction_stat(p);pc_unlock();return v;}
 API int pc_direction_preview(int bar){return direction_role(&direction,(uint32_t)bar);}
+/* bar's place in the Conductor's forms (field 0 the stage's kind, 1 the form, 2 the stage in it, 3 its stages, 4 its first
+ * bar), as the plan strip draws them */
+API int pc_direction_where(int bar,int field){direction_pos w;direction_where(&direction,(uint32_t)(bar<0?0:bar),&w);return field==0?w.kind:field==1?w.form:field==2?w.index:field==3?w.count:field==4?w.start:-1;}
+API const char *pc_direction_form_name(int form){return form>=0&&form<DIRECTION_NFORM?DIRECTION_FORMS[form].name:"";}
 API void pc_direction_set(int p,int v){
  pc_lock();
  if(p==0){direction.enabled=!!v;if(direction.enabled){if(planner.enabled)release_note();planner.enabled=0;en_lead_auto(1);}}
@@ -138,7 +152,7 @@ API void pc_init(void){
 #endif
  plugins_init();designer_init();designed_clear();
  pc_lock();if(bank_own<0)bank_own=pb_data_load();en_init();space_quiet();tools_init();project_defaults();project_piece(2);proj.par[P_LVOICE]=3;
- pc_planner_init(&planner);direction=(pc_direction){0,70,85,7391,70};apply_direction();memset(bank_share,0,sizeof bank_share);apply_bank();cast_all_factory();saurus_all_clear();en_desktop_direction_reset();playing=0;manual_note=-1;project_apply();apply_cast();apply_designed();apply_saurus();en_regrow();en_play(0);en_lead_auto(1);reset_clock();flush();pc_unlock();
+ pc_planner_init(&planner);direction=(pc_direction){0,70,85,7391,70};apply_direction();memset(bank_share,0,sizeof bank_share);apply_bank();prog_share=0;en_desktop_prog(0);cast_all_factory();saurus_all_clear();en_desktop_direction_reset();playing=0;manual_note=-1;project_apply();apply_cast();apply_designed();apply_saurus();en_regrow();en_play(0);en_lead_auto(1);reset_clock();flush();pc_unlock();
 }
 API int pc_scene_count(void){return NPIECES;}
 API const char *pc_scene_name(int i){return en_piece_name(i);}
@@ -278,23 +292,26 @@ static int plug_snapped;
  * no "NCKT" part), then the plugin slots, the levels, the octaves and the designed creatures, each with every scene.
  * The western scenes' test builds (19 to 20 November 2026, never merged) saved this base alone, with no parts, as
  * their "v10": told from v10 by its length, it opens as a project from before the guitars. v17 (10 December 2026):
- * v16's layout, the Lead's list without the guitars (above). New saves are v17 */
+ * v16's layout, the Lead's list without the guitars (above). v18 (11 December 2026): v17's, then the Chord bank (8 bytes:
+ * "NCPG", its share). A project with the Chord bank Off saves as v17, as before (older builds open it); on, as v18 */
+#define PG_PART 8
 typedef struct {pc_saved legacy;pc_direction direction;int32_t bank[4];int8_t cast[NPIECES][2];int32_t answers;int16_t saurus[NPIECES][SAU_SETS][PT_NSAU];} pc_saved_v16;
-API int pc_save_size(void){plug_snapshot();plug_snapped=1;return (int)sizeof(pc_saved_v16)+plug_size()+lv_size(NPIECES)+oc_size(NPIECES)+des_size();}
+API int pc_save_size(void){plug_snapshot();plug_snapped=1;return (int)sizeof(pc_saved_v16)+plug_size()+lv_size(NPIECES)+oc_size(NPIECES)+des_size()+(prog_share?PG_PART:0);}
 API int pc_save(uint8_t *out,int cap){
  static pc_saved_v16 w;int i,total,at;
  if(!plug_snapped)plug_snapshot();plug_snapped=0;
- total=(int)sizeof w+plug_size()+lv_size(NPIECES)+oc_size(NPIECES)+des_size();if(cap<total)return -1;
+ total=(int)sizeof w+plug_size()+lv_size(NPIECES)+oc_size(NPIECES)+des_size()+(prog_share?PG_PART:0);if(cap<total)return -1;
  pc_lock();keep();memset(&w,0,sizeof w);
- w.legacy.head.magic=0x3150434e;w.legacy.head.version=17;w.legacy.head.size=(uint32_t)total;
+ w.legacy.head.magic=0x3150434e;w.legacy.head.version=prog_share?18:17;w.legacy.head.size=(uint32_t)total;
  w.legacy.project=proj;w.legacy.plan=planner;w.legacy.gain=master_gain;w.direction=direction;
  for(i=0;i<4;i++)w.bank[i]=bank_share[i];
  memcpy(w.cast,cast,sizeof cast);w.answers=answers;memcpy(w.saurus,saurus,sizeof saurus);
  memcpy(out,&w,sizeof w);at=(int)sizeof w;
  plug_write(out+at);at+=plug_size();lv_write(out+at);at+=lv_size(NPIECES);oc_write(out+at);at+=oc_size(NPIECES);des_write(out+at);
+ if(prog_share){int32_t ps=prog_share;memcpy(out+total-PG_PART,"NCPG",4);memcpy(out+total-4,&ps,4);}
  w.legacy.head.hash=checksum(out+16,total-16);memcpy(out+12,&w.legacy.head.hash,4);pc_unlock();return total;
 }
-/* the parts after a v11 to v17 file's base (p, rest bytes, the file's ns scenes), each checked whole: 0 good */
+/* the parts after a v11 to v18 file's base (v18's Chord bank taken off its end first) (p, rest bytes, the file's ns scenes), each checked whole: 0 good */
 static int parts_parse(const uint8_t *p,int rest,int v,int ns,plug_read *pr,beats_read_t *kr,lv_read_t *lr,oc_read_t *orr,des_read_t *dr){
  int used,n;
  if(plug_parse(p,rest,ns,pr,&used))return -1;
@@ -320,7 +337,7 @@ API int pc_load(const uint8_t *data,int len){
  static pc_saved20 s20;static pc_saved_v9 s9;static pc_saved_v16 s16;static project_t prior;
  static plug_read pr[NSLOT];static beats_read_t kr;static lv_read_t lr;static oc_read_t orr;static des_read_t dr;
  static int8_t cs[NPIECES][2];static int16_t sau[NPIECES][SAU_SETS][PT_NSAU];static uint8_t gtr[NPIECES];static char lg[1200];
- pc_head h;pc_direction d={0,70,85,7391,70};const pc_planner *plan;int32_t gain,ans=0;int i,l,k,n,v,ns=0,gtr_now=0;int32_t bank[4]={0,0,0,0};
+ pc_head h;pc_direction d={0,70,85,7391,70};const pc_planner *plan;int32_t gain,ans=0,prog=0;int i,l,k,n,v,ns=0,gtr_now=0;int32_t bank[4]={0,0,0,0};
  if(len<(int)sizeof h)return -1;
  memcpy(&h,data,sizeof h);
  if(h.magic!=0x3150434e||h.size!=(uint32_t)len||h.hash!=checksum(data+16,len-16))return -1;
@@ -352,9 +369,11 @@ API int pc_load(const uint8_t *data,int len){
   }
   if(v>=9)for(i=0;i<n;i++)memcpy(sau[i],s9.saurus[i],sizeof sau[i]);
  }
- else if(v==16||v==17||v==-10){
+ else if(v==16||v==17||v==18||v==-10){
+  const int tail=v==18?PG_PART:0;
   ns=NPIECES;
-  if(len<(int)sizeof s16||(v>=16?parts_parse(data+sizeof s16,len-(int)sizeof s16,v,ns,pr,&kr,&lr,&orr,&dr):len!=(int)sizeof s16))return -1;
+  if(len<(int)sizeof s16+tail||(v>=16?parts_parse(data+sizeof s16,len-(int)sizeof s16-tail,v,ns,pr,&kr,&lr,&orr,&dr):len!=(int)sizeof s16))return -1;
+  if(tail){if(memcmp(data+len-PG_PART,"NCPG",4))return -1;memcpy(&prog,data+len-4,4);if(prog<0||prog>100)return -1;}
   memcpy(&s16,data,sizeof s16);
   d=s16.direction;memcpy(bank,s16.bank,sizeof bank);plan=&s16.legacy.plan;gain=s16.legacy.gain;n=NPIECES;
   if(!envelopes_ok((const uint8_t(*)[EN_ENV_LAYERS][4])s16.legacy.project.envelope,n))return -1;
@@ -375,7 +394,7 @@ API int pc_load(const uint8_t *data,int len){
  memset(gtr,0,sizeof gtr);
  if(v>=10&&v<=16)gtr_now=lead_voices_from_v16(&proj,!lead_guitar_path(lg,sizeof lg)&&(v<11||lead_slot_surge(pr[PT_LEAD].path)),gtr);
  if(!project_valid()){proj=prior;pc_unlock();return -1;}
- tools_release();en_panic();direction=d;apply_direction();for(i=0;i<4;i++)bank_share[i]=bank[i];apply_bank();memcpy(cast,cs,sizeof cast);answers=ans;memcpy(saurus,sau,sizeof saurus);en_desktop_direction_reset();planner=*plan;master_gain=gain;manual_note=-1;playing=0;project_apply();apply_cast();des_apply(v>=15?&dr:0);apply_saurus();en_regrow();en_lead_auto(!planner.enabled);en_play(0);reset_clock();flush();pc_unlock();
+ tools_release();en_panic();direction=d;apply_direction();for(i=0;i<4;i++)bank_share[i]=bank[i];apply_bank();prog_share=prog;en_desktop_prog(prog_share);memcpy(cast,cs,sizeof cast);answers=ans;memcpy(saurus,sau,sizeof saurus);en_desktop_direction_reset();planner=*plan;master_gain=gain;manual_note=-1;playing=0;project_apply();apply_cast();des_apply(v>=15?&dr:0);apply_saurus();en_regrow();en_lead_auto(!planner.enabled);en_play(0);reset_clock();flush();pc_unlock();
  if(v<11){memset(pr,0,sizeof pr);for(i=0;i<NSLOT;i++)pr[i].bend=2;}   /* (before v11: no plugins) */
  oc_apply(v>=14?&orr:0);plug_apply(pr);lv_apply(v>=13?&lr:0);if(v<14)oc_older();
  if(v>=10&&v<=16)lead_guitar_scenes(gtr,gtr_now);   /* (a guitar's scenes: Lead Guitar on the Lead's Surge) */

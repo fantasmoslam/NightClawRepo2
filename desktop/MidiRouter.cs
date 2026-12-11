@@ -40,7 +40,7 @@ sealed class MidiBindings {
  // each track's tone, movement and reverb (track t, column c 1-3: 21+3t+c-1), then 42 the Lead's phrase Bank,
  // 43-45 the Sequence's, Sequence 2's and the Skin drums' phrase Banks. (Beyond TargetCount: 2202 the creatures'
  // Answers, 2203-2204 the scene's Creature 2 and 3, 2205-2207 each slot's designed creature (the scene's creature,
- // Creature 2, Creature 3; -1 its legacy one); 3019 Audition designed creature; 2300 + track x 16 + control the SAURUS controls of the Drone's
+ // Creature 2, Creature 3; -1 its legacy one); 2208 the Chord bank; 3019 Audition designed creature; 2300 + track x 16 + control the SAURUS controls of the Drone's
  // and the Lead's dinosaur voices: 2300-2315 and 2332-2347; 2400 + slot x 16 + control the creature calls' cast
  // slots' (the scene's creature, Creature 2, Creature 3): 2400-2447; 4006 Open SAURUS.)
  public enum Response {Default=0,Absolute=1,Toggle=2,Hold=3,StepUp=4,StepDown=5,Trigger=6}
@@ -52,7 +52,7 @@ sealed class MidiBindings {
  public IList<Binding> Items{get{return items.AsReadOnly();}}
  public static bool AllowedCC(int cc){return cc>=0&&cc<120&&cc!=64;}
  public const int SceneTargets=42;   // (the scene targets: 4300 + the scene, the ten desktop scenes and the twelve western too)
- public static bool ValidTarget(int t){return t>=0&&t<TargetCount||t>=1000&&t<2000||t>=2000&&t<2028||t>=2200&&t<=2207||t>=2300&&t<2316||t>=2332&&t<2348||t>=2400&&t<2448||t>=3000&&t<=3019||t>=3100&&t<3116||t>=3120&&t<3128||t>=3140&&t<3146||t>=3150&&t<3156||t>=3160&&t<3163||t>=3180&&t<3188||t>=3200&&t<3208||t>=4000&&t<4007||t>=4100&&t<4107||t>=4200&&t<4240||t>=4300&&t<4300+SceneTargets||t>=4400&&t<4406||t>=6000&&t<22000||t>=30000&&t<30012;}
+ public static bool ValidTarget(int t){return t>=0&&t<TargetCount||t>=1000&&t<2000||t>=2000&&t<2028||t>=2200&&t<=2208||t>=2300&&t<2316||t>=2332&&t<2348||t>=2400&&t<2448||t>=3000&&t<=3019||t>=3100&&t<3116||t>=3120&&t<3128||t>=3140&&t<3146||t>=3150&&t<3156||t>=3160&&t<3163||t>=3180&&t<3188||t>=3200&&t<3208||t>=4000&&t<4007||t>=4100&&t<4107||t>=4200&&t<4240||t>=4300&&t<4300+SceneTargets||t>=4400&&t<4406||t>=6000&&t<22000||t>=30000&&t<30012;}
  public static Response DefaultResponse(int target){if(target>=3100&&target<3130||target>=3150&&target<3156||target>=3180&&target<3188)return Response.Hold;if(target>=3140&&target<3146||target>=3160&&target<3163||target>=6000)return Response.Toggle;return IsAction(target)?Response.Trigger:Response.Absolute;}
  public static Response Effective(Binding b){return b.Mode==Response.Default?DefaultResponse(b.Target):b.Mode;}
  public void Assign(int target,int channel,int cc){Assign(target,channel,cc,0);}

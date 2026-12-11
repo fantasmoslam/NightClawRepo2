@@ -1357,22 +1357,194 @@ static void slot_walk_set(int k, int d)         /* slot k: the walk's degree d *
     par[P_CX0 + k] = (int16_t)walk_shape;
     walk_last = d;
 }
+#ifdef EN_DESKTOP
+/* (11 December 2026) the progression bank (desktop/phrases/PROGRESSIONS.md): chord progressions written in the scale's
+ * degrees, each landing home, drawn in place of the walk's single steps. Share (the Chord bank, 0..100; 0: the walk
+ * alone, its dice as ever, as the bank's are its own): at each phrase line (the chord that will sound on a bar that is a
+ * multiple of eight, Drift's bars a chord), the chance a progression is drawn; else the walk takes the next chord.
+ * Drawn for the mode (a progression is kept for the modes where none of its chords is diminished or augmented, and the
+ * scale playing is checked again), the tempo, the scene's moods (their weight four times; the western progressions in
+ * the western scenes only, three draws in four there), not one of the last four. Its chords are written into the
+ * eight slots as the walk's are, a held chord as gaps after it (the chord before it held; a first chord that is the one
+ * sounding, held too), and its home held after it to the next phrase line, so it lands on one. A chord marked pedal
+ * keeps Sequence 2 on the home note under it. Endless only (Loop plays the slots as written), seven-note scales only */
+#include "phrase_bank.h"                         /* (its moods and tempos, PB_M_* and PB_T_*) */
+#include "prog_bank.h"
+static uint8_t pg_share;
+static uint32_t pg_rng = 0x2545F491u;
+static int pg_cur = -1, pg_i, pg_hold;           /* the progression being written, its next chord, the changes its chord
+                                                  * holds yet */
+static uint32_t pg_base;                         /* slot 1's place among the piece's chords (0: the walk's first) */
+static uint8_t pg_pedal[EN_NPROG], pg_pedal_now; /* (each slot's pedal, and the one sounding) */
+static int16_t pg_recent[4] = {-1, -1, -1, -1};
+static uint32_t pg_drawn;
+static int ld_pb_moods(void);
+static int pg_aligned(uint32_t at)               /* the chord at place at begins on a phrase line (eight bars) */
+{
+    const int db = en_drift_bars(par[P_DRIFT]);
+    return !db || (at * (uint32_t)db) % 8u == 0u;
+}
+static int pg_fits(const pg_prog_t *P)           /* every chord a major or minor triad in the scale playing */
+{
+    int i;
+    if (nsteps != 7 || (unsigned)par[P_MODE] >= EN_NMODES || !(P->modes >> par[P_MODE] & 1u))
+        return 0;
+    for (i = 0; i < P->n; i++)
+        if (deg_odd(P->deg[i]))
+            return 0;
+    return 1;
+}
+static int pg_w(int f, int band, int moods, int strict)   /* (progression f's weight in the draw) */
+{
+    const pg_prog_t *P = &PG_BANK[f];
+    int i;
+    if (!pg_fits(P) || !(P->tempos & band) || ((P->moods & PB_M_WESTERN) && !(moods & PB_M_WESTERN)))
+        return 0;
+    if (strict) {
+        for (i = 0; i < 4; i++)
+            if (pg_recent[i] == f)
+                return 0;
+    }
+    return P->moods & moods & ~PB_M_WESTERN ? 4 : 1;
+}
+static int pg_pick(void)                         /* a progression for now, -1 none */
+{
+    const int t = par[P_TEMPO], band = t < 80 ? PB_T_SLOW : t <= 112 ? PB_T_MID : PB_T_FAST, moods = ld_pb_moods();
+    uint32_t tot[2] = {0, 0}, r = seq_rand(&pg_rng), x;
+    int f, strict, side;
+    for (f = 0; f < PG_N; f++)                   /* the side first (western or not), by every progression that fits */
+        tot[(PG_BANK[f].moods & PB_M_WESTERN) != 0] += (uint32_t)pg_w(f, band, moods, 0);
+    if (!tot[0] && !tot[1])
+        return -1;
+    side = !tot[1] ? 0 : !tot[0] ? 1 : (moods & PB_M_WESTERN) ? (r % 4u != 0u) : 0;
+    for (strict = 1; strict >= 0; strict--) {   /* then on that side: not one of the last four, if it can */
+        uint32_t s = 0;
+        for (f = 0; f < PG_N; f++)
+            if (((PG_BANK[f].moods & PB_M_WESTERN) != 0) == side)
+                s += (uint32_t)pg_w(f, band, moods, strict);
+        if (!s)
+            continue;
+        x = (r >> 2) % s;
+        for (f = 0; f < PG_N; f++) {
+            const uint32_t w = ((PG_BANK[f].moods & PB_M_WESTERN) != 0) == side ? (uint32_t)pg_w(f, band, moods, strict) : 0u;
+            if (x < w)
+                return f;
+            x -= w;
+        }
+    }
+    return -1;
+}
+static void pg_gap(int k) { par[P_CR0 + k] = par[P_CQ0 + k] = par[P_CX0 + k] = 0; }
+static void pg_chord(int k)                      /* slot k: the progression's next chord (its first the chord already
+                                                  * sounding: held, a gap) */
+{
+    const pg_prog_t *P = &PG_BANK[pg_cur];
+    if (!pg_i && P->deg[0] == walk_last)
+        pg_gap(k);
+    else
+        slot_walk_set(k, P->deg[pg_i]);
+    pg_pedal[k] = (uint8_t)(P->pedal >> pg_i & 1u);
+    pg_hold = P->len[pg_i] - 1;
+    pg_i++;
+}
+static int pg_slot(int k)                        /* slot k from the bank: 1 if written */
+{
+    const uint32_t at = pg_base + (uint32_t)k;
+    if (pg_cur >= 0) {
+        if (pg_hold > 0) {                       /* (a held chord: a gap) */
+            pg_hold--;
+            pg_gap(k);
+            return 1;
+        }
+        if (pg_i < PG_BANK[pg_cur].n) {
+            pg_chord(k);
+            return 1;
+        }
+        if (!pg_aligned(at)) {                   /* (home held to the phrase line) */
+            pg_gap(k);
+            return 1;
+        }
+        pg_cur = -1;
+    }
+    if (!pg_share || PLAY_LOOP || heavy_profile() || nsteps != 7 || !pg_aligned(at) ||
+        seq_rand(&pg_rng) % 100u >= pg_share)
+        return 0;
+    if ((pg_cur = pg_pick()) < 0)
+        return 0;
+    memmove(pg_recent + 1, pg_recent, sizeof pg_recent - sizeof pg_recent[0]);
+    pg_recent[0] = (int16_t)pg_cur;
+    pg_drawn++;
+    pg_i = pg_hold = 0;
+    pg_chord(k);
+    return 1;
+}
+#endif
+#ifdef EN_DESKTOP
+#define PG_PEDAL(l) ((l) && pg_pedal_now)        /* (Sequence 2 on the home note: a pedal in the progression) */
+#else
+#define PG_PEDAL(l) 0
+#endif
+static void slot_next(int k)                     /* slot k, the newest: the progression bank's, or the walk's next */
+{
+#ifdef EN_DESKTOP
+    if (pg_slot(k))
+        return;
+    pg_pedal[k] = 0;
+#endif
+    slot_walk_set(k, walk_from(walk_last));
+}
 static void walk_fill(void)                     /* Endless with every slot a gap (a fresh piece): eight from home */
 {
-    int k, d = 0;
+    int k;
     for (k = 0; k < EN_NPROG; k++)
         if (!slot_gap(k))
             return;
     walk_prev = 0;
     slot_walk_set(0, 0);
-    for (k = 1; k < EN_NPROG; k++) {
-        d = walk_from(d);
-        slot_walk_set(k, d);
-    }
+#ifdef EN_DESKTOP
+    pg_base = 0;
+    pg_cur = -1;
+    memset(pg_pedal, 0, sizeof pg_pedal);
+#endif
+    for (k = 1; k < EN_NPROG; k++)
+        slot_next(k);
     prog_publish();
 }
+#ifdef EN_DESKTOP
+static void pg_refill(void)                      /* the chords not yet heard written again (the Chord bank turned on or
+                                                  * off, a new piece): slot 1 sounds, 2 to 8 anew */
+{
+    int k;
+    if (PLAY_LOOP || heavy_profile() || !nsteps)
+        return;
+    pg_cur = -1;
+    walk_last = slot_walk(0) ? (par[P_CR0] - 1) % nsteps : walk_last;
+    for (k = 1; k < EN_NPROG; k++)
+        slot_next(k);
+    prog_publish();
+}
+void en_desktop_prog(int share)
+{
+    const uint8_t v = (uint8_t)(share < 0 ? 0 : share > 100 ? 100 : share);
+    const int was = pg_share != 0;
+    pg_share = v;
+    if (was != (v != 0))
+        pg_refill();
+}
+int en_desktop_prog_stat(int field)              /* 0 the share, 1 the progression being written (-1 none), 2 drawn so
+                                                  * far, 3 the pedal sounding, 4 slot 1's place */
+{
+    return field == 0 ? pg_share : field == 1 ? pg_cur : field == 2 ? (int)pg_drawn : field == 3 ? pg_pedal_now
+         : field == 4 ? (int)pg_base : -1;
+}
+const char *en_desktop_prog_name(int f) { return f >= 0 && f < PG_N ? PG_BANK[f].id : ""; }
+#endif
 static void slot_play(int k)                    /* slot k sounds: its chord as written, the walk's, or (a gap) held */
 {
+#ifdef EN_DESKTOP
+    if (!slot_gap(k))
+        pg_pedal_now = (uint8_t)(PLAY_LOOP ? 0 : pg_pedal[k]);
+#endif
     if (par[P_CQ0 + k]) {
         chord_slot = k;
         voice_chord();
@@ -1403,8 +1575,14 @@ static void chord_change(void)
         par[P_CR0 + k] = par[P_CR0 + k + 1];
         par[P_CQ0 + k] = par[P_CQ0 + k + 1];
         par[P_CX0 + k] = par[P_CX0 + k + 1];
+#ifdef EN_DESKTOP
+        pg_pedal[k] = pg_pedal[k + 1];
+#endif
     }
-    slot_walk_set(EN_NPROG - 1, walk_from(walk_last));
+#ifdef EN_DESKTOP
+    pg_base++;
+#endif
+    slot_next(EN_NPROG - 1);
     prog_pos = 0;
     en_prog_pos = 0;
     prog_publish();
@@ -2007,7 +2185,8 @@ int en_desktop_direction_stat(int field){
 #ifdef EN_HOST
  if(field==18)return (int)en_skin_hits;
 #endif
- if(field==13)return (int)(desktop_tick/64u%8u);
+ if(field==13)return direction_stage(&desktop_direction,desktop_tick/16u);
+ if(field>=19&&field<=22){direction_pos w;direction_where(&desktop_direction,desktop_tick/16u,&w);return field==19?w.form:field==20?w.index:field==21?w.count:w.start;}   /* (the form playing: which, the stage in it, its stages, its first bar) */
  if(field==14)return pe(P_DENSITY);
  if(field==15)return pe(P_LDENS);
  if(field==16)return (int)desktop_variations;
@@ -2238,7 +2417,7 @@ static int seq_note(const seq_t *q, int l, int s)   /* step s's note, transposed
 {
     seq_t t;
     const int root = par[P_ROOT] % 12, tr = par[P_TRANS],
-              off = tr == 2 ? 0 : ((int)en_chord_root % 12 - root + 12) % 12,
+              off = tr == 2 || PG_PEDAL(l) ? 0 : ((int)en_chord_root % 12 - root + 12) % 12,
               base = 48 + root + 12 * (l ? par[P_SEQ2OCT] + en_s2oct_shift : par[P_SEQOCT]);
     int n;
     if (mvm & EN_MV_TRANSPOSE) {                 /* (BERLIN) the black keys' Transpose: three scale steps up */
@@ -2255,13 +2434,13 @@ static void desktop_develop_sequences(void){
  int l;
  if(!desktop_home_valid){memcpy(desktop_home,sq,sizeof desktop_home);desktop_home_valid=1;}
  if(!desktop_direction.enabled||!desktop_direction.development||(sixteenth&63u)||!sixteenth)return;
- if((sixteenth/64u)%8u==5u)desktop_theme_due=1;
+ if(direction_stage(&desktop_direction,sixteenth/16u)==DS_RETURN)desktop_theme_due=1;
  for(l=0;l<2;l++)if(!lock&&!sq_written[l]&&!par[P_SMODE]){
   seq_t before=sq[l];
   uint32_t local=direction_hash((uint32_t)desktop_direction.seed^((sixteenth/64u*97u)+(uint32_t)l));
   if(!local)local=1;
   int evolve=direction_lift(&desktop_direction,sixteenth/16u,3);
-  if((sixteenth/64u)%8u==5u)sq[l]=desktop_home[l];
+  if(direction_stage(&desktop_direction,sixteenth/16u)==DS_RETURN)sq[l]=desktop_home[l];
   else if(evolve)seq_vary(&sq[l],&local,nsteps?nsteps:7,40+desktop_direction.development/2,evolve,!l);
   if(memcmp(&before,&sq[l],sizeof before))desktop_variations++;
  }
@@ -3830,7 +4009,7 @@ static void lead_plan(void)                      /* the next phrase: the group's
                                                   * block's Memory) */
 #ifdef EN_DESKTOP
         if(desktop_direction.enabled&&desktop_direction.development&&
-           ((sixteenth/64u)%8u==3u||(sixteenth/64u)%8u==6u)&&desktop_lead_stage!=sixteenth/64u&&
+           (direction_stage(&desktop_direction,sixteenth/16u)==DS_DRIVE||direction_stage(&desktop_direction,sixteenth/16u)==DS_CLIMAX)&&desktop_lead_stage!=sixteenth/64u&&
            !(ld_bank[ld_slot].cm&LD_PLAYED)){
             ld_motif_t before=ld_bank[ld_slot];
             ld_vary(&ld_bank[ld_slot]);
@@ -4803,7 +4982,7 @@ static int xp_seq_note(int l, int *vel)          /* the note a sequence's phrase
     int d, n;
     if (!X->on || X->now == XP_NONE || X->now == LD_REST)
         return -1;
-    d = X->now + (tr == 2 ? 0 : ld_cdeg(0)) + (mvm & EN_MV_TRANSPOSE ? 3 : 0);   /* (over the chord root, as the
+    d = X->now + (tr == 2 || PG_PEDAL(l) ? 0 : ld_cdeg(0)) + (mvm & EN_MV_TRANSPOSE ? 3 : 0);   /* (over the chord root, as the
                                                   * loop is: Transpose's setting; BERLIN's Transpose held) */
     n = xp_semis(l ? PB_BASS : PB_ACCOMP, d) + 12 * X->oct + (l ? 12 * (X->shift - en_s2oct_shift) : 0) +
         (!l && fxm >> EN_FX_OCTAVE & 1u ? 12 : 0);
@@ -6186,6 +6365,14 @@ static void regrow(void)                        /* a new piece: the home chord, 
     for (walk_last = 0, k = 0; k < EN_NPROG; k++)   /* (the walk goes on from its last) */
         if (slot_walk(k))
             walk_last = (par[P_CR0 + k] - 1) % (nsteps ? nsteps : 1);
+#ifdef EN_DESKTOP
+    pg_base = 0;                                 /* (the progression bank: from the piece's first chord) */
+    pg_cur = -1;
+    memset(pg_pedal, 0, sizeof pg_pedal);
+    pg_pedal_now = 0;
+    if (pg_share)
+        pg_refill();
+#endif
     if (prog_pos >= 0)
         slot_play(prog_pos);
     if (chord_slot < 0 && (prog_pos < 0 || !slot_walk(prog_pos)))

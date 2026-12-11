@@ -88,6 +88,15 @@ jobs:
         run: |
           gcc -O2 -ffp-contract=off -std=gnu99 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-format-truncation -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -Idesktop -o build/host/test_beats desktop/test_beats.c desktop/pc_engine.c desktop/pb_data.c desktop/vst_host.c firmware/src/dsp/amb.c build/host/ptd.o desktop/saurus/sd_dsp.c desktop/saurus/sd_throat.c build/host/sd_decode.o -ldl -lm
           build/host/test_beats
+      - name: The Conductor's forms and the Chord bank (the forms tile every 64 bars; the progressions' checker, their table current; drawn whole on the phrase lines in every mode; projects keep the Chord bank)
+        run: |
+          gcc -O2 -std=c99 -Wall -Wno-unused-function -o build/host/test_conductor desktop/test_conductor.c
+          build/host/test_conductor
+          python3 desktop/phrases/tests/test_progc.py   # (every rule, every error in one run, prog_bank.h the bank as written)
+          gcc -O2 -ffp-contract=off -std=gnu99 -Wall -Wextra -Wno-unused-function -Wno-misleading-indentation -Wno-format-truncation -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -Idesktop -o build/host/test_chord_bank desktop/test_chord_bank.c desktop/pc_engine.c desktop/pb_data.c desktop/vst_host.c firmware/src/dsp/amb.c build/host/ptd.o desktop/saurus/sd_dsp.c desktop/saurus/sd_throat.c build/host/sd_decode.o -ldl -lm
+          build/host/test_chord_bank   # (Off saves v17 as before; on, v18; damaged v18 refused)
+          gcc -O2 -ffp-contract=off -std=c99 -Wall -Wextra -Wno-unused-function -DEN_HOST -DEN_DESKTOP -Ifirmware/src/dsp -o build/host/test_progressions desktop/test_progressions.c firmware/src/dsp/amb.c build/host/ptd.o -lm
+          build/host/test_progressions   # (about 8 minutes: the eight seven-note modes, slow and fast, pentatonic, western, the pedal)
       - name: Phrase bank (the format's checker and compiler; the bank keeps every rule; the instrument profiles current)
         run: |
           python3 desktop/phrases/tests/test_phrasec.py
