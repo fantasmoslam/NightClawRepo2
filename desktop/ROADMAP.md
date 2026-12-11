@@ -5,7 +5,7 @@ Last updated: 15 November 2026. Branch `nightclaw-pc`, [PR 42](https://github.co
 
 Legend: [x] done, [~] in progress, [ ] not started. "Paused" items wait for Dylan to ask.
 
-**Latest Windows build:** [build page](https://github.com/fantasmoslam/Paleotone/actions/runs/43695311239) (sign in to GitHub, then Artifacts at the bottom: NightClaw-PC-Windows-x64) from `nightclaw-research` (15 November 2026: 31 modelled instruments synthesized from the recordings replace the recorded-instrument player; earlier: MPK and MIDImix maps, Theremin Lead in Raptor Night, every Lead an octave down). Self-tests and the modelled-instrument checks passed. SHA-256 of the zip: `147398DAB1AB0AA4697808CB0D0651B2DDF0BB206A083370E217F8E2EBBED4B5` (check with `Get-FileHash`). The exe is unsigned, so browsers may warn about a new download.
+**Latest Windows build:** [build page](https://github.com/fantasmoslam/NightClawRepo2/actions/runs/48702434515) (sign in to GitHub, then Artifacts at the bottom: NightClaw-PC-Windows-x64) from PR 1, `claude/composer-progressions-forms` at 58ce118 (11 December 2026: Conductor forms and the Chord bank). The Windows self-tests and UI checks passed; the long host tests were still running when it was posted. The exe is unsigned, so browsers may warn about a new download.
 
 ## Done
 
