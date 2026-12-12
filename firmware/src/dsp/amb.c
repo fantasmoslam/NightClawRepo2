@@ -2722,7 +2722,7 @@ int en_pb_bank(const void *data, uint32_t size)   /* the scenes' own families (p
             return -1;
         for (k = 0; k < PB_NFORMS; k++) {
             uint32_t j;
-            if (F[i].n[k] > 32 || F[i].first[k] + F[i].n[k] > nn)
+            if (F[i].n[k] > 32 || F[i].first[k] > nn || F[i].n[k] > nn - F[i].first[k])   /* (no wrap) */
                 return -1;
             for (j = F[i].first[k]; j < F[i].first[k] + F[i].n[k]; j++)
                 if (N[j].len < 1 || N[j].len > 32 || (N[j].deg != PB_REST && (N[j].deg < -14 || N[j].deg > 14)))

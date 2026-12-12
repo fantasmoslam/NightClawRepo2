@@ -527,8 +527,14 @@ int main(int argc, char **argv)
         c[16 + 6] = EN_NPIECES;                  /* (the first family's scene past the last) */
         CHECK(en_pb_bank(c, size) == -1, "a family of no scene refused");
         memcpy(c, pb_data, size);
-        c[16 + 8] = 0xFF, c[16 + 9] = 0xFF, c[16 + 10] = 0xFF;   /* (its idea's first note past the end) */
+        {                                        /* (its idea's first note at the end, whatever the bank's size) */
+            const uint32_t nn = (uint32_t)c[12] | (uint32_t)c[13] << 8 | (uint32_t)c[14] << 16 | (uint32_t)c[15] << 24;
+            c[16 + 8] = (uint8_t)nn, c[16 + 9] = (uint8_t)(nn >> 8), c[16 + 10] = (uint8_t)(nn >> 16), c[16 + 11] = (uint8_t)(nn >> 24);
+        }
         CHECK(en_pb_bank(c, size) == -1, "a family's notes past the end refused");
+        memcpy(c, pb_data, size);
+        c[16 + 8] = 0xFF, c[16 + 9] = 0xFF, c[16 + 10] = 0xFF, c[16 + 11] = 0xFF;   /* (so far on that it wraps) */
+        CHECK(en_pb_bank(c, size) == -1, "a family's notes wrapping past the end refused");
         en_desktop_bank_own(5, &lo, &hi);
         CHECK(lo == hi, "a refused bank leaves no scene families of their own (%d)", hi - lo);
         CHECK(en_pb_bank(0, 0) == 0, "no bank: none");

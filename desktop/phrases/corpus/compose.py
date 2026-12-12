@@ -626,14 +626,19 @@ def main(argv):
     ap.add_argument("--scenes", default=f"0-{len(S.SCENES) - 1}")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--jobs", type=int, default=os.cpu_count() or 1)
+    ap.add_argument("--parts", default=",".join(P.PARTS),
+                    help="the parts to write (comma separated); the others' files are left as they are")
     for part, n in (("lead", 1000), ("bass", 500), ("accomp", 500), ("drums", 300)):
         ap.add_argument(f"--{part}", type=int, default=n)
     a = ap.parse_args(argv)
+    parts = a.parts.split(",")
+    if any(p not in P.PARTS for p in parts):
+        ap.error(f"--parts: one of {', '.join(P.PARTS)}")
     lo, hi = (int(x) for x in a.scenes.split("-")) if "-" in a.scenes else (int(a.scenes),) * 2
     os.makedirs(a.out, exist_ok=True)
     mine = shares_of(a.corpus, a.genres, a.lakh_ids, a.seed)
     work = [(k, part, mine[(k, part)], getattr(a, part), a.seed, a.originality)
-            for k in range(lo, hi + 1) for part in P.PARTS]
+            for k in range(lo, hi + 1) for part in P.PARTS if part in parts]
     work.sort(key=lambda w: -len(w[2]))
     with mp.Pool(a.jobs) as pool:
         for k, part, kept, report, n in pool.imap_unordered(scene_part, work):
