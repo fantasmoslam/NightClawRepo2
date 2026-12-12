@@ -16,6 +16,7 @@ Legend: [x] done, [~] in progress, [ ] not started. "Paused" items wait for Dyla
 - [x] 0.3: activity-aware conductor. Found too sedate.
 - [x] 0.4: livelier development, all NightClaw tools restored (141 parameters reachable). **Sound approved by Dylan.**
 - [x] 0.5: MIDI keyboard input, sustain, channel filter, creature pads, MIDI Learn on 16 targets.
+- [x] Windows installer (Dylan, 11 December 2026; installed on his PC: "perfect, no notes"): `desktop/installer/NightClaw.iss` (Inno Setup 7.1.1, the official signed release), made by the `installer` job from the Windows build and uploaded as `NightClaw-PC-Windows-x64-Setup`. Per-user install in `AppData\Local\Programs\NightClaw` (no admin prompt; Surge's portable folder must stay writable), Start menu entry, optional desktop shortcut, uninstaller in Windows' installed apps, a .NET Framework 4.8 check. Updates and uninstall keep the user's own Surge patches and Surge's settings. The job installs, runs the self-test from the installed copy, updates over user files and uninstalls, reporting every problem in one pass. The package now carries Surge XT's licence and the Surge commit it was built from (`SURGE-LICENSE.txt`, `SURGE-SOURCE.txt`). The Windows build also starts on pushes to `main`. Not signed (SmartScreen warns). Not covered: the .NET-missing message (every runner has 4.8).
 
 ### Sound and engine research
 - [x] SAURUS Classic and Layered SAURUS 2 recovered from Paleotone history and auditioned (22 Layered presets rendered).

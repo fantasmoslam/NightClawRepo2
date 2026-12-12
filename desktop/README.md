@@ -1,6 +1,10 @@
 # NightClaw PC 0.5.0 - MIDI input testing build
 
-Extract the ZIP and open **NightClaw.exe**. Keep its DLL and configuration beside it. Requires Windows x64 and .NET Framework 4.8; no browser or music hardware is needed. Choose a scene and press Play. The app starts stopped.
+Requires Windows x64 and .NET Framework 4.8 (part of Windows 10 since May 2019 and of Windows 11); no browser or music hardware is needed. Choose a scene and press Play. The app starts stopped.
+
+**Installer:** run **NightClaw-Setup** (the build's `NightClaw-PC-Windows-x64-Setup` artifact). It installs for your Windows user only, in `AppData\Local\Programs\NightClaw`, with no admin prompt, and adds NightClaw to the Start menu (a desktop shortcut if you tick it) and to Windows' installed apps, where it can be uninstalled. It is not code-signed, so Windows SmartScreen may say "Windows protected your PC": choose **More info**, then **Run anyway**. A newer installer updates NightClaw in place. Your settings and SAURUS designs are kept outside the app's folder and are never touched; your own Surge patches and Surge's settings (in `Surge\SurgeXTUserData`) are kept by updates and by uninstalling. The shipped presets and Surge's factory data are replaced by each update and removed by uninstalling. A folder you extracted from a ZIP before is separate: copy any Surge patches of your own from its `Surge\SurgeXTUserData\Patches` into the installed one.
+
+**ZIP:** extract it and open **NightClaw.exe**. Keep its DLL and configuration beside it.
 
 ## MIDI keyboard and knob input
 
