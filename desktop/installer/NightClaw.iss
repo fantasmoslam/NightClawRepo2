@@ -45,6 +45,8 @@ Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern
 UninstallDisplayName=NightClaw
+; (the setup program's own icon; the shortcuts and the installed-apps entry take NightClaw.exe's, which carries the same one)
+SetupIconFile=..\icon\NightClaw.ico
 UninstallDisplayIcon={app}\NightClaw.exe
 CloseApplications=yes
 RestartApplications=no

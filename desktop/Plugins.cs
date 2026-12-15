@@ -72,7 +72,7 @@ partial class NightClaw {
  void OpenPlugEditor(int s){
   if(plugEditors[s]!=null){plugEditors[s].Activate();return;}
   if(Engine.pc_plug_status(s)!=1)return;
-  var f=new Form{Text=tracks[s]+" — "+Engine.PlugName(s),FormBorderStyle=FormBorderStyle.FixedSingle,MaximizeBox=false,MinimizeBox=true,ShowInTaskbar=true,StartPosition=FormStartPosition.CenterParent,BackColor=Dark,ClientSize=new Size(800,500),KeyPreview=false};
+  var f=new Form{Text=tracks[s]+" — "+Engine.PlugName(s),Icon=Ui.AppIcon,FormBorderStyle=FormBorderStyle.FixedSingle,MaximizeBox=false,MinimizeBox=true,ShowInTaskbar=true,StartPosition=FormStartPosition.CenterParent,BackColor=Dark,ClientSize=new Size(800,500),KeyPreview=false};
   plugEditors[s]=f;
   f.Shown+=(o,e)=>{int w,h;if(Engine.pc_plug_editor_open(s,f.Handle,out w,out h)!=0){MessageBox.Show(this,Engine.PlugName(s)+" has no editor NightClaw can show.",tracks[s]);f.Close();return;}if(w>0&&h>0)f.ClientSize=new Size(w,h);Changed();};   // (its patch may change: the project too)
   f.FormClosing+=(o,e)=>{Engine.pc_plug_editor_close(s);};

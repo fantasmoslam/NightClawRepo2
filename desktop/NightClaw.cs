@@ -49,7 +49,7 @@ partial class NightClaw : Form {
  }
  TableLayoutPanel Sliders(){var t=Table(3);t.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,140));t.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));t.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,100));return t;}
  public NightClaw(){
-  DoubleBuffered=true;Engine.pc_init();Text="NightClaw PC 0.5.0 — Untitled";Font=Ui.Font(10);ForeColor=Bone;BackColor=Dark;
+  DoubleBuffered=true;Engine.pc_init();Text="NightClaw PC 0.5.0 — Untitled";Icon=Ui.AppIcon;Font=Ui.Font(10);ForeColor=Bone;BackColor=Dark;
   AutoScaleDimensions=new SizeF(96,96);AutoScaleMode=AutoScaleMode.Dpi;ClientSize=new Size(1280,820);MinimumSize=new Size(1024,768);StartPosition=FormStartPosition.CenterScreen;
   var root=Table(1);root.Padding=new Padding(14,5,14,5);root.RowCount=6;
   root.RowStyles.Add(new RowStyle(SizeType.Absolute,48));root.RowStyles.Add(new RowStyle(SizeType.Absolute,54));root.RowStyles.Add(new RowStyle(SizeType.Absolute,40));root.RowStyles.Add(new RowStyle(SizeType.Percent,100));root.RowStyles.Add(new RowStyle(SizeType.Absolute,146));root.RowStyles.Add(new RowStyle(SizeType.Absolute,26));Controls.Add(root);
