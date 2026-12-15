@@ -219,8 +219,15 @@ jobs:
       - name: Build Windows interface
         shell: pwsh
         run: |
-          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /codepage:65001 /target:winexe /platform:x64 /optimize+ /out:build\nightclaw-pc\NightClaw.exe /win32manifest:desktop\app.manifest /reference:System.Windows.Forms.dll /reference:System.Drawing.dll desktop\Native.cs desktop\NightClaw.cs desktop\Tools.cs desktop\MidiInput.cs desktop\MidiRouter.cs desktop\MidiPanel.cs desktop\MidiCatalog.cs desktop\MidiDestinations.cs desktop\MidimixSurface.cs desktop\MidiMapper.cs desktop\MappingTests.cs desktop\MidiTests.cs desktop\Tests.cs desktop\Theme.cs desktop\Help.cs desktop\UiTests.cs desktop\Saurus.cs desktop\Designs.cs desktop\Designer.cs desktop\Plugins.cs desktop\Surge.cs /resource:assets\fonts\Clayborn.ttf,NightClaw.Clayborn.ttf
+          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /codepage:65001 /target:winexe /platform:x64 /optimize+ /out:build\nightclaw-pc\NightClaw.exe /win32manifest:desktop\app.manifest /reference:System.Windows.Forms.dll /reference:System.Drawing.dll desktop\Native.cs desktop\NightClaw.cs desktop\Tools.cs desktop\MidiInput.cs desktop\MidiRouter.cs desktop\MidiPanel.cs desktop\MidiCatalog.cs desktop\MidiDestinations.cs desktop\MidimixSurface.cs desktop\MidiMapper.cs desktop\MappingTests.cs desktop\MidiTests.cs desktop\Tests.cs desktop\Theme.cs desktop\Help.cs desktop\UiTests.cs desktop\Saurus.cs desktop\Designs.cs desktop\Designer.cs desktop\Plugins.cs desktop\Surge.cs /win32icon:desktop\icon\NightClaw.ico /resource:assets\fonts\Clayborn.ttf,NightClaw.Clayborn.ttf /resource:desktop\icon\NightClaw.ico,NightClaw.NightClaw.ico
           if ($LASTEXITCODE) { throw "C# build failed" }
+          # the .exe's own icon (Explorer, the shortcuts, installed apps) is NightClaw's: its 32 px image, pixel for pixel
+          Add-Type -AssemblyName System.Drawing
+          $want = (New-Object System.Drawing.Icon((Resolve-Path desktop/icon/NightClaw.ico).Path, 32, 32)).ToBitmap()
+          $got = [System.Drawing.Icon]::ExtractAssociatedIcon((Resolve-Path build/nightclaw-pc/NightClaw.exe).Path).ToBitmap()
+          $diff = 0; for ($y = 0; $y -lt 32; $y++) { for ($x = 0; $x -lt 32; $x++) { if ($want.GetPixel($x, $y) -ne $got.GetPixel($x, $y)) { $diff++ } } }
+          if ($got.Width -ne 32 -or $diff) { throw "NightClaw.exe does not carry desktop/icon/NightClaw.ico ($diff of 1024 pixels differ)" }
+          "NightClaw.exe carries NightClaw's icon"
           Copy-Item desktop/NightClaw.exe.config build/nightclaw-pc/
           (Get-FileHash build/nightclaw-pc/nightclaw-engine.dll -Algorithm SHA256).Hash | Set-Content build/nightclaw-pc/ENGINE-SHA256.txt
       - name: Native Windows tests
@@ -337,6 +344,20 @@ jobs:
           $m = @(Get-ChildItem "build/nightclaw-pc/Surge/SurgeXTUserData/Patches/Dylan" -Filter *.fxp).Count
           Check ($n -gt 0 -and $n -eq $m) "all $m shipped presets installed ($n)"
           Check (Test-Path $menu) "Start menu shortcut"
+          # the icons: the setup program's own, and the installed NightClaw.exe's (what the shortcuts and installed apps show)
+          Add-Type -AssemblyName System.Drawing
+          $want = (New-Object System.Drawing.Icon((Resolve-Path desktop/icon/NightClaw.ico).Path, 32, 32)).ToBitmap()
+          function SameIcon($file) {
+            if (-not (Test-Path $file)) { return $false }
+            $got = [System.Drawing.Icon]::ExtractAssociatedIcon($file).ToBitmap()
+            if ($got.Width -ne 32) { return $false }
+            for ($y = 0; $y -lt 32; $y++) { for ($x = 0; $x -lt 32; $x++) { if ($want.GetPixel($x, $y) -ne $got.GetPixel($x, $y)) { return $false } } }
+            return $true
+          }
+          Check (SameIcon $setup) "the setup program shows NightClaw's icon"
+          Check (SameIcon "$app\NightClaw.exe") "the installed NightClaw.exe shows NightClaw's icon"
+          $lnk = (New-Object -ComObject WScript.Shell).CreateShortcut($menu)
+          Check ($lnk.TargetPath -eq "$app\NightClaw.exe" -and ($lnk.IconLocation -match "^(,0|$([regex]::Escape("$app\NightClaw.exe")),0)$")) "the Start menu shortcut takes its icon from NightClaw.exe ($($lnk.IconLocation))"
           Check (Test-Path $key) "listed in Windows' installed apps (per user)"
           Check (-not (Test-Path (Join-Path $env:ProgramFiles "NightClaw"))) "nothing in Program Files"
           # NightClaw's own self-test, run from the installed copy (it checks Surge's layout there too)
